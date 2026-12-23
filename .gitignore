@@ -1,0 +1,9 @@
+.gradle/
+build/
+local.properties
+.idea/
+tools/testdata/
+google-services.json
+*.apk
+.kotlin/
+*.log

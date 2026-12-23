@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches the default theme's page colour, so launching shows no white or navy flash. -->
+    <style name="Theme.SafeCircle" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FFF4F3F1</item>
+    </style>
+    <!-- Only a dialog shows (WorkActivity). -->
+    <style name="Theme.SafeCircle.Clear">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+</resources>

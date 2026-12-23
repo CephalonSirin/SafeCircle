@@ -1,0 +1,1416 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Names (People.names) -->
+    <string name="nobody">nobody</string>
+    <string name="names_one">%1$s</string>
+    <string name="names_two">%1$s and %2$s</string>
+    <string name="names_three">%1$s, %2$s and %3$s</string>
+    <plurals name="names_more">
+        <item quantity="one">%1$s, %2$s and %3$d more</item>
+        <item quantity="other">%1$s, %2$s and %3$d more</item>
+    </plurals>
+
+    <!-- Health (Settings > Health) -->
+    <string name="your_partner">your partner</string>
+    <string name="health_open_app_settings">Open app settings</string>
+    <string name="health_allow">Allow</string>
+    <string name="health_location_off">Location is switched off</string>
+    <string name="health_location_off_text">SafeCircle can\'t save where you are, and %1$s has been told.</string>
+    <string name="health_location_off_button">Turn on location</string>
+    <string name="health_precise_off">Precise location is off</string>
+    <string name="health_precise_off_text">Approximate location is too rough for night watch. In app settings: 1. Tap \"Permissions\". 2. Tap \"Location\". 3. Turn on \"Use precise location\".</string>
+    <string name="health_always_off">Location isn\'t set to \"Allow all the time\"</string>
+    <string name="health_always_off_text">Without it, nothing is saved after a restart until you open the app. In app settings: 1. Tap \"Permissions\". 2. Tap \"Location\". 3. Pick \"Allow all the time\".</string>
+    <string name="health_service_stopped">Location saving has stopped</string>
+    <string name="health_service_stopped_text">Android may have closed it. Restart it now.</string>
+    <string name="health_restart">Restart</string>
+    <string name="health_sms_off">Texts aren\'t allowed</string>
+    <string name="health_sms_off_text">Check-ins and alerts go by text. In app settings: 1. Tap \"Permissions\". 2. Tap \"SMS\". 3. Pick \"Allow\". If the app came from a file, first tap ⋮ and \"Allow restricted settings\".</string>
+    <string name="health_sms_failing">Texts aren\'t going out</string>
+    <string name="health_alarms_off">Check-ins may run late</string>
+    <string name="health_alarms_off_text">Turn on \"Alarms &amp; reminders\" for SafeCircle, or hourly check-ins may run late while the phone rests and %1$s could get a false alarm.</string>
+    <string name="health_battery">Battery saving can stop SafeCircle</string>
+    <string name="health_battery_text">Android may close SafeCircle while the phone rests. Tap Allow, or pick \"Unrestricted\" in the app\'s battery settings.</string>
+    <string name="health_perms">Android may take back permissions</string>
+    <string name="health_perms_text">Turn off \"Remove permissions if app is unused\" so location and texts stay allowed.</string>
+    <string name="health_open">Open</string>
+    <string name="health_notes_off">Notifications are off</string>
+    <string name="health_notes_off_text">You won\'t see alerts, and the \"Sync active\" note is hidden.</string>
+    <string name="health_open_notifications">Open notification settings</string>
+    <string name="health_channel_off">An alert type is switched off</string>
+    <string name="health_channel_off_text">One of SafeCircle\'s notification types is blocked, so an SOS or alert could be silent. Turn them all on.</string>
+    <string name="health_full_screen">Full-screen alerts are off</string>
+    <string name="health_full_screen_text">\"Are you OK?\" and SOS alerts can\'t open over the lock screen.</string>
+    <string name="health_clock">Texts from %1$s are being ignored</string>
+    <string name="health_clock_text">The date or time on one of the two phones looks wrong. Turn on automatic date and time on both.</string>
+    <string name="health_open_date">Open date settings</string>
+    <string name="health_quiet_failed">Quiet texts didn\'t get through</string>
+    <string name="health_quiet_failed_text">Normal texts are used instead, so they show in Messages. Switch \"Hide SafeCircle texts\" off and on (Texts tab) to try again.</string>
+    <string name="health_sms_why_blocked">Android wouldn\'t send: SMS isn\'t allowed, or there\'s no SIM.</string>
+    <string name="health_sms_why_radio">The phone\'s radio is off (airplane mode?).</string>
+    <string name="health_sms_why_signal">No signal.</string>
+    <string name="health_sms_why_limit">Android held the text back (too many texts in a short time).</string>
+    <string name="health_sms_why_other">Android couldn\'t send the text (error %1$d). A SIM with no SMS pack is a common cause.</string>
+    <string name="health_all_good">Everything looks good</string>
+    <!-- overhaul-D -->
+    <string name="health_nobody">Nobody gets your check-ins or SOS</string>
+    <string name="health_nobody_text">Nobody is paired with this phone, so check-ins, alerts and an SOS go nowhere. Add someone you trust.</string>
+    <string name="health_add_someone">Add someone</string>
+    <string name="health_restricted">Battery use is set to \"Restricted\"</string>
+    <string name="health_restricted_text">Android stops SafeCircle in the background, so check-ins and alerts can stop. In app settings: 1. Tap \"Battery\". 2. Pick \"Unrestricted\".</string>
+    <string name="health_slept">SafeCircle was stopped for a while</string>
+    <string name="health_slept_text">Nothing ran from %1$s until the app was opened again, so no check-ins went out. Android\'s battery saving may have put it to sleep. On Samsung: Settings > Battery > Background usage limits > Never sleeping apps, add SafeCircle. Also pick \"Unrestricted\" in the app\'s battery settings.</string>
+    <string name="health_play">Google Play services is off or missing</string>
+    <string name="health_play_text">Your location comes from the phone\'s own GPS instead, which can be slower and less exact indoors. Turn Google Play services on, or update it.</string>
+    <string name="health_relay">No internet link for a while</string>
+    <string name="health_relay_text">Check-ins, routes and live view can\'t go over the internet, so only texts go out. Check mobile data or Wi-Fi.</string>
+    <string name="health_open_network">Open network settings</string>
+
+    <!-- Discreet mode -->
+    <string name="discreet_title">Hide SafeCircle\'s name and icon</string>
+    <string name="discreet_text">On this phone only. The home screen and Recents show \"Jotter\" with a notepad icon. The icon changes in a few seconds.</string>
+    <string name="discreet_hint">Notifications and Android\'s own settings still say SafeCircle, and so does the title inside the app. Your people keep their own app as it is. Switching can close the app once, and a shortcut you pinned to the old icon stops working.</string>
+
+    <!-- Pairing -->
+    <string name="pair_not_a_code">That isn\'t a SafeCircle pairing code.</string>
+    <string name="pair_own_code">That\'s this phone\'s own code. Scan the other person\'s phone.</string>
+    <string name="pair_start_over">Tap Start over on both phones and try again.</string>
+    <string name="pair_failed">That code didn\'t work. Try scanning again.</string>
+
+    <!-- Pairing code (QR) -->
+    <string name="qr_send_code">Send your code</string>
+    <string name="qr_point_camera">Point the camera at their code</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Relay and live view -->
+    <string name="relay_sign_in_failed">Couldn\'t sign in to the relay (%1$s)</string>
+    <string name="relay_not_set_up">Relay not set up in this build</string>
+    <string name="live_view">Live view</string>
+    <plurals name="live_viewing">
+        <item quantity="one">%1$s is viewing your location</item>
+        <item quantity="other">%1$s are viewing your location</item>
+    </plurals>
+    <string name="live_viewing_text">Live view stops by itself when they close the map.</string>
+    <string name="stop">Stop</string>
+
+    <!-- Sync note -->
+    <string name="sync_active">Sync active</string>
+    <string name="sync_shake_off">Shake SOS off</string>
+    <string name="sync_work_on">Work mode on</string>
+
+    <!-- Themes and fonts -->
+    <string name="theme_quiet">Quiet signal</string>
+    <string name="theme_ink">Ink and paper</string>
+    <string name="theme_stone">Stone and petrol</string>
+    <string name="font_figtree">Friendly and clear</string>
+    <string name="font_nunito">Soft and round</string>
+    <string name="font_atkinson">Made to be easy to read</string>
+
+    <!-- Place alerts -->
+    <string name="place_left">%1$s left %2$s</string>
+    <string name="place_got_home">%1$s got home</string>
+    <string name="place_got_to">%1$s got to %2$s</string>
+
+    <!-- Circles -->
+    <string name="circle_partner">Partner</string>
+    <string name="circle_family">Family</string>
+    <string name="circle_friends">Friends</string>
+    <string name="circle_fallback">Their circle</string>
+
+    <!-- Reset -->
+    <string name="reset_pin">Enter your PIN to reset</string>
+    <string name="reset_title">Reset and set up again</string>
+    <string name="reset_text_paired">This deletes every pairing (with %1$s), both PINs and your location history from this phone, then starts setup from the beginning. They\'re told you\'ve unpaired (if there\'s signal) and will need to pair again. To remove just one person, use Settings &gt; Circles instead.</string>
+    <string name="reset_text">This deletes both PINs and your location history from this phone, then starts setup from the beginning. To remove just one person, use Settings &gt; Circles instead.</string>
+    <string name="continue_">Continue</string>
+
+    <!-- Quick messages, whereabouts, journey reasons -->
+    <string name="quick_are_you_ok">Are you OK?</string>
+    <string name="quick_im_ok">I\'m OK</string>
+    <string name="quick_call_me">Call me</string>
+    <string name="quick_on_my_way">On my way</string>
+    <string name="quick_home_safe">I\'m home safe</string>
+    <string name="via_internet">by internet</string>
+    <string name="via_text">by text</string>
+    <string name="where_saved_place">a saved place</string>
+    <string name="where_m">%1$d m from you</string>
+    <string name="where_km">%1$s km from you</string>
+    <string name="reason_walking">Walking home</string>
+    <string name="reason_cab">In a cab</string>
+    <string name="reason_running">Running</string>
+    <string name="reason_late_shift">Late shift</string>
+    <string name="reason_walking_words">walking home</string>
+    <string name="reason_cab_words">in a cab</string>
+    <string name="reason_running_words">out running</string>
+    <string name="reason_late_shift_words">on a late shift</string>
+
+    <!-- Feature intros -->
+    <string name="intro_night_1">From %1$s to %2$s, your phone notes where you are every 5 minutes. Only on this phone.</string>
+    <string name="intro_night_2_nobody">If you move more than %1$d m from where you were, it asks \"Are you OK?\". Nobody is set to hear about it yet: choose who in Settings &gt; Circles.</string>
+    <string name="intro_night_2">If you move more than %1$d m from where you were, it asks \"Are you OK?\" and tells %2$s that you moved.</string>
+    <string name="intro_night_3">No answer in %1$d minutes: they get your SOS.</string>
+    <string name="intro_journey_1">Say where you\'re going and when you\'ll be there. Nobody is told you\'ve started.</string>
+    <string name="intro_journey_2">If you\'re late, stop for %1$d minutes or head the wrong way, your phone asks \"Are you OK?\" first.</string>
+    <string name="intro_journey_3_nobody">Nobody is set to hear about it yet: choose who in Settings &gt; Circles. Getting there ends it by itself.</string>
+    <string name="intro_journey_3_one">No answer in %1$d minutes: %2$s is told, with where you are. Getting there ends it by itself.</string>
+    <string name="intro_journey_3_many">No answer in %1$d minutes: %2$s are told, with where you are. Getting there ends it by itself.</string>
+    <string name="intro_places_1">Save a spot like Home or Work. It stays on this phone.</string>
+    <string name="intro_places_2_nobody">To let people know when you arrive or leave, switch on \"Arriving and leaving\" for a circle in Settings &gt; Circles.</string>
+    <string name="intro_places_2_one">When you arrive or leave, %1$s quietly hears about it.</string>
+    <string name="intro_places_2_many">When you arrive or leave, %1$s quietly hear about it.</string>
+    <string name="intro_places_3">Your phone works it out by itself. No address is ever looked up online.</string>
+    <string name="intro_live_1">%1$s can see that you\'re watching.</string>
+    <string name="intro_live_2">It stops a minute or two after you close this.</string>
+    <string name="close">Close</string>
+    <string name="not_now">Not now</string>
+
+    <!-- SOS: countdown preview, delivery, notifications (safety: native speaker check) -->
+    <string name="sos_preview_repeats">New updates every 2 min, then every 10 min, until you say you\'re safe</string>
+    <string name="sos_preview_both">both</string>
+    <string name="sos_preview_all">all %1$d</string>
+    <string name="sos_preview_text_net">A text and an internet alert go to %1$s, with your latest location</string>
+    <string name="sos_preview_text">A text goes to %1$s, with your latest location</string>
+    <string name="sos_preview_live_all">They can all open your live map</string>
+    <string name="sos_preview_live">%1$s can open your live map</string>
+    <string name="sos_preview_medical">Your emergency info goes with it</string>
+    <string name="sos_state_waiting">Waiting</string>
+    <string name="sos_state_sent">Sent</string>
+    <string name="sos_state_reached">Reached</string>
+    <string name="sos_state_opened">Opened</string>
+    <string name="sos_line_sent_both">Sent by text and internet</string>
+    <string name="sos_line_sent_text">Sent by text</string>
+    <string name="sos_line_sent_net">Sent by internet</string>
+    <string name="sos_line_receipt">Reached %1$s\'s phone (text receipt)</string>
+    <string name="sos_line_online">Picked up online</string>
+    <string name="sos_line_opened">Opened your SOS</string>
+    <string name="sos_line_waiting">Waiting for signal to send</string>
+    <string name="sos_line_trying">Not reached yet. We keep trying.</string>
+    <string name="sos_cancelled_line">We\'ve told %1$s you\'re safe.</string>
+    <string name="channel_sos_alarm">SOS from your people (alarm)</string>
+    <string name="channel_sos">SOS from your people</string>
+    <string name="channel_countdown">SOS countdown</string>
+    <string name="channel_alerts">Alerts from your people</string>
+    <string name="channel_checks">Are you OK? checks</string>
+    <string name="sos_partner_safe">%1$s marked themselves safe</string>
+    <string name="sos_partner_safe_text">Their SOS has ended.</string>
+    <string name="sos_practice_from">Practice alert from %1$s</string>
+    <string name="sos_practice_from_text">Just a test. This is how their SOS will sound.</string>
+    <string name="sos_partner_duress">%1$s used their duress PIN</string>
+    <string name="sos_partner_duress_text">They may still be in danger. Tap to see where they are.</string>
+    <string name="sos_partner_sent">%1$s sent an SOS</string>
+    <string name="sos_partner_sent_text">Tap to see where they are.</string>
+    <string name="sos_shake_title">Sending SOS to %1$s</string>
+    <string name="sos_shake_text">Shake detected. Tap Cancel to stop it.</string>
+
+    <!-- Are you OK? checks on this phone (safety: native speaker check) -->
+    <string name="check_title">Are you OK?</string>
+    <string name="check_night_text">You\'ve moved away from home. Tap to say you\'re fine, or %1$s gets an SOS in 2 minutes.</string>
+    <string name="check_still_text">Your phone has been still for %1$d hours. Tap to say you\'re fine, or %2$s is told in 5 minutes.</string>
+    <string name="check_trip_stopped">You haven\'t moved for 10 minutes.</string>
+    <string name="check_trip_away_from">You\'ve been heading away from %1$s for 10 minutes.</string>
+    <string name="check_trip_away">You\'ve been heading away from where you\'re going for 10 minutes.</string>
+    <string name="check_trip_late">It\'s past %1$s, when you meant to be there.</string>
+    <string name="check_trip_told">%1$s: told you might need help. Tap to say you\'re OK.</string>
+    <string name="check_trip_text">%1$s Tap I\'m OK, or %2$s: told in 5 minutes.</string>
+    <string name="check_im_ok">I\'m OK</string>
+    <string name="check_im_here">I\'m here</string>
+    <string name="check_im_back">I\'m back</string>
+    <string name="trip_arrived">Glad you made it</string>
+    <string name="trip_arrived_text">Your journey ended when you got there.</string>
+
+    <!-- Alerts about your people (safety: native speaker check) -->
+    <string name="alert_missed">No check-in from %1$s</string>
+    <string name="alert_missed_text">Nothing since %1$s. Their phone may be off or out of signal.</string>
+    <string name="alert_sharing_route">%1$s is sharing their route with you</string>
+    <string name="alert_sharing_route_trip">Until they arrive. Open their page to follow them on the map.</string>
+    <string name="alert_sharing_route_until">Until %1$s. Open their page to follow them on the map.</string>
+    <string name="alert_set_up_again">%1$s set up SafeCircle again</string>
+    <string name="alert_set_up_again_text">They unpaired from this phone. To share again, remove them in Settings, People, then add them again.</string>
+    <string name="alert_paused_duress">%1$s paused under duress</string>
+    <string name="alert_paused_duress_text">They used their duress PIN. They may be in danger.</string>
+    <string name="alert_night_moved">%1$s moved away from home</string>
+    <string name="alert_night_moved_text">At %1$s, during night watch. Their phone is asking if they\'re OK.</string>
+    <string name="alert_night_fine">%1$s says they\'re fine</string>
+    <string name="alert_night_fine_text">They answered the night watch check at %1$s.</string>
+    <string name="alert_they_were">They were %1$s.</string>
+    <string name="alert_trip_stopped">%1$s has stopped on their journey</string>
+    <string name="alert_trip_stopped_text">They haven\'t moved for 10 minutes and didn\'t answer their phone\'s check.</string>
+    <string name="alert_trip_away">%1$s is heading away from where they were going</string>
+    <string name="alert_trip_away_text">For 10 minutes, and they didn\'t answer their phone\'s check.</string>
+    <string name="alert_trip_late">%1$s isn\'t back yet</string>
+    <string name="alert_trip_late_text">Their journey\'s time ran out and they haven\'t said they\'re there.</string>
+    <string name="alert_trip_arrived">%1$s got there safely</string>
+    <string name="alert_trip_arrived_text">They arrived at %1$s.</string>
+    <string name="alert_trip_ok">%1$s is OK</string>
+    <string name="alert_trip_ok_text">They ended their journey at %1$s.</string>
+    <string name="alert_location_off">%1$s turned off location</string>
+    <string name="alert_location_off_text">At %1$s. Updates won\'t show where they are.</string>
+    <string name="alert_still">%1$s\'s phone has been still for hours</string>
+    <string name="alert_still_text">It hasn\'t moved or been used, and they didn\'t answer their phone\'s check. It was noted at %1$s.</string>
+    <string name="alert_battery">%1$s\'s battery is low</string>
+    <string name="alert_battery_text">%1$d%% at %2$s. Their phone may switch off soon.</string>
+    <string name="alert_share_duress">%1$s used their duress PIN</string>
+    <string name="alert_share_duress_text">They changed what they share with you under duress. They may be in danger.</string>
+    <string name="alert_just_now">Just now.</string>
+    <string name="new_message">New message</string>
+    <string name="call_person">Call %1$s</string>
+    <string name="alert_stopped_both">%1$s stopped sharing check-ins and SOS with you</string>
+    <string name="alert_stopped_checkins">%1$s stopped sharing check-ins with you</string>
+    <string name="alert_stopped_sos">%1$s stopped sharing SOS with you</string>
+    <string name="alert_stopped_checkins_text">You won\'t be told if their check-ins stop.</string>
+    <string name="alert_stopped_sos_text">Their SOS won\'t reach this phone.</string>
+    <string name="alert_last_seen">Last location from %1$s, open the app to see it.</string>
+
+    <!-- History -->
+    <string name="history_tab_checkins">Check-ins</string>
+    <string name="history_tab_alerts">Alerts</string>
+    <string name="history_tab_sos">SOS</string>
+    <string name="history_tab_pauses">Pauses</string>
+    <string name="history_sent_checkin">Check-in sent to %1$s</string>
+    <string name="history_sent_sos">SOS sent to %1$s</string>
+    <string name="history_sent_safe">“I\'m safe” sent to %1$s</string>
+    <string name="history_sent_practice">Practice alert sent to %1$s</string>
+    <string name="history_sent_pause">Pause update sent to %1$s</string>
+    <string name="history_sent_night">Night watch alert sent to %1$s</string>
+    <string name="history_sent_journey">Journey alert sent to %1$s</string>
+    <string name="history_sent_place">Place update sent to %1$s</string>
+    <string name="history_sent_location_off">Location-off alert sent to %1$s</string>
+    <string name="history_sent_battery">Low battery alert sent to %1$s</string>
+    <string name="history_sent_still">Inactivity alert sent to %1$s</string>
+    <string name="history_sent_unpair">Unpair notice sent to %1$s</string>
+    <string name="history_sent_shares">Told %1$s what you share</string>
+    <string name="history_sent_quick">Quick message sent to %1$s</string>
+    <string name="history_sent_other">Message sent to %1$s</string>
+    <string name="history_checkin">Check-in from %1$s</string>
+    <string name="history_checkin_battery">Check-in from %1$s · battery %2$d%%</string>
+    <string name="history_duress">%1$s used their duress PIN</string>
+    <string name="history_sos">%1$s sent an SOS</string>
+    <string name="history_safe">%1$s marked themselves safe</string>
+    <string name="history_practice">Practice alert from %1$s</string>
+    <string name="history_resumed">%1$s resumed</string>
+    <string name="history_paused_duress">%1$s paused under duress</string>
+    <string name="history_paused_until">%1$s paused until %2$s</string>
+    <string name="history_night_moved">%1$s moved away during the night</string>
+    <string name="history_night_fine">%1$s says they\'re fine</string>
+    <string name="history_trip_stopped">%1$s stopped on their journey</string>
+    <string name="history_trip_away">%1$s was heading away on their journey</string>
+    <string name="history_trip_late">%1$s was late on their journey</string>
+    <string name="history_trip_arrived">%1$s arrived</string>
+    <string name="history_trip_ok">%1$s said they\'re OK on their journey</string>
+    <string name="history_place_arrived">%1$s arrived at %2$s</string>
+    <string name="history_place_left">%1$s left %2$s</string>
+    <string name="history_location_off">%1$s turned off location</string>
+    <string name="history_still">%1$s\'s phone hasn\'t moved for hours</string>
+    <string name="history_battery">%1$s\'s battery is low</string>
+    <string name="history_battery_level">%1$s\'s battery is low (%2$d%%)</string>
+    <string name="history_unpaired">%1$s set up SafeCircle again and unpaired</string>
+    <string name="history_shares">%1$s updated what they share with you</string>
+    <string name="history_missed">No check-in from %1$s</string>
+    <string name="history_quick">%1$s: “%2$s”</string>
+    <string name="history_quick_unknown">Quick message from %1$s</string>
+    <string name="history_other">Message from %1$s</string>
+    <string name="history">History</string>
+    <string name="history_your_route">Your route</string>
+    <string name="history_route_empty">Nothing saved that day.</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="all">All</string>
+    <string name="history_empty">Nothing yet</string>
+    <string name="history_empty_text">Check-ins, alerts and pauses show up here as they happen. Kept for 30 days, only on this phone.</string>
+
+    <!-- SOS screens (safety: native speaker check) -->
+    <string name="sos_safe">Safe</string>
+    <string name="sos_cancelled">SOS cancelled</string>
+    <string name="sos_nobody">Nobody gets your SOS yet</string>
+    <string name="sos_nobody_text">An SOS needs someone to go to. Open SafeCircle, then Settings &gt; Circles: add someone, or switch on SOS for one of your circles.</string>
+    <string name="sos_started">Started %1$s · next update by %2$s</string>
+    <string name="sos_sending_now">Sending now</string>
+    <string name="pin_enter">Enter your PIN</string>
+    <string name="pin_wait">Too many tries. Try again in %1$d s.</string>
+    <string name="pin_wrong">That PIN isn\'t right.</string>
+    <string name="confirm">Confirm</string>
+    <string name="back">Back</string>
+    <string name="sos_partner_none">No SOS from %1$s</string>
+    <string name="sos_partner_needs_help">%1$s needs help</string>
+    <string name="sos_partner_duress_screen">Their phone looks normal, but they may be in danger. Updates keep coming. Calling may alert whoever is with them.</string>
+    <string name="sos_partner_update">Last update %1$s</string>
+    <string name="sos_partner_update_battery">Last update %1$s · battery %2$d%%</string>
+    <string name="sos_partner_location">Location from %1$s, about %2$d m accurate</string>
+    <string name="sos_partner_no_location">No location yet. It shows here when it arrives.</string>
+    <string name="sos_partner_opened_note">%1$s\'s phone will show that you opened this.</string>
+    <string name="directions">Directions</string>
+    <string name="sos_sending_in">Sending your SOS in</string>
+    <string name="sos_what_happens">What happens</string>
+    <string name="sos_send_now">Send now</string>
+    <string name="sos_active">SOS active</string>
+    <string name="sos_reached_of">%1$d of %2$d reached.</string>
+    <string name="sos_not_reached_why">Not reached can mean their phone is off or has no signal.</string>
+    <plurals name="sos_updates">
+        <item quantity="one">%1$d update so far.</item>
+        <item quantity="other">%1$d updates so far.</item>
+    </plurals>
+    <string name="sos_keeps_going">Your location keeps going out until you say you\'re safe.</string>
+    <string name="sos_im_safe">I\'m safe</string>
+    <string name="hide">Hide</string>
+    <string name="sos_call_never_itself">Call %1$s never starts by itself.</string>
+    <plurals name="sos_seconds_left">
+        <item quantity="one">%1$d second left</item>
+        <item quantity="other">%1$d seconds left</item>
+    </plurals>
+
+    <!-- Emergency info card (safety: native speaker check) -->
+    <string name="med_title">Medical Info</string>
+    <string name="med_blood">Blood group</string>
+    <string name="med_allergies">Allergies</string>
+    <string name="med_conditions">Conditions</string>
+    <string name="med_meds">Medication</string>
+    <string name="med_notes">Notes</string>
+    <string name="med_line">%1$s: %2$s</string>
+    <string name="med_donor_yes">Organ donor: yes</string>
+
+    <!-- Settings > My SOS, Alarms and alerts, Duress PIN -->
+    <string name="sos_countdown_setting">Cancel countdown</string>
+    <string name="seconds_short">%1$d s</string>
+    <string name="sos_countdown_shorter">Shorter countdown</string>
+    <string name="sos_countdown_longer">Longer countdown</string>
+    <string name="shake_title">Shake to start an SOS</string>
+    <string name="tile_shake">Shake SOS</string>
+    <string name="tile_work">Work mode</string>
+    <string name="alarms_someones_sos">Someone\'s SOS</string>
+    <string name="alarms_loud">Ring even on Mute</string>
+    <string name="alarms_loud_text">Plays the alarm sound even when your phone is on Mute or Do Not Disturb.</string>
+    <string name="alarms_work_text">No sound at all: someone\'s SOS only buzzes hard. For places where your phone mustn\'t ring.</string>
+    <string name="alarms_call_beep">Beep during a call</string>
+    <string name="alarms_call_beep_text">Android mutes alarms while you\'re on a call, so SafeCircle beeps in the earpiece and buzzes instead.</string>
+    <string name="alarms_other">Other alerts</string>
+    <string name="alarms_missed">Missed check-ins</string>
+    <string name="alarms_missed_text">Tells you if someone\'s check-ins stop: after 75 minutes by day, 3 hours at night. Only for people who share check-ins with you.</string>
+    <string name="alarms_partner_loud">Ring these on Mute too</string>
+    <string name="alarms_partner_loud_text">Missed check-in, moved from home, journey, location off and low battery. Off: they use your normal notification sound.</string>
+    <string name="duress_hint">Your duress PIN looks like it works (it cancels an SOS or pauses SafeCircle on screen), but secretly tells %1$s you\'re in danger. Use it if someone forces you to stop SafeCircle.</string>
+    <string name="duress_fast">Fast updates after a duress SOS cancel</string>
+    <string name="duress_fast_text">Off: secret updates go out hourly in place of check-ins, so your phone looks normal. On: %1$s gets fresher locations, but the extra texts are easier to notice.</string>
+    <string name="duress_set">Set or change your duress PIN</string>
+    <string name="duress_set_text">Type your normal PIN first, then the duress PIN twice. It must be different from your normal PIN.</string>
+    <string name="duress_your_pin">Your PIN</string>
+    <string name="duress_new">New duress PIN</string>
+    <string name="duress_repeat">Repeat duress PIN</string>
+    <string name="duress_no_match">These don\'t match yet.</string>
+    <string name="duress_same">The two PINs must be different.</string>
+    <string name="duress_saved">Duress PIN saved</string>
+    <string name="duress_save">Save duress PIN</string>
+    <string name="duress_locked">Too many wrong tries. Wait a little, then try again.</string>
+    <string name="duress_invalid">The duress PIN must be 4 to 8 digits and different from your normal PIN.</string>
+    <string name="duress_not_your_pin">That isn\'t your PIN.</string>
+    <string name="alarm_volume_value">Alarm volume: %1$d%%</string>
+    <string name="alarm_volume_text">Let go of the slider to hear it.</string>
+    <string name="alarm_volume">Alarm volume</string>
+    <string name="tile_add">Add \"%1$s\" to quick settings</string>
+    <string name="tile_added">Added. Pull down from the top of the screen to find it.</string>
+    <string name="tile_already">It\'s already there. Pull down from the top of the screen to find it.</string>
+    <string name="tile_failed">Android couldn\'t add it. Pull down from the top of the screen twice, tap the pencil, and drag \"%1$s\" in.</string>
+    <string name="tile_how">To add \"%1$s\": pull down from the top of the screen twice, tap the pencil (edit), and drag it in.</string>
+
+    <!-- Time words -->
+    <string name="now">Now</string>
+    <string name="minutes_short">%1$d min</string>
+    <string name="hours_short">%1$d h</string>
+    <plurals name="days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <string name="ago_now">just now</string>
+    <string name="ago_min">%1$d min ago</string>
+    <string name="ago_hours">%1$d h ago</string>
+    <plurals name="ago_days">
+        <item quantity="one">%1$d day ago</item>
+        <item quantity="other">%1$d days ago</item>
+    </plurals>
+    <string name="quick_shown">“%1$s” %2$s</string>
+
+    <!-- Home: each person's line and pill (safety: native speaker check) -->
+    <string name="line_duress_see">used their duress PIN · tap to see</string>
+    <string name="line_sos">sent an SOS · tap to see</string>
+    <string name="line_paused_duress">paused under duress · tap for location</string>
+    <string name="line_duress_location">used their duress PIN · tap for location</string>
+    <string name="line_moved">moved away from home at %1$s</string>
+    <string name="line_trip_stopped">stopped on their journey</string>
+    <string name="line_trip_away">heading away on their journey</string>
+    <string name="line_trip_late">late on their journey</string>
+    <string name="line_with_reason">%1$s · %2$s</string>
+    <string name="line_location_off">turned off location</string>
+    <string name="line_still">phone hasn\'t moved for hours</string>
+    <string name="line_battery">has low battery</string>
+    <string name="line_set_up_again">set up again · remove and add them again</string>
+    <string name="line_unverified">can\'t verify their texts · pair again</string>
+    <string name="line_paused_until">paused until %1$s</string>
+    <string name="line_heard">heard from %1$s</string>
+    <string name="line_sos_only">shares SOS only</string>
+    <string name="line_no_checkin">no check-in yet</string>
+    <string name="line_overdue">nothing heard for %1$s</string>
+    <string name="line_checked_in">checked in %1$s</string>
+    <string name="pill_sos">SOS</string>
+    <string name="pill_duress">Duress</string>
+    <string name="pill_moved">Moved</string>
+    <string name="pill_stopped">Stopped</string>
+    <string name="pill_off_track">Off track</string>
+    <string name="pill_late">Late</string>
+    <string name="pill_location_off">Location off</string>
+    <string name="pill_still">Still</string>
+    <string name="pill_low_battery">Low battery</string>
+    <string name="pill_pair_again">Pair again</string>
+    <string name="pill_paused">Paused</string>
+    <string name="pill_waiting">Waiting</string>
+    <string name="pill_ok">OK</string>
+    <string name="where_area">Somewhere in this area (about 2 km)</string>
+    <string name="where_only_if_wrong">Shares a spot only if something\'s wrong</string>
+    <!-- overhaul-A: how exact a rough real spot is (never "area": only a spot sent as an area says that) -->
+    <string name="where_within_m">within %1$d m</string>
+    <string name="where_within_km">within %1$s km</string>
+    <string name="where_rough">%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="you">You</string>
+    <string name="pin_area">area</string>
+    <string name="checking_in_with">Checking in with %1$s.</string>
+    <string name="home_no_locations">No locations yet</string>
+    <string name="settings">Settings</string>
+    <string name="settings_attention">Settings, something needs attention</string>
+    <string name="home_problems_more">%1$s and %2$d more</string>
+    <string name="home_paused_until">Paused until %1$s. SOS still works.</string>
+    <string name="home_no_checkin_sent">No check-in sent yet</string>
+    <string name="home_checkin_sent">Check-in sent %1$s</string>
+    <plurals name="home_waiting_signal">
+        <item quantity="one">, %1$d waiting for signal</item>
+        <item quantity="other">, %1$d waiting for signal</item>
+    </plurals>
+    <string name="home_night_until">Night watch until %1$s</string>
+    <string name="home_sharing_route">Sharing route with %1$s</string>
+    <string name="home_next_checkin">Next one at %1$s</string>
+    <string name="home_empty">Nobody here yet</string>
+    <string name="home_empty_text">Add someone you trust. They see you\'re safe, and you see them.</string>
+    <string name="add_person">Add a person</string>
+    <string name="live_recentre">Show %1$s and their route</string>
+    <string name="map_recentre">Show everything on the map</string>
+    <string name="home_centre">Show me and my people</string>
+    <string name="home_menu">More</string>
+    <string name="share_for_a_while">Share for a while</string>
+    <string name="resume_checkins">Resume check-ins</string>
+    <string name="pause_checkins">Pause check-ins</string>
+    <string name="start_journey">Start journey</string>
+    <string name="show_less">Show less</string>
+    <string name="show_everyone">Show everyone</string>
+    <string name="fix">Fix</string>
+    <string name="photo_failed">That picture couldn\'t be used. Try another one.</string>
+    <string name="photo_add">Add a picture</string>
+    <string name="photo_change">Change or remove your picture</string>
+    <string name="photo_choose_another">Choose another picture</string>
+    <string name="photo_remove">Remove picture</string>
+    <string name="checked_in">Checked in</string>
+    <string name="check_in_now">Check in now</string>
+    <string name="chip_more">%1$s, and %2$d more</string>
+    <string name="battery_level">Battery %1$d%%</string>
+    <string name="sos_bar_on">Your SOS is on. Opens it.</string>
+    <string name="sos_bar_off">SOS. Starts a countdown you can cancel.</string>
+    <string name="sos_bar_open">Open your SOS</string>
+    <string name="fake_now">Fake call now</string>
+    <string name="fake_in">Fake call in %1$s</string>
+    <string name="fake_rings_in">Your phone rings in %1$s.</string>
+
+    <!-- Person page -->
+    <string name="share_checkins">Check-ins</string>
+    <string name="share_sos">SOS</string>
+    <string name="share_alerts">Safety alerts</string>
+    <string name="share_route">Route</string>
+    <string name="share_places">Arriving and leaving</string>
+    <string name="pin_stop_sharing">Enter your PIN to stop sharing with %1$s</string>
+    <string name="pin_resume_sharing">Enter your PIN to resume sharing with %1$s</string>
+    <string name="person_open_sos">Open %1$s\'s SOS</string>
+    <string name="no_app_opens">No app on this phone can open that.</string>
+    <string name="call">Call</string>
+    <string name="person_map_label">Map of %1$s\'s last known spot</string>
+    <string name="person_no_location">No location from %1$s yet</string>
+    <string name="person_route_since">Their route since %1$s</string>
+    <string name="person_live_needs_net">Live view needs the internet switched on (Settings &gt; Connection).</string>
+    <string name="quick_limited">One message every 10 seconds. Try again in a moment.</string>
+    <string name="quick_failed">That didn\'t go. Try again in a moment.</string>
+    <string name="person_shares_with_you">%1$s shares with you</string>
+    <string name="person_shares_old">Check-ins, SOS and alerts (their app doesn\'t say more)</string>
+    <string name="nothing_yet">Nothing yet</string>
+    <string name="person_temp_trip">Route and live map until they arrive</string>
+    <string name="person_temp_until">Route and live map until %1$s</string>
+    <string name="person_prec_area">Their spot is an area of about 2 km, except in an SOS or an alert.</string>
+    <string name="person_prec_wrong">They share a spot only when something\'s wrong.</string>
+    <string name="person_circle">Circle: %1$s</string>
+    <string name="person_settings_line">Change circle, text backup, or remove %1$s</string>
+    <string name="quick_message">Quick message</string>
+    <string name="quick_sent">%1$s · sent</string>
+    <string name="quick_unreachable">Quick messages need the internet or text backup (in %1$s\'s settings below).</string>
+    <string name="quick_last">%1$s sent you “%2$s” %3$s</string>
+
+    <!-- Fake call -->
+    <string name="fake_default_name">Mum</string>
+    <string name="fake_call">Fake Call</string>
+    <string name="fake_incoming">Incoming call</string>
+    <string name="fake_mobile">Mobile</string>
+    <string name="fake_answer">Answer</string>
+    <string name="fake_decline">Decline</string>
+    <string name="fake_send_message">Send message</string>
+    <string name="fake_record">Record</string>
+    <string name="fake_video">Video call</string>
+    <string name="fake_bluetooth">Bluetooth</string>
+    <string name="fake_speaker">Speaker</string>
+    <string name="fake_mute">Mute</string>
+    <string name="fake_keypad">Keypad</string>
+    <string name="fake_end">End call</string>
+    <string name="fake_page_text">Your phone rings like a real call, over the lock screen, so you have a reason to step away. It only lives on this phone: nothing is sent to anyone. Add the \"Fake call\" tile to your quick settings to start it without opening the app.</string>
+    <string name="fake_who">Who is calling</string>
+    <string name="fake_in_delay">in %1$s</string>
+    <string name="fake_call_now">Call me now</string>
+    <string name="fake_call_in">Call me in %1$s</string>
+    <string name="fake_rings_at">Rings at %1$s.</string>
+    <string name="fake_cancel">Cancel the call</string>
+    <string name="fake_on_home">Fake call button on Home</string>
+    <string name="fake_on_home_text">A phone button beside Pause on Home. Tap it and your phone rings now; hold it to pick a delay.</string>
+
+    <!-- Emergency info page and 112 (safety: native speaker check) -->
+    <string name="med_page_text">Shown to %1$s only while your SOS is running, on their SOS screen. Your blood group also rides in the SOS text, so it arrives without internet; the rest goes over the internet only, sealed so no server can read it.</string>
+    <string name="med_not_set">Not set</string>
+    <string name="med_donor">Organ donor</string>
+    <string name="med_donor_text">Added to the card.</string>
+    <string name="med_share">Share during an SOS</string>
+    <string name="med_share_text">Off: nothing from this page is ever sent.</string>
+    <string name="call112_title">Call %1$s directly</string>
+    <string name="call112_text">Off: Call %1$s on your SOS screen opens the dialler with %1$s filled in, and you press call. On: one tap rings, even from the lock screen. Off from the lock screen, the dialler asks you to unlock first. It never calls by itself.</string>
+
+    <!-- Live view and Settings > Internet -->
+    <string name="live_relay_off">The internet relay is off (Settings &gt; Connection).</string>
+    <string name="live_no_internet">No internet connection.</string>
+    <string name="live_waiting">Waiting for %1$s\'s phone…</string>
+    <string name="live_stopped">%1$s stopped sharing.</string>
+    <string name="live_off">Live view is off on %1$s\'s phone.</string>
+    <string name="live_paused">%1$s is paused.</string>
+    <string name="live_now">Live · updated %1$d s ago · %2$d%%</string>
+    <string name="live_last">Last live update %1$s</string>
+    <string name="live_a_spot">a spot on the map</string>
+    <string name="live_a_journey">a journey</string>
+    <string name="live_trip_told">Didn\'t answer their phone\'s check · due %1$s</string>
+    <string name="live_trip_asking">Their phone is asking if they\'re OK</string>
+    <string name="live_trip_on_time">On time · due %1$s</string>
+    <string name="live_trip_late">Running late · due %1$s</string>
+    <string name="got_it_hide">Got it, hide this</string>
+    <string name="net_relay">Use internet relay</string>
+    <string name="net_relay_text">Check-ins, alerts and SOS also go over the internet, end-to-end encrypted: the server only ever holds scrambled messages, deleted once read. Texts stay the backup.</string>
+    <string name="net_live">Allow live view and route sharing</string>
+    <string name="net_live_text">People in circles with live view or route sharing on (Settings &gt; Circles) can see where you are. Never while you\'re paused.</string>
+    <string name="net_notice">Tell me when someone is viewing</string>
+    <string name="net_notice_text">Shows a notification with a Stop button while someone has your live map open. Off by default, so nobody else holding your phone sees it.</string>
+    <string name="off">Off</string>
+    <string name="on">On</string>
+    <string name="net_connected">Connected</string>
+    <string name="net_offline">Offline</string>
+    <string name="net_person_none">%1$s: nothing picked up over the internet yet, so everything also goes by text straight away.</string>
+
+    <!-- Pause and Are you OK? screens (safety: native speaker check) -->
+    <string name="pin_pause">Enter your PIN to pause</string>
+    <string name="pause">Pause</string>
+    <string name="pause_text">While paused there are no check-ins, no saved locations and no night watch. %1$s: told you paused and until when, and no missed check-in alerts meanwhile. SOS always works.</string>
+    <plurals name="hours">
+        <item quantity="one">%1$d hour</item>
+        <item quantity="other">%1$d hours</item>
+    </plurals>
+    <string name="pause_until_morning">Until morning (%1$s)</string>
+    <string name="check_done_night">Good. We\'ve told %1$s you\'re fine.</string>
+    <string name="check_done_still">Good. Thank you.</string>
+    <string name="check_done_trip">Good. We\'ve told %1$s you\'re OK.</string>
+    <string name="check_night_screen">You\'ve moved away from home during night watch. If you don\'t answer before the ring runs out, an SOS goes to %1$s.</string>
+    <string name="check_im_fine">I\'m fine</string>
+    <string name="check_still_screen">Your phone has been still for %1$d hours. If you don\'t answer before the ring runs out, %2$s is told.</string>
+    <string name="check_trip_screen">We\'ve told %1$s about your journey. Let them know you\'re OK.</string>
+    <string name="check_not_yet">Not yet</string>
+
+    <!-- Settings > Texts, Night watch, Inactivity, Automatic texts -->
+    <string name="texts_hide">Hide SafeCircle texts</string>
+    <string name="texts_hide_text">Check-ins and alerts go as quiet texts that never show in Messages, on either phone. If one isn\'t confirmed delivered, it goes again as a normal text.</string>
+    <string name="texts_quiet_failed">Quiet texts didn\'t get through to %1$s, so normal texts are used. Switch this off and on to try again.</string>
+    <string name="texts_today_text">Many prepaid plans allow about 100 texts a day. After %1$d, only SOS and alerts still go by text; check-ins wait for the internet. With text backup off for someone (Settings &gt; Circles), their check-ins only go over the internet.</string>
+    <string name="night_watch">Night Watch</string>
+    <string name="night_watch_text">If you move more than 150 m from where you were at the start of the night, you\'re asked if you\'re OK and %1$s is told.</string>
+    <string name="night_from">From</string>
+    <string name="night_until">Until</string>
+    <string name="still_title">Ask me if my phone is still</string>
+    <string name="still_text">If this phone hasn\'t moved or been unlocked for %1$d hours in the daytime, it asks if you\'re OK. No answer in 5 minutes: %2$s is told, with your last location.</string>
+    <string name="still_after">After</string>
+    <string name="still_hint">Only between 07:00 and 22:00; night watch covers the night. Moving about 150 m or unlocking the phone starts the count again. Pause, a journey or an SOS holds it. \"I\'m fine\" needs your PIN.</string>
+    <string name="auto_hint">Sent by your phone on its own, with your last location.</string>
+    <string name="auto_battery">Low battery</string>
+    <string name="auto_location">Location turned off</string>
+
+    <!-- Journeys (safety: native speaker check) -->
+    <string name="pick_hint">Move the map until the dot is on the spot.</string>
+    <string name="pick_use">Use this spot</string>
+    <string name="pick_on_map">Pick on map</string>
+    <string name="journeys">Journeys</string>
+    <string name="journeys_lead">Your phone looks out for you on the way, and nobody has to watch.</string>
+    <string name="journeys_go">Plan a journey</string>
+    <string name="journey_start_title">Start a journey</string>
+    <string name="journey_where">Where to?</string>
+    <string name="journey_on_map">On the map ✓</string>
+    <string name="journey_no_dest">No destination</string>
+    <string name="journey_save_places">Save places like Home or Work in Settings &gt; Places to pick them here.</string>
+    <string name="journey_by">Be there by</string>
+    <string name="journey_pick_time">Pick a time</string>
+    <string name="journey_what_for">What for?</string>
+    <string name="optional">optional</string>
+    <string name="start">Start</string>
+    <string name="journey_your_spot">your spot</string>
+    <string name="journey_to">To %1$s</string>
+    <string name="journey">Journey</string>
+    <string name="journey_card_told">%1$s: told you might need help. Tap \"%2$s\" when you\'re OK.</string>
+    <string name="journey_card_reminded">Are you OK? Answer within 5 minutes, or %1$s will be told.</string>
+    <string name="journey_left_m">%1$d m left</string>
+    <string name="journey_left_km">%1$s km left</string>
+    <string name="journey_be_there_by">be there by %1$s</string>
+    <string name="journey_add_15">Add 15 min</string>
+
+    <!-- Places -->
+    <string name="places">Places</string>
+    <string name="places_lead">Let the right people know you got home, without anyone asking.</string>
+    <string name="add_place">Add a place</string>
+    <string name="places_saved">Saved on this phone only. Pick them as a journey\'s destination.</string>
+    <string name="places_nobody">To tell people when you arrive or leave, switch on \"Arriving and leaving\" for a circle in Settings &gt; Circles.</string>
+    <plurals name="places_told">
+        <item quantity="one">When you arrive or leave, %1$s is told quietly (change it in Settings &gt; Circles).</item>
+        <item quantity="other">When you arrive or leave, %1$s are told quietly (change it in Settings &gt; Circles).</item>
+    </plurals>
+    <string name="places_around">%1$d m around it</string>
+    <string name="places_empty">No places yet</string>
+    <string name="places_empty_text">Save Home or Work. They stay on this phone, and you can pick them when you start a journey.</string>
+    <string name="places_overlap">That overlaps another place. Move it or make it smaller.</string>
+    <string name="places_new">New place</string>
+    <string name="places_name">Name (Home, Work, School…)</string>
+    <string name="places_size">Size: %1$d m around the dot. Bigger is steadier; smaller is quicker to notice.</string>
+    <string name="save">Save</string>
+    <string name="places_delete">Delete this place</string>
+
+    <!-- First run (setup) -->
+    <string name="setup_step">Step %1$d of %2$d</string>
+    <string name="setup_name">What should we call you?</string>
+    <string name="setup_name_text">The people you pair with will see this name.</string>
+    <string name="setup_your_name">Your name</string>
+    <string name="setup_change_picture">Change picture</string>
+    <string name="setup_picture_text">Optional. Until you add one, people see your first letter.</string>
+    <string name="setup_pair">Pair with someone you trust</string>
+    <string name="setup_pair_text">Your partner, a parent or a friend; you can add more people later in Settings. Together: scan each other\'s codes. Apart: send each other your codes, then choose theirs from your photos. Nothing secret is in the code.</string>
+    <string name="setup_their_circle">Their circle</string>
+    <string name="setup_skip">Skip for now</string>
+    <string name="setup_perms">Permissions</string>
+    <string name="setup_perms_text">Each one has a plain reason. Your locations stay on this phone.</string>
+    <string name="perm_precise">Precise location</string>
+    <string name="perm_precise_text">So your people can see you\'re okay, and night watch can tell if you\'ve left home.</string>
+    <string name="perm_always">Location, all the time</string>
+    <string name="perm_always_text">So it keeps working when the app is closed and after a restart. Android opens a settings page: choose \"Allow all the time\".</string>
+    <string name="perm_always_warn">Without \"Allow all the time\", SafeCircle stops after the phone restarts or Android closes it, until you open the app again.</string>
+    <string name="perm_notes">Notifications</string>
+    <string name="perm_notes_text">Shows a quiet \"Sync active\" note while SafeCircle runs, and tells you when something needs attention.</string>
+    <string name="perm_sms">Text messages</string>
+    <string name="perm_sms_text">Check-ins go by text, so they work with no internet. They\'re encrypted. SafeCircle ignores every text except its own.</string>
+    <string name="perm_sms_restricted">If Android says this is a \"restricted setting\": 1. Tap Open app settings below. 2. Tap ⋮ (top right). 3. Tap \"Allow restricted settings\". Then come back and tap Allow again.</string>
+    <string name="setup_running">Keep it running</string>
+    <string name="setup_running_text">Some phones stop background apps to save power. If that happens, your people could get a false alarm.</string>
+    <string name="perm_battery">Let it run in the background</string>
+    <string name="perm_battery_text">Battery saving may otherwise close SafeCircle while the phone rests. Tap Allow.</string>
+    <string name="perm_keep">Keep permissions</string>
+    <string name="perm_keep_text">Android removes permissions from apps you don\'t open often. On the page that opens, turn off \"Remove permissions if app is unused\" (or \"Pause app activity\").</string>
+    <string name="perm_alarms">Alarms &amp; reminders</string>
+    <string name="perm_alarms_text">So hourly check-ins go out on time while the phone rests, and nobody gets a false alarm.</string>
+    <string name="setup_samsung">Samsung: never sleeping</string>
+    <string name="setup_samsung_text">1. Open Settings. 2. Tap \"Battery\". 3. Tap \"Background usage limits\". 4. Tap \"Never sleeping apps\" and add SafeCircle. Android doesn\'t let apps do this step for you.</string>
+    <string name="setup_night_text">Pick the hours you\'re normally home and asleep. If you move far from where you are at the start, your phone asks if you\'re OK. If you don\'t answer, your people get your SOS.</string>
+    <string name="setup_not_sure">Not sure yet?</string>
+    <string name="setup_not_sure_text">Tap Set up later. Night watch then stays off until you turn it on in Settings &gt; Night watch.</string>
+    <string name="setup_pin">Set your PIN</string>
+    <string name="setup_pin_text">You\'ll need it to say you\'re safe, to pause, and to change who sees what.</string>
+    <string name="setup_pin_field">PIN (4 to 8 digits)</string>
+    <string name="setup_pin_repeat">Repeat PIN</string>
+    <string name="duress_pin">Duress PIN</string>
+    <string name="optional_cap">Optional</string>
+    <string name="setup_duress_text">A second PIN for when someone makes you cancel. It looks exactly like a real cancel, but your people still get your SOS.</string>
+    <string name="setup_later_it">Set it up later</string>
+    <string name="setup_set_now">Set it now</string>
+    <string name="setup_duress_later">Or later: type your PIN in the Settings search. The page only shows up that way.</string>
+    <string name="setup_test">Send a test</string>
+    <string name="setup_test_text">We\'ll send %1$s a practice alert, clearly marked as a test, so you both know the SOS alarm works.</string>
+    <string name="them">them</string>
+    <string name="setup_test_sent">Practice alert sent ✓</string>
+    <string name="setup_test_send">Send practice alert</string>
+    <string name="setup_later">Set up later</string>
+    <string name="finish">Finish</string>
+    <string name="turn_on">Turn on</string>
+    <string name="next">Next</string>
+    <string name="allowed">Allowed</string>
+    <string name="hour_earlier">%1$s one hour earlier</string>
+    <string name="hour_later">%1$s one hour later</string>
+
+    <!-- Pairing panel -->
+    <string name="pair_no_code_in_picture">Couldn\'t find a code in that picture. Try a clear screenshot of their code.</string>
+    <string name="pair_camera_needed">SafeCircle needs the camera only to scan their code.</string>
+    <string name="pair_your_number">Your phone number</string>
+    <string name="pair_your_number_text">Their phone texts you on this number.</string>
+    <string name="pair_your_code">Your pairing code</string>
+    <string name="pair_enter_number">Enter your number to show your code.</string>
+    <string name="pair_send_code">Send my code</string>
+    <string name="pair_scan">Scan their code</string>
+    <string name="pair_from_photos">Choose their code from photos</string>
+    <string name="pair_paired_with">Paired with %1$s (%2$s)</string>
+    <string name="pair_compare">Your code: %1$s. %2$s\'s phone must show exactly the same code. If you\'re apart, read it to each other on a phone call, not by text. Also check the number is theirs. If anything differs, tap Start over on both phones.</string>
+    <string name="pair_confirmed">Codes confirmed</string>
+    <string name="pair_match">Codes match</string>
+    <string name="pair_start_over_button">Start over</string>
+    <string name="pair_with_them">Pair with them</string>
+    <string name="pair_how">Together: scan each other\'s code. Apart: send yours, then pick theirs from your photos. Nothing secret is in the code.</string>
+    <string name="done">Done</string>
+
+    <!-- Settings > People and circles -->
+    <string name="share_w_checkins">check-ins</string>
+    <string name="share_w_alerts">alerts</string>
+    <string name="share_w_live">live view</string>
+    <string name="share_w_route">route</string>
+    <string name="share_w_places">place arrivals</string>
+    <string name="share_w_nothing">nothing shared</string>
+    <string name="circle_gets">Gets your %1$s</string>
+    <string name="circle_new">New circle</string>
+    <string name="name">Name</string>
+    <string name="add">Add</string>
+    <string name="pin_add_someone">Enter your PIN to add someone</string>
+    <string name="people">Circles</string>
+    <string name="people_text">Each person pairs with you one to one. Their circle decides what they get from you.</string>
+    <string name="circle_change">Change what %1$s gets</string>
+    <string name="nobody_yet">Nobody here yet.</string>
+    <string name="people_new_person">New person</string>
+    <string name="people_not_finished">Pairing not finished</string>
+    <string name="people_add">Add person</string>
+    <string name="people_max">You can add up to %1$d people for now.</string>
+    <string name="pin_change_gets">Enter your PIN to change what %1$s gets</string>
+    <string name="circle_empty">Nobody here yet.</string>
+    <plurals name="circle_members">
+        <item quantity="one">%1$s gets what\'s switched on below. They\'re told when you change it.</item>
+        <item quantity="other">%1$s get what\'s switched on below. They\'re told when you change it.</item>
+    </plurals>
+    <string name="circle_checkins">Check-ins and location</string>
+    <string name="circle_checkins_text">Hourly check-ins with battery and your last location, and when you pause. Their phone tells them if check-ins stop.</string>
+    <string name="circle_sos_text">Your SOS with your location, \"I\'m safe\", and practice alerts.</string>
+    <string name="circle_alerts_text">Night watch, journeys, location turned off and low battery.</string>
+    <string name="circle_live_text">They can see where you are, live, while they have the map open, with your last 30 minutes as a trail.</string>
+    <string name="circle_route">Share route all the time</string>
+    <string name="circle_route_text">They see where you go, about every 30 seconds, even when their map is closed. Uses more battery. Home says \"Sharing route with …\" while it\'s on.</string>
+    <string name="circle_places_text">When you arrive at or leave your saved places (Settings &gt; Places). Quiet notifications.</string>
+    <string name="circle_prec">How exact your spot is</string>
+    <string name="prec_exact">Exact</string>
+    <string name="prec_exact_text">Your spot as your phone knows it.</string>
+    <string name="prec_area">Area</string>
+    <string name="prec_area_text">About 2 km. They see roughly where you are, not the street.</string>
+    <string name="prec_wrong">Only when something\'s wrong</string>
+    <string name="prec_wrong_text">Check-ins only say you\'re OK. No spot.</string>
+    <string name="prec_note">Your SOS, alerts, live view and route always show your exact spot, so help can find you.</string>
+    <string name="prec_note_live">Live view or route is on, so they still see your exact spot.</string>
+    <string name="circle_delete">Delete this circle</string>
+    <string name="pin_remove">Enter your PIN to remove %1$s</string>
+    <string name="backup_title">Text backup for check-ins</string>
+    <string name="backup_text">If the internet is down, your check-ins to %1$s also go by text. SOS and alerts always do. Turn off to save texts if you have several people.</string>
+    <string name="remove_person">Remove %1$s</string>
+    <string name="remove_hint">To stop sharing for a while without telling %1$s, use Pause sharing on this page instead.</string>
+    <string name="remove_ask">Remove %1$s?</string>
+    <string name="remove_1">%1$s\'s phone gets one last message saying you removed them (if there\'s signal).</string>
+    <string name="remove_2">%1$s stops getting anything from you, your SOS too.</string>
+    <string name="remove_3">Their check-ins, route and picture are deleted from this phone.</string>
+    <string name="remove_4">To share again, you pair again. Everyone else is untouched.</string>
+    <string name="remove">Remove</string>
+    <string name="people_which_circle">Which circle?</string>
+    <string name="people_which_circle_text">It decides what they get from you. You can change it any time.</string>
+
+    <!-- Who sees what, share for a while, pause sharing -->
+    <string name="thing_live">Where you are right now</string>
+    <string name="thing_route">Your route</string>
+    <string name="thing_checkins">Check-ins and your spot</string>
+    <string name="thing_places">Arriving and leaving places</string>
+    <string name="thing_sos">Your SOS</string>
+    <string name="thing_picture">Your picture</string>
+    <string name="note_paused_until">paused until %1$s</string>
+    <string name="note_area">area, ~2 km</string>
+    <string name="note_no_spot">no spot</string>
+    <string name="note_until_arrive">until you arrive</string>
+    <string name="note_until">until %1$s</string>
+    <string name="who_sees_line">What each person can see</string>
+    <plurals name="who_sees_route">
+        <item quantity="one">%1$s sees your route %2$s</item>
+        <item quantity="other">%1$s see your route %2$s</item>
+    </plurals>
+    <string name="share_checkins_area">Check-ins (area only)</string>
+    <string name="share_checkins_no_spot">Check-ins (no spot)</string>
+    <string name="until_time">Until %1$s</string>
+    <string name="until_arrive">Until I arrive</string>
+    <string name="until_arrive_text">When your journey ends</string>
+    <string name="until_arrive_none">start a journey first</string>
+    <string name="until_morning">Until morning</string>
+    <string name="quiet_pick">Pause sharing with…</string>
+    <string name="quiet_pick_text">They see an ordinary pause. Pick who:</string>
+    <string name="in_circle">In %1$s</string>
+    <string name="who_sees">Sharing</string>
+    <string name="sees_your_route">%1$s sees your route</string>
+    <string name="for_a_while">For a while, %1$s</string>
+    <string name="quiet_someone">Pause sharing with someone</string>
+    <string name="share_toast_trip">Sharing with %1$s until you arrive.</string>
+    <string name="share_toast_until">Sharing with %1$s until %2$s.</string>
+    <string name="share_text">Your route and live map, so they can follow you. It stops by itself.</string>
+    <string name="share_everyone_already">Everyone already sees your route and live map all the time (their circle shares them).</string>
+    <string name="share_with">With</string>
+    <string name="share_how_long">For how long</string>
+    <string name="share_cant">%1$s: %2$s.</string>
+    <plurals name="share_what_trip">
+        <item quantity="one">%1$s will see your route and live map until you reach the end of your journey. They see when it ends. You can stop it sooner from Sharing or their page.</item>
+        <item quantity="other">%1$s will see your route and live map until you reach the end of your journey. They all see when it ends. You can stop it sooner from Sharing or their page.</item>
+    </plurals>
+    <plurals name="share_what_until">
+        <item quantity="one">%1$s will see your route and live map until %2$s. They see when it ends. You can stop it sooner from Sharing or their page.</item>
+        <item quantity="other">%1$s will see your route and live map until %2$s. They all see when it ends. You can stop it sooner from Sharing or their page.</item>
+    </plurals>
+    <string name="share_start">Start sharing</string>
+    <string name="pin_quiet">Enter your PIN to pause sharing with %1$s</string>
+    <string name="quiet_toast">Paused for %1$s until %2$s.</string>
+    <string name="quiet_title">Pause sharing with %1$s</string>
+    <string name="quiet_1">%1$s sees \"Paused until %2$s\", the same as any pause. Nothing says it\'s only for them.</string>
+    <string name="quiet_2">%1$s gets no check-ins, route, live map or alerts until then. Not your SOS either.</string>
+    <string name="quiet_2_sos">%1$s gets no check-ins, route, live map or alerts until then.</string>
+    <string name="quiet_3">Everyone else keeps getting everything as now.</string>
+    <string name="quiet_3_nobody">Nobody else gets your SOS, so for now it would reach nobody.</string>
+    <string name="quiet_sos">Still send %1$s my SOS</string>
+    <string name="quiet_sos_on">On: your SOS goes to %1$s too</string>
+    <string name="quiet_sos_nobody">Off: your SOS would go to nobody</string>
+    <string name="quiet_sos_off">Off: your SOS goes to %1$s</string>
+    <string name="quiet_add_someone">Add someone else you trust, or keep this on.</string>
+    <string name="quiet_button">Pause sharing</string>
+    <string name="pin_next">You\'ll enter your PIN next.</string>
+    <string name="resume_ask">Resume sharing with %1$s?</string>
+    <string name="resume_1">%1$s sees your pause end now.</string>
+    <string name="resume_2">%1$s gets your check-ins, alerts and the rest of their circle again, from now on.</string>
+    <string name="resume">Resume</string>
+    <string name="you_share_with">You share with %1$s</string>
+    <string name="sees_route_live">Sees your route and live map %1$s</string>
+    <string name="quiet_paused_for">Paused for %1$s until %2$s</string>
+
+    <!-- Settings -->
+    <string name="group_dev">Dev build only</string>
+    <string name="sec_places">Home and work</string>
+    <string name="sec_medical">What your people see during an SOS</string>
+    <string name="sec_my_sos">SOS Settings</string>
+    <string name="sec_my_sos_text">Countdown, shake to start, emergency number</string>
+    <string name="sec_inactivity">Inactivity Alerts</string>
+    <string name="sec_fake">A pretend call to get you out of a situation</string>
+    <string name="sec_duress">What happens when you use it</string>
+    <string name="sec_alarms">Alarms and Alerts</string>
+    <string name="sec_auto">Battery and Location Alerts</string>
+    <string name="sec_auto_text">When your battery is low or location is off</string>
+    <string name="sec_texts">Texts</string>
+    <string name="sec_internet">Connection</string>
+    <string name="sec_health">App Health</string>
+    <string name="language">Language</string>
+    <string name="sec_appearance">Appearance</string>
+    <string name="sec_data">Privacy and Data</string>
+    <string name="sec_testing">Testing</string>
+    <string name="sec_testing_text">Every test button, in one place</string>
+    <string name="sec_people_none">Add someone to share with</string>
+    <plurals name="sec_health_line">
+        <item quantity="one">%1$d thing needs attention</item>
+        <item quantity="other">%1$d things need attention</item>
+    </plurals>
+    <string name="sec_night_on">On · %1$s to %2$s</string>
+    <plurals name="sec_inactivity_on">
+        <item quantity="one">On · after %1$d hour</item>
+        <item quantity="other">On · after %1$d hours</item>
+    </plurals>
+    <string name="sec_alarms_work">Work mode on (buzz only)</string>
+    <string name="sec_internet_off">Relay off</string>
+    <string name="sec_internet_not">Not connected</string>
+    <string name="night_lead">While you sleep, your phone keeps an eye out for you.</string>
+    <string name="got_it">Got it</string>
+    <string name="night_turn_on">Turn on night watch</string>
+    <string name="data_delete">Delete location history</string>
+    <string name="data_deleted">Location history deleted.</string>
+    <string name="data_delete_ask">Delete location history?</string>
+    <string name="data_delete_1">Every spot and route saved on this phone is deleted, for good, and the routes others sent you.</string>
+    <string name="data_delete_2">What your people already have stays on their phones: your route goes after a week, your last check-in spot when a newer one comes.</string>
+    <string name="data_delete_3">Nobody is told. Your next check-in has a spot again within about 5 minutes.</string>
+    <string name="delete">Delete</string>
+    <string name="theme">Theme</string>
+    <string name="light_or_dark">Light or dark</string>
+    <string name="mode_system">System</string>
+    <string name="mode_light">Light</string>
+    <string name="mode_dark">Dark</string>
+    <string name="font">Font</string>
+    <string name="language_phone">Same as the phone</string>
+    <string name="language_old_android">On this Android version SafeCircle uses your phone\'s language. Change it in Android\'s settings: System &gt; Languages.</string>
+
+    <!-- Notification channels -->
+    <string name="channel_sync">Sync</string>
+
+    <!-- Design language (M21) -->
+    <string name="where_at">At %1$s · %2$s</string>
+    <string name="accent">Accent colour</string>
+    <string name="accent_lotus">Black / Lotus</string>
+    <string name="accent_indigo">Black / Indigo</string>
+    <string name="hub_title">Safety</string>
+    <string name="hub_hint">Your safety settings</string>
+    <string name="hub_always_on">Always on</string>
+    <string name="night_switch">Watch over my nights</string>
+
+
+
+    <!-- History M22a -->
+    <string name="history_tab_journeys">Journeys</string>
+    <string name="history_tab_places">Places</string>
+    <string name="history_everyone">Everyone</string>
+    <string name="history_show">Show</string>
+    <string name="history_route_km">%1$s · %2$s km</string>
+    <string name="history_view_route">View route</string>
+    <string name="history_quiet">A quiet day</string>
+    <plurals name="history_attention">
+        <item quantity="one">%d thing needed attention</item>
+        <item quantity="other">%d things needed attention</item>
+    </plurals>
+    <plurals name="history_checkins_folded">
+        <item quantity="one">%1$d check-in · %2$s–%3$s</item>
+        <item quantity="other">%1$d check-ins · %2$s–%3$s</item>
+    </plurals>
+    <plurals name="history_hour">
+        <item quantity="one">%1$s, %2$d event</item>
+        <item quantity="other">%1$s, %2$d events</item>
+    </plurals>
+    <string name="history_day_empty">Nothing recorded on this day.</string>
+    <string name="history_day_hidden">Nothing of the kinds you picked on this day.</string>
+    <string name="history_day_before">Day before</string>
+    <string name="history_day_after">Day after</string>
+    <string name="history_event_types">Event types</string>
+    <string name="history_jump">Jump to a day</string>
+    <string name="history_pick_day">Go to day</string>
+    <string name="history_every_checkin">Show every check-in</string>
+    <string name="history_every_checkin_text">Missed check-ins always show.</string>
+    <string name="history_reset_filters">Reset filters</string>
+    <plurals name="history_show_n">
+        <item quantity="one">Show %d event</item>
+        <item quantity="other">Show %d events</item>
+    </plurals>
+
+    <!-- History M22a route of a person -->
+    <string name="history_their_route">%1$s\'s route</string>
+
+    <!-- History M22a still -->
+    <string name="history_route_still">%1$s · stayed near one place</string>
+
+    <!-- History M22a review -->
+    <string name="history_sos_at">SOS at %1$s</string>
+    <string name="history_open">Open</string>
+    <string name="history_closed">Closed</string>
+    <plurals name="history_filters_changed">
+        <item quantity="one">%d filter changed</item>
+        <item quantity="other">%d filters changed</item>
+    </plurals>
+    <!-- overhaul-B -->
+    <string name="sos_restart_text">Your phone restarted during the SOS countdown. Tap Cancel to stop it.</string>
+    <string name="check_still_nobody">Nobody was told</string>
+    <string name="check_still_nobody_text">Your phone was still and the check went unanswered, but none of your circles gets this alert. Choose who in Settings &gt; Circles.</string>
+    <!-- m23a-W -->
+    <string name="audio_title">Live audio and video</string>
+    <string name="audio_fact_encrypted">Encrypted end to end</string>
+    <string name="audio_fact_not_recorded">Not recorded</string>
+    <string name="audio_fact_choice">Your choice</string>
+    <string name="audio_pin_off">Enter your PIN to stop %1$s listening</string>
+    <string name="audio_mic_needed">Allow the microphone, or %1$s can\'t hear you during an SOS.</string>
+    <string name="audio_mic_allow">Allow microphone</string>
+    <string name="audio_bg">Start it with another app open</string>
+    <string name="audio_bg_text">Android only lets the microphone start from SafeCircle\'s own screen. Allow \"Display over other apps\" so an SOS can open that screen by itself. Without it, you get a notification to tap.</string>
+    <string name="audio_bg_allow">Allow</string>
+    <string name="audio_row_on">On for both of you during an SOS</string>
+    <string name="audio_row_waiting">Waiting for %1$s to turn it on</string>
+    <string name="audio_row_asked">%1$s turned it on. Off for you</string>
+    <string name="audio_row_off">Off. %1$s can\'t listen during your SOS</string>
+    <string name="audio_hear_you">Your people can hear you</string>
+    <string name="audio_waiting_people">Waiting for your people</string>
+    <string name="audio_encrypted">Encrypted</string>
+    <string name="audio_not_recording">Not recording</string>
+    <string name="audio_note_text">Live audio while your SOS is on. Nothing is recorded.</string>
+    <string name="audio_tap_title">Tap to start live sound</string>
+    <string name="audio_tap_text">So your people can hear you.</string>
+    <string name="audio_connecting">Connecting to %1$s\'s phone…</string>
+    <string name="audio_failed">Couldn\'t connect. Their location still updates.</string>
+    <string name="audio_stopped">You stopped listening to %1$s.</string>
+    <string name="audio_retry">Try again</string>
+    <string name="audio_listen">Listen live</string>
+    <string name="audio_from">Live audio from %1$s</string>
+    <string name="audio_speaker">Speaker</string>
+    <string name="audio_stop">Stop listening</string>
+    <string name="audio_stop_caption">This only stops the audio for you. It does not end their SOS.</string>
+    <string name="audio_listen_note">Listening to %1$s</string>
+    <string name="audio_listen_note_text">Live audio from their SOS. Nothing is recorded.</string>
+    <string name="audio_they_on">%1$s turned on live audio</string>
+    <string name="audio_they_on_text">During an SOS you can listen live once both of you agree.</string>
+    <string name="audio_they_off">%1$s turned off live audio</string>
+    <string name="audio_they_off_text">Nobody can listen live now. Locations still go.</string>
+    <string name="history_sent_audio">Live audio setting sent to %1$s</string>
+    <string name="history_audio_mine_started">Live audio started · your SOS, %1$s listening</string>
+    <string name="history_audio_mine_ended">Live audio ended · your SOS, %1$s</string>
+    <string name="history_audio_started">Live audio started · %1$s\'s SOS</string>
+    <string name="history_audio_ended">Live audio ended · %1$s\'s SOS</string>
+    <string name="history_audio_they_on">%1$s turned on live audio</string>
+    <string name="history_audio_they_off">%1$s turned off live audio</string>
+    <string name="history_audio_note">This log records times, not audio.</string>
+    <plurals name="audio_listening">
+        <item quantity="one">Live audio · %d listening</item>
+        <item quantity="other">Live audio · %d listening</item>
+    </plurals>
+    <!-- m23a-S -->
+    <string name="power_off_title">%1$s\'s phone is switching off</string>
+    <string name="power_off_text">Battery %1$d%% at %2$s. Tap for directions to where it was.</string>
+    <string name="power_off_text_nospot">Battery %1$d%% at %2$s.</string>
+    <string name="power_on_title">%1$s\'s phone is back on</string>
+    <string name="power_on_text">Battery %1$d%%.</string>
+    <string name="power_on_forced">It may have gone off without warning. Battery %1$d%%.</string>
+    <string name="history_power_off">%1$s\'s phone switched off (%2$d%%)</string>
+    <string name="history_power_on">%1$s\'s phone is back on</string>
+    <string name="history_power_forced">%1$s\'s phone is back on, it went off without warning</string>
+    <string name="history_sent_power">Phone on/off alert sent to %1$s</string>
+    <string name="sec_protect">Theft Protection</string>
+    <string name="sec_protect_text">Alerts and steps if your phone is switched off</string>
+    <string name="protect_off_title">Tell my people if my phone switches off</string>
+    <string name="protect_off_text">Sends your exact spot and battery, if there is time.</string>
+    <string name="protect_on_title">Tell them when it is back on</string>
+    <string name="protect_on_text">Also says if it went off without warning.</string>
+    <string name="protect_limit">Best effort: a phone that is forced off or runs flat can\'t send anything until it is back on.</string>
+    <string name="protect_samsung_title">Samsung: Lock network and security</string>
+    <string name="protect_samsung_text">While your phone is locked, it can\'t be switched off without your PIN.</string>
+    <string name="protect_step_1">Tap \"Open Settings\" below.</string>
+    <string name="protect_step_2">Find \"Lock network and security\" (in \"Lock screen\" &gt; \"Secure lock settings\", or search for it).</string>
+    <string name="protect_step_3">Turn it on and enter your PIN.</string>
+    <string name="protect_samsung_limit">It doesn\'t help while the phone is unlocked, and a forced restart still works.</string>
+    <string name="protect_open">Open Settings</string>
+    <!-- m23a-duress -->
+    <string name="audio_duress">%1$s used the duress PIN to turn off live audio</string>
+    <string name="audio_duress_text">It is still on. They may be in danger.</string>
+    <string name="history_audio_duress">%1$s used the duress PIN to turn off live audio. It is still on.</string>
+    <string name="protect_pin">Enter your PIN to turn this off</string>
+    <string name="protect_duress">%1$s used the duress PIN to turn off shutdown alerts</string>
+    <string name="protect_duress_text">They are still on. They may be in danger.</string>
+    <string name="history_power_duress">%1$s used the duress PIN to turn off shutdown alerts. They are still on.</string>
+    <!-- m23b-V -->
+    <string name="video_switch_caption">Only while live audio is on. The camera opens only when %1$s asks to see.</string>
+    <string name="video_needs_audio">Turn on live audio first. Video only works with it.</string>
+    <string name="video_cam_needed">Allow the camera, or %1$s can\'t see during an SOS.</string>
+    <string name="video_cam_allow">Allow camera</string>
+    <string name="video_pin_off">Enter your PIN to stop %1$s seeing</string>
+    <string name="video_see_you">Your people can see and hear you</string>
+    <string name="video_camera_on">Camera on · %1$s can see</string>
+    <string name="video_show">Show video</string>
+    <string name="video_connecting">Connecting video…</string>
+    <string name="video_live">Live</string>
+    <string name="video_switch_camera">Switch camera</string>
+    <string name="video_stop">Stop video</string>
+    <string name="video_fullscreen">Full screen</string>
+    <string name="video_left">Video stops by itself in %1$d min</string>
+    <string name="video_expired">Video stopped after 10 minutes to save their battery.</string>
+    <string name="video_keep">Keep watching</string>
+    <string name="video_paused_battery">Video paused: their battery is low.</string>
+    <string name="video_paused_heat">Video paused: their phone is too hot.</string>
+    <string name="video_unavailable">Their camera isn\'t available right now. Try again soon.</string>
+    <string name="video_stop_caption">This only stops the audio and video for you. It does not end their SOS.</string>
+    <string name="video_they_on">%1$s allows live audio and video during SOS</string>
+    <string name="video_they_audio_only">%1$s allows live audio only, no video</string>
+    <string name="video_duress">%1$s used the duress PIN to turn off live video</string>
+    <string name="history_video_duress">%1$s used the duress PIN to turn off live video. It is still on.</string>
+    <string name="history_video_mine_started">Video started · your SOS, %1$s watching</string>
+    <string name="history_video_mine_ended">Video ended · your SOS, %1$s</string>
+    <string name="history_video_started">Video started · %1$s\'s SOS</string>
+    <string name="history_video_ended">Video ended · %1$s\'s SOS</string>
+    <!-- duress-R -->
+    <string name="duress_off_text">They used it to turn something off on their phone. It is still on. They may be in danger.</string>
+    <!-- m23b-fix -->
+    <string name="duress_reveal">Show what the duress PIN hid</string>
+    <string name="duress_reveal_text">Needs your PIN. Switches, circles and people that only look off or removed show as they really are again.</string>
+    <string name="duress_revealed">Everything shows as it really is</string>
+
+    <!-- Settings search -->
+    <string name="settings_search">Search settings</string>
+    <string name="settings_search_none">No settings match</string>
+    <string name="settings_search_clear">Clear search</string>
+    <string name="search_kw_people">circle, pair, add, partner, family, invite, remove, qr, your people</string>
+    <string name="search_kw_who">share, sharing, privacy, location, see, visible, who sees what, live view, live map</string>
+    <string name="search_kw_places">home, work, school, arrive, arrival, journey, address</string>
+    <string name="search_kw_medical">medical, blood, allergy, doctor, emergency, emergency info, medical info</string>
+    <string name="search_kw_safety">sos, protection, safe</string>
+    <string name="search_kw_sos">emergency, panic, help, countdown, shake, 112, call, my sos, sos settings</string>
+    <string name="search_kw_night">night, sleep, late, bedtime, check-in</string>
+    <string name="search_kw_inactivity">still, idle, not moving, no movement, hours, inactivity alerts</string>
+    <string name="search_kw_fake">pretend, ring, escape, excuse</string>
+    <string name="search_kw_duress">pin, forced, threat, secret</string>
+    <string name="search_kw_protect">shutdown, power off, switch off, lock, theft, protect your phone, theft protection</string>
+    <string name="search_kw_alarms">sound, volume, ring, mute, loud, silent, work mode, notification, alarms and alerts, missed check-in</string>
+    <string name="search_kw_auto">battery, low battery, location off, sms, automatic, automatic texts, location alerts</string>
+    <string name="search_kw_internet">online, wifi, wi-fi, relay, live map, server, connection, sms, texts, messages, quiet texts</string>
+    <string name="search_kw_health">problems, permissions, battery saving, check, fix, health, app health</string>
+    <string name="search_kw_language">hindi, english, हिन्दी</string>
+    <string name="search_kw_appearance">theme, dark, light, colour, color, font, accent, look</string>
+    <string name="search_kw_data">delete, reset, history, clear, erase, data, privacy, discreet, hide, icon, disguise</string>
+    <string name="search_kw_testing">testing, dev, debug, test</string>
+
+    <!-- Settings: titles' small text and headings (2026-12 reorganisation; safety: native speaker check) -->
+    <string name="sub_safety">Your SOS, checks and phone protection</string>
+    <string name="sub_people">Who you share with</string>
+    <string name="sub_who">Who sees you</string>
+    <string name="sub_alarms">Sounds and volume</string>
+    <string name="sub_internet">Internet, texts and daily limit</string>
+    <string name="sub_health">Anything that needs fixing</string>
+    <string name="sub_language">Choose the app’s language</string>
+    <string name="sub_appearance">Theme, colours and font</string>
+    <string name="sub_data">Discreet mode, history and reset</string>
+    <string name="sub_night">Warns your people if you leave home at night</string>
+    <string name="sub_inactivity">When your phone hasn’t moved for a while</string>
+    <string name="hub_emergency">In an Emergency</string>
+    <string name="hub_checks">Automatic Checks</string>
+    <string name="hub_phone">Phone Security</string>
+    <string name="group_system">System</string>
+    <string name="group_prefs">Preferences</string>
+
+    <!-- Settings front page (safety: native speaker check) -->
+    <string name="sos_pill_ready">SOS ready</string>
+    <string name="sos_pill_people">SOS needs people</string>
+    <string name="sos_pill_sms">SOS needs texts</string>
+    <string name="sos_pill_location">SOS needs location</string>
+    <string name="safety_line_both">My SOS and night watch are ready.</string>
+    <string name="safety_line_sos">My SOS is ready.</string>
+    <string name="safety_line_blocked">SOS can’t send yet.</string>
+    <string name="pill_night_on">Night watch on</string>
+    <string name="pill_night_off">Night watch off</string>
+    <string name="pill_still_on">Inactivity on</string>
+    <string name="pill_still_off">Inactivity off</string>
+
+    <!-- Sharing page (safety: native speaker check) -->
+    <string name="sharing_lead">Choose who can see what about you.</string>
+    <string name="sharing_people">Sharing with</string>
+    <string name="sharing_nothing">Not sharing anything</string>
+    <string name="sharing_live">Live view</string>
+    <string name="sharing_circles">Manage circles</string>
+    <string name="sharing_circles_sub">Add people, move them or change a circle</string>
+
+    <!-- Safety hub tiles -->
+    <string name="hub_tile_sos">Alert your people</string>
+    <string name="hub_tile_medical">What they see in an SOS</string>
+    <string name="hub_tile_fake">A pretend call</string>
+    <string name="hub_tile_night">Checks if you move at night</string>
+    <string name="hub_tile_still">If your phone stays still</string>
+    <string name="hub_tile_auto">Low battery, location off</string>
+    <string name="hub_tile_protect">If your phone is switched off</string>
+
+    <!-- Safety pages design pass (English only for now) -->
+    <string name="how_it_works">How it works</string>
+    <string name="sos_intro">Choose how SOS starts and how your phone responds.</string>
+    <string name="sos_sec_countdown">Countdown</string>
+    <string name="sos_countdown_line">Time you get to cancel an SOS.</string>
+    <string name="sos_sec_start">Starting an SOS</string>
+    <string name="sos_shake_line">Shake your phone to begin the countdown.</string>
+    <string name="sos_qs_title">Add to Quick Settings</string>
+    <string name="sos_qs_line">Add \"%1$s\" to your Quick Settings for easy access.</string>
+    <string name="sos_sec_calling">Calling emergency services</string>
+    <string name="sos_call_line">Choose whether SOS can call %1$s with one tap.</string>
+    <string name="med_intro">Choose what your trusted people can see during an SOS.</string>
+    <string name="med_share_line">Share your medical info with your trusted people when you send an SOS.</string>
+    <string name="med_sec_details">Your medical details</string>
+    <string name="med_hint_allergies">e.g. Peanuts, pollen</string>
+    <string name="med_hint_conditions">e.g. Asthma, diabetes</string>
+    <string name="med_hint_meds">e.g. Inhaler, metformin</string>
+    <string name="med_hint_notes">e.g. Anything important to know</string>
+    <string name="fake_intro">A convincing call, right when you need one.</string>
+    <string name="fake_who_line">The name that shows on the call.</string>
+    <string name="fake_when_title">When should it ring?</string>
+    <string name="fake_when_line">Choose when to receive the call.</string>
+    <string name="fake_home_line">Show a quick Fake Call button on the Home screen.</string>
+    <string name="night_intro">Check in on you at night, in case something seems off.</string>
+    <string name="night_line">Ask if you\'re OK, and let your trusted people know if something seems off.</string>
+    <string name="night_window_title">Night window</string>
+    <string name="night_window_line">The time when Night Watch is active.</string>
+    <string name="still_intro">Check in if your phone stays still for a while in the daytime.</string>
+    <string name="still_line">If your phone hasn\'t moved or been unlocked for a while, it checks if you\'re OK.</string>
+    <string name="still_after_line">How long before it checks on you.</string>
+    <string name="still_shorter">Check after one hour less</string>
+    <string name="still_longer">Check after one hour more</string>
+    <string name="auto_intro">Your people are notified if your phone needs attention.</string>
+    <string name="auto_battery_line">Alert at %1$d%% battery.</string>
+    <string name="auto_location_line">Alert when location is disabled.</string>
+    <string name="protect_intro">Stay informed if your phone loses power or is switched off.</string>
+    <string name="protect_extra_title">Extra protection</string>
+    <string name="protect_show_steps">Show steps</string>
+    <string name="protect_hide_steps">Hide steps</string>
+    <string name="circle_gets_nothing">Nothing is shared yet</string>
+
+    <!-- Circles page blocks -->
+    <string name="circle_sec_checkins">Check-ins</string>
+    <string name="circle_sec_emergency">Emergencies</string>
+    <string name="circle_sec_where">Where you are</string>
+    <string name="circle_sec_where_line">Live view and route always show your exact spot.</string>
+
+    <!-- Circles design -->
+    <string name="circle_people">People</string>
+    <string name="circle_none">No one yet</string>
+    <plurals name="circle_count">
+        <item quantity="one">%d person</item>
+        <item quantity="other">%d people</item>
+    </plurals>
+
+    <!-- Person page design -->
+    <string name="person_you_share">You share with %1$s</string>
+    <string name="person_edit_share">Edit what you share with them</string>
+
+    <!-- Pause page design -->
+    <string name="pause_what_happens">What happens</string>
+
+    <!-- Share page empty state -->
+    <string name="share_already_title">Already sharing</string>
+
+    <!-- Place search -->
+    <string name="places_search">Search for a place</string>
+    <string name="places_search_none">Nothing found. Check the spelling and your internet.</string>
+    <string name="places_name_title">Name this place</string>
+
+    <!-- Place search -->
+    <string name="places_finding">Finding where you are…</string>
+
+    <!-- Settings pages v2: Connection -->
+    <string name="conn_internet">Internet</string>
+    <string name="conn_relay_line">Check-ins, alerts and SOS can also use the internet.</string>
+    <string name="conn_hide_line">Keeps check-ins and alerts out of your Messages app.</string>
+    <string name="conn_texts_today">Texts today</string>
+    <string name="conn_last">Last message from %1$s %2$s</string>
+
+    <!-- Settings pages v2: App Health -->
+    <string name="health_checked">Checked just now</string>
+    <string name="health_needs_fixing">Needs fixing</string>
+    <string name="health_working">Working normally</string>
+    <string name="health_check_again">Check again</string>
+    <string name="health_fix">Fix</string>
+    <string name="health_row_location">Location</string>
+    <string name="health_row_battery">Battery settings</string>
+    <string name="health_row_texts">Text sending</string>
+    <string name="health_row_clock">Phone clock</string>
+
+    <!-- Settings pages v2: Language, Appearance, Privacy -->
+    <string name="language_intro">Changes SafeCircle\'s language on this phone. Everyone sees the app in their own language.</string>
+    <string name="language_current">Currently %1$s</string>
+    <string name="language_applies">Changes take effect immediately.</string>
+    <string name="appearance_accent_line">For icons and small highlights, not safety statuses.</string>
+    <string name="appearance_note2">Green means OK, amber means attention, and red means SOS in every theme.</string>
+    <string name="priv_discreet">Discreet mode</string>
+    <string name="priv_discreet_line">Shows Jotter with a notepad icon on this phone.</string>
+    <string name="priv_data">Your data</string>
+    <string name="priv_history">Location history</string>
+    <string name="priv_history_line">Kept on this phone for 30 days. Other people\'s routes for a week.</string>
+    <string name="priv_remove">Delete and reset</string>
+    <string name="priv_delete_line">Removes saved locations from this phone.</string>
+    <string name="priv_reset_line">Starts SafeCircle setup over.</string>
+
+    <!-- Settings pages v2: plural -->
+    <plurals name="health_fix_count">
+        <item quantity="one">%1$d thing needs fixing</item>
+        <item quantity="other">%1$d things need fixing</item>
+    </plurals>
+
+    <!-- Accent: black and white -->
+    <string name="accent_mono">Black / White</string>
+
+    <!-- Person screen v2 -->
+    <string name="person_sharing">Sharing</string>
+
+    <!-- Live audio and video page v2 -->
+    <string name="av_intro">During an SOS, you can let %1$s listen or see through your camera.</string>
+    <string name="av_audio_line">Only during your SOS.</string>
+    <string name="av_pill_on">%1$s: On</string>
+    <string name="av_pill_off">%1$s: Off</string>
+    <string name="av_both">Works only when both are on</string>
+    <string name="av_note">Only available during an SOS. Neither audio nor video is recorded. Either of you can turn this off at any time.</string>
+
+    <!-- Live audio and video page v2b -->
+    <string name="av_listen">Let %1$s listen</string>
+    <string name="av_see">Let %1$s see through my camera</string>
+
+    <!-- Pause page (design pass) -->
+    <string name="pause_intro">Take a break from check-ins and location saving.</string>
+    <string name="pause_told_title">%1$s will be told</string>
+    <string name="pause_told_line">They\'ll know you\'ve paused and when check-ins are due to resume.</string>
+    <string name="pause_sos_always">SOS always works.</string>
+    <plurals name="pause_for_hours">
+        <item quantity="one">Pause for %d hour</item>
+        <item quantity="other">Pause for %d hours</item>
+    </plurals>
+    <string name="pause_until_time">Pause until %1$s</string>
+
+    <!-- Journey page (design pass) -->
+    <string name="journey_intro">Get a little extra safety while you\'re on the move.</string>
+
+    <!-- How it works (pages) -->
+    <string name="people_how">Everyone you add pairs with you one to one by scanning a QR code, so only people you meet in person can join. A circle (Family, Friends and so on) decides what its people get from you: check-ins, alerts, SOS, your route and live view. Move someone to another circle to change what they get.</string>
+    <string name="circle_how">A circle is a group of people who all get the same things from you. Change what the circle shares and it changes for everyone in it at once. To change what one person gets, move them to another circle.</string>
+
+    <!-- Work mode timer -->
+    <string name="work_ask">Work mode for how long?</string>
+    <string name="work_forever">Until I turn it off</string>
+    <string name="work_on_until">On until %1$s, only a hard buzz for an SOS. Tap to change.</string>
+    <string name="work_on_forever">On until you turn it off, only a hard buzz for an SOS. Tap to change.</string>
+    <string name="sync_work_until">Work mode until %1$s</string>
+    <string name="sec_alarms_work_until">Work mode until %1$s (buzz only)</string>
+
+    <!-- Route day -->
+    <plurals name="route_trips">
+        <item quantity="one">%1$d trip</item>
+        <item quantity="other">%1$d trips</item>
+    </plurals>
+    <plurals name="route_stops">
+        <item quantity="one">%1$d stop</item>
+        <item quantity="other">%1$d stops</item>
+    </plurals>
+    <string name="route_one_place">Stayed in one place</string>
+    <string name="route_stop_number">Stop %1$d</string>
+    <string name="route_yours">%1$s (your place)</string>
+    <string name="route_km">%1$s km</string>
+    <string name="route_hours_minutes">%1$d h %2$d min</string>
+    <string name="route_stopped_for">Stopped here for %1$s</string>
+    <string name="route_stopped_times">Stopped here %1$d times, %2$s in all</string>
+    <string name="route_here_since">Here since %1$s</string>
+    <string name="route_gap">No location saved</string>
+    <string name="route_recorded">Recorded path</string>
+    <string name="history_earlier">‹ Earlier</string>
+    <string name="history_later">Later ›</string>
+    <string name="route_show_day">Show the day</string>
+    <plurals name="route_jumps">
+        <item quantity="one">%1$d brief jump</item>
+        <item quantity="other">%1$d brief jumps</item>
+    </plurals>
+    <string name="route_jumps_text">Up to %1$d m away. Often just the phone guessing wrong.</string>
+    <string name="route_loose">The phone put you here for a moment at %1$s. Often a mistake.</string>
+    <string name="route_last_seen">Last spot at %1$s</string>
+    <string name="route_then">Around here at %1$s</string>
+    <string name="history_on_map">Shows where on the map</string>
+    <string name="live_you">This phone, right now</string>
+
+    <!-- Work mode sheet -->
+    <string name="work_sheet_line">If someone sends an SOS, your phone buzzes hard and doesn\'t ring.</string>
+    <string name="work_now_until">On now, until %1$s</string>
+    <string name="work_now">On now, until you turn it off</string>
+    <plurals name="work_hours">
+        <item quantity="one">hour</item>
+        <item quantity="other">hours</item>
+    </plurals>
+    <string name="work_end">Turn off now</string>
+    <string name="work_end_line">An SOS rings out loud again</string>
+
+    <!-- Work mode end -->
+    <string name="work_end_ring">Ring when Work mode ends</string>
+    <string name="work_end_ring_line">If someone\'s SOS is still not opened by then, it rings out loud, even on Mute. Off: it keeps buzzing.</string>
+</resources>

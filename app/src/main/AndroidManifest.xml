@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Camera: to scan the partner's pairing code, inside the app; and (m23b-V) live SOS video, only during an SOS,
+         only for people who agreed on both phones, only while one of them asks to see. Nothing is recorded. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <!-- Internet relay (end-to-end encrypted) and map pictures. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Location logging: always-on foreground service, restarted after reboot. -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <!-- Encrypted check-in texts. Every incoming text is offered to us; all but "SC2 ..." are ignored unread. -->
+    <uses-permission android:name="android.permission.SEND_SMS" />
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+
+    <!-- SOS: silent vibrating countdown, the service stays awake while repeats are due, screens over the lock screen. -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+
+    <!-- "Call 112 directly" (off by default): the permission is only asked for when the user switches it on. -->
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+
+    <!-- m23a-W: live SOS audio. Microphone only during an SOS, only for people who agreed on both phones (asked for
+         when the user switches it on); playback of someone's SOS; "Display over other apps" (optional) lets an SOS
+         that starts in the background open the SOS screen, the only place Android lets the microphone start. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Backups off: pairing keys and PIN hashes must never leave this phone. -->
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="SafeCircle"
+        android:localeConfig="@xml/locales_config"
+        android:theme="@style/Theme.SafeCircle">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" />
+        <!-- Discreet mode (Discreet.kt) switches between these two launcher entries; exactly one is enabled. -->
+        <activity-alias
+            android:name=".LauncherDefault"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher"
+            android:label="SafeCircle"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".LauncherJotter"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_jotter"
+            android:label="Jotter"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <service
+            android:name=".SyncService"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+        <!-- Exported so the system can deliver these; all four actions are protected, so no other app can send them. -->
+        <receiver
+            android:name=".BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <!-- Only the system (holder of BROADCAST_SMS) can deliver to this. -->
+        <receiver
+            android:name=".SmsReceiver"
+            android:exported="true"
+            android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter>
+                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name=".SmsSentReceiver"
+            android:exported="false" />
+        <receiver
+            android:name=".CheckInReceiver"
+            android:exported="false" />
+        <!-- The one-tap answers on a quick message's notification (M15). -->
+        <receiver
+            android:name=".ReplyReceiver"
+            android:exported="false" />
+        <!-- Own task, kept out of Recents: after a cancel (real or duress) there is nothing of it to find. -->
+        <activity
+            android:name=".SosActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:taskAffinity="" />
+        <receiver
+            android:name=".SosReceiver"
+            android:exported="false" />
+        <!-- "Send my code": shares the pairing QR picture from the app's cache. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="app.safecircle.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/share_paths" />
+        </provider>
+        <!-- Hidden texts: data SMS to SafeCircle's port (Sms.PORT). Only the system can deliver them. -->
+        <receiver
+            android:name=".DataSmsReceiver"
+            android:exported="true"
+            android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter>
+                <action android:name="android.intent.action.DATA_SMS_RECEIVED" />
+                <data android:scheme="sms" android:host="*" android:port="7101" />
+            </intent-filter>
+        </receiver>
+        <!-- Night watch start, pause end, trip timer, missed check-in, "Are you OK?" deadline. -->
+        <receiver
+            android:name=".WatchReceiver"
+            android:exported="false" />
+        <service
+            android:name=".SosTile"
+            android:exported="true"
+            android:icon="@drawable/ic_sos"
+            android:label="SOS"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+        <service
+            android:name=".ShakeTile"
+            android:exported="true"
+            android:icon="@drawable/ic_shake"
+            android:label="@string/tile_shake"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data android:name="android.service.quicksettings.TOGGLEABLE_TILE" android:value="true" />
+        </service>
+        <!-- "Work mode: for how long?", opened by its tile over whatever is on screen. Own task, out of Recents. -->
+        <activity
+            android:name=".WorkActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.SafeCircle.Clear" />
+        <service
+            android:name=".WorkTile"
+            android:exported="true"
+            android:icon="@drawable/ic_work"
+            android:label="@string/tile_work"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data android:name="android.service.quicksettings.TOGGLEABLE_TILE" android:value="true" />
+        </service>
+        <receiver
+            android:name=".SosWidget"
+            android:exported="true"
+            android:label="SOS">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/sos_widget" />
+        </receiver>
+        <!-- Fake call: a pretend incoming call over the lock screen. Own task, out of Recents. -->
+        <activity
+            android:name=".FakeCallActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:taskAffinity="" />
+        <receiver
+            android:name=".FakeCallReceiver"
+            android:exported="false" />
+        <service
+            android:name=".FakeCallTile"
+            android:exported="true"
+            android:icon="@drawable/ic_call"
+            android:label="@string/fake_call"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+        <!-- m23a-W: live SOS audio, sending (microphone) and listening (playback). -->
+        <service
+            android:name=".AudioService"
+            android:exported="false"
+            android:foregroundServiceType="microphone|camera" />
+        <service
+            android:name=".ListenService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+        <!-- The Stop button on the "is viewing your location" notification. -->
+        <receiver
+            android:name=".LiveReceiver"
+            android:exported="false" />
+    </application>
+</manifest>

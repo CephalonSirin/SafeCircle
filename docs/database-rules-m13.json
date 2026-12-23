@@ -1,0 +1,8 @@
+{"rules": {"r": {"$room": {"$box": {"$dir": {
+  ".read": "auth != null && $room.length == 22 && ($box == 'm' || $box == 'w' || $box == 'v' || $box == 't' || $box == 'h' || $box == 'e' || $box == 'p' || $box == 'c')",
+  ".indexOn": "t",
+  "$key": {
+    ".write": "auth != null && $room.length == 22 && $room.matches(/^[A-Za-z0-9_-]+$/) && ($box == 'm' || $box == 'w' || $box == 'v' || $box == 't' || $box == 'h' || $box == 'e' || $box == 'p' || $box == 'c') && $dir.length == 11 && $dir.matches(/^[A-Za-z0-9_-]+$/) && $key.length <= 8 && $key.matches(/^[A-Za-z0-9_-]+$/)",
+    ".validate": "newData.hasChildren(['t', 'd']) && newData.child('t').val() == now && newData.child('d').isString() && (($box != 'h' && $box != 'e' && $box != 'p' && $box != 'c' && newData.child('d').val().length == 155) || ($box == 'h' && newData.child('d').val().length == 1403) || ($box == 'e' && newData.child('d').val().length == 720) || ($box == 'p' && newData.child('d').val().length == 8232) || ($box == 'c' && newData.child('d').val().length == 4134))",
+    "t": {".validate": true}, "d": {".validate": true}, "$other": {".validate": false}
+  }}}}}}}

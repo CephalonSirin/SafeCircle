@@ -1,0 +1,1418 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hindi. Draft by Claude (M20); lines marked "safety" need a native speaker check before release. -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Names (People.names) -->
+    <string name="nobody">कोई नहीं</string>
+    <string name="names_one">%1$s</string>
+    <string name="names_two">%1$s और %2$s</string>
+    <string name="names_three">%1$s, %2$s और %3$s</string>
+    <plurals name="names_more">
+        <item quantity="one">%1$s, %2$s और %3$d अन्य</item>
+        <item quantity="other">%1$s, %2$s और %3$d अन्य</item>
+    </plurals>
+
+    <!-- Health (Settings > Health) -->
+    <string name="your_partner">आपके साथी</string>
+    <string name="health_open_app_settings">ऐप सेटिंग खोलें</string>
+    <string name="health_allow">अनुमति दें</string>
+    <string name="health_location_off">लोकेशन बंद है</string>
+    <string name="health_location_off_text">SafeCircle आपकी जगह सेव नहीं कर पा रहा, और %1$s को बता दिया गया है।</string>
+    <string name="health_location_off_button">लोकेशन चालू करें</string>
+    <string name="health_precise_off">सटीक लोकेशन बंद है</string>
+    <string name="health_precise_off_text">अंदाज़न लोकेशन रात की निगरानी के लिए काफ़ी नहीं है। ऐप सेटिंग में: 1. \"अनुमतियां\" पर टैप करें। 2. \"लोकेशन\" पर टैप करें। 3. \"सटीक लोकेशन का इस्तेमाल करें\" चालू करें।</string>
+    <string name="health_always_off">लोकेशन \"हमेशा अनुमति दें\" पर नहीं है</string>
+    <string name="health_always_off_text">इसके बिना, फ़ोन रीस्टार्ट होने के बाद ऐप खोलने तक कुछ सेव नहीं होता। ऐप सेटिंग में: 1. \"अनुमतियां\" पर टैप करें। 2. \"लोकेशन\" पर टैप करें। 3. \"हमेशा अनुमति दें\" चुनें।</string>
+    <string name="health_service_stopped">लोकेशन सेव होना रुक गया है</string>
+    <string name="health_service_stopped_text">शायद Android ने इसे बंद कर दिया। इसे अभी फिर से शुरू करें।</string>
+    <string name="health_restart">फिर से शुरू करें</string>
+    <string name="health_sms_off">मैसेज की अनुमति नहीं है</string>
+    <string name="health_sms_off_text">चेक-इन और अलर्ट मैसेज से जाते हैं। ऐप सेटिंग में: 1. \"अनुमतियां\" पर टैप करें। 2. \"SMS\" पर टैप करें। 3. \"अनुमति दें\" चुनें। अगर ऐप किसी फ़ाइल से इंस्टॉल हुआ है, तो पहले ⋮ और \"प्रतिबंधित सेटिंग की अनुमति दें\" पर टैप करें।</string>
+    <string name="health_sms_failing">मैसेज नहीं जा रहे</string>
+    <string name="health_alarms_off">चेक-इन देर से जा सकते हैं</string>
+    <string name="health_alarms_off_text">SafeCircle के लिए \"अलार्म और रिमाइंडर\" चालू करें, वरना फ़ोन के आराम करते समय हर घंटे के चेक-इन देर से जा सकते हैं और %1$s को गलत अलार्म मिल सकता है।</string>
+    <string name="health_battery">बैटरी बचत SafeCircle को रोक सकती है</string>
+    <string name="health_battery_text">फ़ोन के आराम करते समय Android, SafeCircle को बंद कर सकता है। \"अनुमति दें\" पर टैप करें, या ऐप की बैटरी सेटिंग में \"बिना पाबंदी\" चुनें।</string>
+    <string name="health_perms">Android अनुमतियां वापस ले सकता है</string>
+    <string name="health_perms_text">\"इस्तेमाल न होने पर ऐप की अनुमतियां हटाएं\" बंद करें, ताकि लोकेशन और मैसेज की अनुमति बनी रहे।</string>
+    <string name="health_open">खोलें</string>
+    <string name="health_notes_off">सूचनाएं बंद हैं</string>
+    <string name="health_notes_off_text">आपको अलर्ट नहीं दिखेंगे, और \"सिंक चालू है\" वाली सूचना छिपी रहेगी।</string>
+    <string name="health_open_notifications">सूचना सेटिंग खोलें</string>
+    <string name="health_channel_off">एक तरह का अलर्ट बंद है</string>
+    <string name="health_channel_off_text">SafeCircle की एक तरह की सूचना ब्लॉक है, इसलिए कोई SOS या अलर्ट बिना आवाज़ के आ सकता है। सभी चालू करें।</string>
+    <string name="health_full_screen">फ़ुल-स्क्रीन अलर्ट बंद हैं</string>
+    <string name="health_full_screen_text">\"क्या आप ठीक हैं?\" और SOS अलर्ट लॉक स्क्रीन के ऊपर नहीं खुल सकते।</string>
+    <string name="health_clock">%1$s के मैसेज अनदेखे किए जा रहे हैं</string>
+    <string name="health_clock_text">दोनों में से किसी एक फ़ोन की तारीख या समय गलत लगता है। दोनों पर अपने-आप तारीख और समय चालू करें।</string>
+    <string name="health_open_date">तारीख की सेटिंग खोलें</string>
+    <string name="health_quiet_failed">छिपे मैसेज नहीं पहुंचे</string>
+    <string name="health_quiet_failed_text">इनकी जगह सामान्य मैसेज भेजे जा रहे हैं, इसलिए वे मैसेज ऐप में दिखते हैं। फिर से कोशिश के लिए \"SafeCircle के मैसेज छिपाएं\" (मैसेज टैब) को बंद करके फिर चालू करें।</string>
+    <string name="health_sms_why_blocked">Android ने नहीं भेजा: SMS की अनुमति नहीं है, या SIM नहीं है।</string>
+    <string name="health_sms_why_radio">फ़ोन का रेडियो बंद है (शायद हवाई जहाज़ मोड?)।</string>
+    <string name="health_sms_why_signal">सिग्नल नहीं है।</string>
+    <string name="health_sms_why_limit">Android ने मैसेज रोक लिया (थोड़े समय में बहुत ज़्यादा मैसेज)।</string>
+    <string name="health_sms_why_other">Android मैसेज नहीं भेज सका (गड़बड़ी %1$d)। अक्सर इसकी वजह बिना SMS पैक वाला SIM होता है।</string>
+    <string name="health_all_good">सब ठीक है</string>
+    <!-- overhaul-D -->
+    <string name="health_nobody">आपके चेक-इन या SOS किसी को नहीं मिलते</string>
+    <string name="health_nobody_text">इस फ़ोन से कोई जुड़ा नहीं है, इसलिए चेक-इन, अलर्ट और SOS कहीं नहीं जाते। किसी भरोसेमंद व्यक्ति को जोड़ें।</string>
+    <string name="health_add_someone">किसी को जोड़ें</string>
+    <string name="health_restricted">बैटरी का उपयोग \"प्रतिबंधित\" पर है</string>
+    <string name="health_restricted_text">Android बैकग्राउंड में SafeCircle को रोक देता है, इसलिए चेक-इन और अलर्ट रुक सकते हैं। ऐप सेटिंग में: 1. \"बैटरी\" पर टैप करें। 2. \"बिना पाबंदी\" चुनें।</string>
+    <string name="health_slept">SafeCircle कुछ समय के लिए बंद रहा</string>
+    <string name="health_slept_text">%1$s से ऐप दोबारा खोलने तक कुछ नहीं चला, इसलिए कोई चेक-इन नहीं गया। शायद Android की बैटरी बचत ने इसे सुला दिया। Samsung पर: सेटिंग > बैटरी > बैकग्राउंड उपयोग सीमाएं > कभी न सोने वाले ऐप, SafeCircle जोड़ें। ऐप की बैटरी सेटिंग में \"बिना पाबंदी\" भी चुनें।</string>
+    <string name="health_play">Google Play सेवाएं बंद हैं या नहीं हैं</string>
+    <string name="health_play_text">आपकी लोकेशन फ़ोन के अपने GPS से आती है, जो धीमी हो सकती है और घर के अंदर कम सटीक। Google Play सेवाएं चालू करें या अपडेट करें।</string>
+    <string name="health_relay">कुछ समय से इंटरनेट कनेक्शन नहीं है</string>
+    <string name="health_relay_text">चेक-इन, रास्ता और लाइव व्यू इंटरनेट से नहीं जा सकते, इसलिए सिर्फ़ टेक्स्ट जाते हैं। मोबाइल डेटा या Wi-Fi जांचें।</string>
+    <string name="health_open_network">नेटवर्क सेटिंग खोलें</string>
+
+    <!-- Discreet mode -->
+    <string name="discreet_title">SafeCircle का नाम और आइकन छिपाएं</string>
+    <string name="discreet_text">सिर्फ़ इस फ़ोन पर। होम स्क्रीन और हाल के ऐप में नोटपैड आइकन के साथ \"Jotter\" दिखेगा। आइकन कुछ सेकंड में बदलता है।</string>
+    <string name="discreet_hint">सूचनाओं, Android की अपनी सेटिंग और ऐप के अंदर अब भी SafeCircle लिखा रहेगा। आपके लोगों का ऐप जैसा है वैसा रहेगा। बदलने पर ऐप एक बार बंद हो सकता है, और पुराने आइकन का पिन किया हुआ शॉर्टकट काम नहीं करेगा।</string>
+
+    <!-- Pairing -->
+    <string name="pair_not_a_code">यह SafeCircle का जोड़ने वाला कोड नहीं है।</string>
+    <string name="pair_own_code">यह इसी फ़ोन का कोड है। दूसरे व्यक्ति का फ़ोन स्कैन करें।</string>
+    <string name="pair_start_over">दोनों फ़ोन पर \"फिर से शुरू करें\" पर टैप करें और दोबारा कोशिश करें।</string>
+    <string name="pair_failed">वह कोड काम नहीं किया। फिर से स्कैन करें।</string>
+
+    <!-- Pairing code (QR) -->
+    <string name="qr_send_code">अपना कोड भेजें</string>
+    <string name="qr_point_camera">कैमरा उनके कोड की ओर करें</string>
+    <string name="cancel">रद्द करें</string>
+
+    <!-- Relay and live view -->
+    <string name="relay_sign_in_failed">रिले में साइन इन नहीं हो सका (%1$s)</string>
+    <string name="relay_not_set_up">इस बिल्ड में रिले सेट नहीं है</string>
+    <string name="live_view">लाइव मैप</string>
+    <plurals name="live_viewing">
+        <item quantity="one">%1$s आपकी लोकेशन देख रहे हैं</item>
+        <item quantity="other">%1$s आपकी लोकेशन देख रहे हैं</item>
+    </plurals>
+    <string name="live_viewing_text">मैप बंद करते ही लाइव मैप अपने-आप रुक जाता है।</string>
+    <string name="stop">रोकें</string>
+
+    <!-- Sync note -->
+    <string name="sync_active">सिंक चालू है</string>
+    <string name="sync_shake_off">हिलाकर SOS बंद</string>
+    <string name="sync_work_on">काम मोड चालू</string>
+
+    <!-- Themes and fonts -->
+    <string name="theme_quiet">शांत संकेत</string>
+    <string name="theme_ink">स्याही और कागज़</string>
+    <string name="theme_stone">पत्थर और पेट्रोल</string>
+    <string name="font_figtree">दोस्ताना और साफ़</string>
+    <string name="font_nunito">नरम और गोल</string>
+    <string name="font_atkinson">आसानी से पढ़ने के लिए बना</string>
+
+    <!-- Place alerts -->
+    <string name="place_left">%1$s, %2$s से निकल गए</string>
+    <string name="place_got_home">%1$s घर पहुंच गए</string>
+    <string name="place_got_to">%1$s, %2$s पहुंच गए</string>
+
+    <!-- Circles -->
+    <string name="circle_partner">साथी</string>
+    <string name="circle_family">परिवार</string>
+    <string name="circle_friends">दोस्त</string>
+    <string name="circle_fallback">सर्कल</string>
+
+    <!-- Reset -->
+    <string name="reset_pin">रीसेट करने के लिए अपना PIN डालें</string>
+    <string name="reset_title">रीसेट करें और फिर से सेट करें</string>
+    <string name="reset_text_paired">इससे इस फ़ोन से हर जोड़ (%1$s के साथ), दोनों PIN और आपकी लोकेशन हिस्ट्री मिट जाएगी, फिर सेटअप शुरू से होगा। उन्हें बताया जाएगा कि आपने जोड़ हटा दिया (अगर सिग्नल हो), और उन्हें फिर से जोड़ना होगा। सिर्फ़ एक व्यक्ति को हटाने के लिए सेटिंग &gt; लोग इस्तेमाल करें।</string>
+    <string name="reset_text">इससे इस फ़ोन से दोनों PIN और आपकी लोकेशन हिस्ट्री मिट जाएगी, फिर सेटअप शुरू से होगा। सिर्फ़ एक व्यक्ति को हटाने के लिए सेटिंग &gt; लोग इस्तेमाल करें।</string>
+    <string name="continue_">आगे बढ़ें</string>
+
+    <!-- Quick messages, whereabouts, journey reasons -->
+    <string name="quick_are_you_ok">क्या आप ठीक हैं?</string>
+    <string name="quick_im_ok">मैं ठीक हूं</string>
+    <string name="quick_call_me">मुझे कॉल करें</string>
+    <string name="quick_on_my_way">रास्ते में हूं</string>
+    <string name="quick_home_safe">घर सुरक्षित पहुंच गया/गई</string>
+    <string name="via_internet">इंटरनेट से</string>
+    <string name="via_text">मैसेज से</string>
+    <string name="where_saved_place">एक सेव की हुई जगह</string>
+    <string name="where_m">आपसे %1$d मीटर दूर</string>
+    <string name="where_km">आपसे %1$s किमी दूर</string>
+    <string name="reason_walking">पैदल घर</string>
+    <string name="reason_cab">कैब में</string>
+    <string name="reason_running">दौड़ रहे हैं</string>
+    <string name="reason_late_shift">देर की शिफ़्ट</string>
+    <string name="reason_walking_words">पैदल घर जा रहे थे</string>
+    <string name="reason_cab_words">कैब में थे</string>
+    <string name="reason_running_words">दौड़ने निकले थे</string>
+    <string name="reason_late_shift_words">देर की शिफ़्ट में थे</string>
+
+    <!-- Feature intros -->
+    <string name="intro_night_1">%1$s से %2$s तक, आपका फ़ोन हर 5 मिनट में आपकी जगह नोट करता है। सिर्फ़ इसी फ़ोन पर।</string>
+    <string name="intro_night_2_nobody">अगर आप अपनी जगह से %1$d मीटर से ज़्यादा दूर जाते हैं, तो फ़ोन पूछता है \"क्या आप ठीक हैं?\"। अभी किसी को बताया नहीं जाता: सेटिंग &gt; लोग में चुनें।</string>
+    <string name="intro_night_2">अगर आप अपनी जगह से %1$d मीटर से ज़्यादा दूर जाते हैं, तो फ़ोन पूछता है \"क्या आप ठीक हैं?\" और %2$s को बताता है कि आप हिले।</string>
+    <string name="intro_night_3">%1$d मिनट में जवाब नहीं: उन्हें आपका SOS मिलता है।</string>
+    <string name="intro_journey_1">बताएं कि आप कहां जा रहे हैं और कब तक पहुंचेंगे। शुरू करने पर किसी को नहीं बताया जाता।</string>
+    <string name="intro_journey_2">अगर आपको देर हो, आप %1$d मिनट रुक जाएं या गलत दिशा में जाएं, तो फ़ोन पहले पूछता है \"क्या आप ठीक हैं?\"।</string>
+    <string name="intro_journey_3_nobody">अभी किसी को बताया नहीं जाता: सेटिंग &gt; लोग में चुनें। पहुंचते ही यह अपने-आप खत्म हो जाता है।</string>
+    <string name="intro_journey_3_one">%1$d मिनट में जवाब नहीं: %2$s को आपकी जगह के साथ बताया जाता है। पहुंचते ही यह अपने-आप खत्म हो जाता है।</string>
+    <string name="intro_journey_3_many">%1$d मिनट में जवाब नहीं: %2$s को आपकी जगह के साथ बताया जाता है। पहुंचते ही यह अपने-आप खत्म हो जाता है।</string>
+    <string name="intro_places_1">घर या दफ़्तर जैसी जगह सेव करें। यह इसी फ़ोन पर रहती है।</string>
+    <string name="intro_places_2_nobody">आपके पहुंचने या निकलने पर लोगों को बताने के लिए, सेटिंग &gt; लोग में किसी सर्कल के लिए \"जगह पर पहुंचना\" चालू करें।</string>
+    <string name="intro_places_2_one">आपके पहुंचने या निकलने पर %1$s को चुपचाप पता चलता है।</string>
+    <string name="intro_places_2_many">आपके पहुंचने या निकलने पर %1$s को चुपचाप पता चलता है।</string>
+    <string name="intro_places_3">आपका फ़ोन यह खुद पता करता है। कोई पता कभी ऑनलाइन नहीं खोजा जाता।</string>
+    <string name="intro_live_1">%1$s देख सकते हैं कि आप देख रहे हैं।</string>
+    <string name="intro_live_2">इसे बंद करने के एक-दो मिनट बाद यह रुक जाता है।</string>
+    <string name="close">बंद करें</string>
+    <string name="not_now">अभी नहीं</string>
+
+    <!-- SOS: countdown preview, delivery, notifications (safety: native speaker check) -->
+    <string name="sos_preview_repeats">आपके सुरक्षित बताने तक, पहले हर 2 मिनट, फिर हर 10 मिनट नए अपडेट</string>
+    <string name="sos_preview_both">दोनों</string>
+    <string name="sos_preview_all">सभी %1$d</string>
+    <string name="sos_preview_text_net">%1$s को आपकी ताज़ा लोकेशन के साथ एक मैसेज और एक इंटरनेट अलर्ट जाता है</string>
+    <string name="sos_preview_text">%1$s को आपकी ताज़ा लोकेशन के साथ एक मैसेज जाता है</string>
+    <string name="sos_preview_live_all">वे सभी आपका लाइव मैप खोल सकते हैं</string>
+    <string name="sos_preview_live">%1$s आपका लाइव मैप खोल सकते हैं</string>
+    <string name="sos_preview_medical">आपकी आपातकालीन जानकारी भी साथ जाती है</string>
+    <string name="sos_state_waiting">इंतज़ार</string>
+    <string name="sos_state_sent">भेजा गया</string>
+    <string name="sos_state_reached">पहुंचा</string>
+    <string name="sos_state_opened">खोला गया</string>
+    <string name="sos_line_sent_both">मैसेज और इंटरनेट से भेजा गया</string>
+    <string name="sos_line_sent_text">मैसेज से भेजा गया</string>
+    <string name="sos_line_sent_net">इंटरनेट से भेजा गया</string>
+    <string name="sos_line_receipt">%1$s के फ़ोन तक पहुंचा (मैसेज रसीद)</string>
+    <string name="sos_line_online">ऑनलाइन मिल गया</string>
+    <string name="sos_line_opened">आपका SOS खोला</string>
+    <string name="sos_line_waiting">भेजने के लिए सिग्नल का इंतज़ार</string>
+    <string name="sos_line_trying">अभी नहीं पहुंचा। हम कोशिश करते रहेंगे।</string>
+    <string name="sos_cancelled_line">हमने %1$s को बता दिया है कि आप सुरक्षित हैं।</string>
+    <string name="channel_sos_alarm">आपके लोगों का SOS (अलार्म)</string>
+    <string name="channel_sos">आपके लोगों का SOS</string>
+    <string name="channel_countdown">SOS उलटी गिनती</string>
+    <string name="channel_alerts">आपके लोगों के अलर्ट</string>
+    <string name="channel_checks">\"क्या आप ठीक हैं?\" जांच</string>
+    <string name="sos_partner_safe">%1$s ने बताया कि वे सुरक्षित हैं</string>
+    <string name="sos_partner_safe_text">उनका SOS खत्म हो गया है।</string>
+    <string name="sos_practice_from">%1$s का अभ्यास अलर्ट</string>
+    <string name="sos_practice_from_text">बस एक जांच। उनका SOS ऐसे बजेगा।</string>
+    <string name="sos_partner_duress">%1$s ने अपना दबाव PIN इस्तेमाल किया</string>
+    <string name="sos_partner_duress_text">वे अब भी खतरे में हो सकते हैं। उनकी जगह देखने के लिए टैप करें।</string>
+    <string name="sos_partner_sent">%1$s ने SOS भेजा</string>
+    <string name="sos_partner_sent_text">उनकी जगह देखने के लिए टैप करें।</string>
+    <string name="sos_shake_title">%1$s को SOS भेजा जा रहा है</string>
+    <string name="sos_shake_text">फ़ोन हिलाया गया। रोकने के लिए \"रद्द करें\" पर टैप करें।</string>
+
+    <!-- Are you OK? checks on this phone (safety: native speaker check) -->
+    <string name="check_title">क्या आप ठीक हैं?</string>
+    <string name="check_night_text">आप घर से दूर चले गए हैं। ठीक होने पर टैप करें, वरना 2 मिनट में %1$s को SOS जाएगा।</string>
+    <string name="check_still_text">आपका फ़ोन %1$d घंटे से नहीं हिला है। ठीक होने पर टैप करें, वरना 5 मिनट में %2$s को बताया जाएगा।</string>
+    <string name="check_trip_stopped">आप 10 मिनट से नहीं हिले हैं।</string>
+    <string name="check_trip_away_from">आप 10 मिनट से %1$s से दूर जा रहे हैं।</string>
+    <string name="check_trip_away">आप 10 मिनट से अपनी मंज़िल से दूर जा रहे हैं।</string>
+    <string name="check_trip_late">%1$s बज चुके हैं, जब आपको पहुंचना था।</string>
+    <string name="check_trip_told">%1$s को बताया गया कि आपको मदद चाहिए हो सकती है। ठीक होने पर टैप करें।</string>
+    <string name="check_trip_text">%1$s \"मैं ठीक हूं\" पर टैप करें, वरना 5 मिनट में %2$s को बताया जाएगा।</string>
+    <string name="check_im_ok">मैं ठीक हूं</string>
+    <string name="check_im_here">मैं पहुंच गया/गई</string>
+    <string name="check_im_back">मैं लौट आया/आई</string>
+    <string name="trip_arrived">अच्छा हुआ आप पहुंच गए</string>
+    <string name="trip_arrived_text">पहुंचते ही आपका सफ़र खत्म हो गया।</string>
+
+    <!-- Alerts about your people (safety: native speaker check) -->
+    <string name="alert_missed">%1$s का कोई चेक-इन नहीं</string>
+    <string name="alert_missed_text">%1$s के बाद से कुछ नहीं। उनका फ़ोन बंद हो सकता है या सिग्नल नहीं है।</string>
+    <string name="alert_sharing_route">%1$s आपके साथ अपना रास्ता शेयर कर रहे हैं</string>
+    <string name="alert_sharing_route_trip">उनके पहुंचने तक। मैप पर उन्हें देखने के लिए उनका पेज खोलें।</string>
+    <string name="alert_sharing_route_until">%1$s तक। मैप पर उन्हें देखने के लिए उनका पेज खोलें।</string>
+    <string name="alert_set_up_again">%1$s ने SafeCircle फिर से सेट किया</string>
+    <string name="alert_set_up_again_text">उन्होंने इस फ़ोन से जोड़ हटा दिया। फिर से शेयर करने के लिए, सेटिंग &gt; लोग में उन्हें हटाएं, फिर दोबारा जोड़ें।</string>
+    <string name="alert_paused_duress">%1$s ने दबाव में रोका</string>
+    <string name="alert_paused_duress_text">उन्होंने अपना दबाव PIN इस्तेमाल किया। वे खतरे में हो सकते हैं।</string>
+    <string name="alert_night_moved">%1$s घर से दूर चले गए</string>
+    <string name="alert_night_moved_text">%1$s बजे, रात की निगरानी के दौरान। उनका फ़ोन पूछ रहा है कि वे ठीक हैं या नहीं।</string>
+    <string name="alert_night_fine">%1$s ने बताया कि वे ठीक हैं</string>
+    <string name="alert_night_fine_text">उन्होंने %1$s बजे रात की निगरानी की जांच का जवाब दिया।</string>
+    <string name="alert_they_were">वे %1$s।</string>
+    <string name="alert_trip_stopped">%1$s सफ़र में रुक गए हैं</string>
+    <string name="alert_trip_stopped_text">वे 10 मिनट से नहीं हिले और फ़ोन की जांच का जवाब नहीं दिया।</string>
+    <string name="alert_trip_away">%1$s अपनी मंज़िल से दूर जा रहे हैं</string>
+    <string name="alert_trip_away_text">10 मिनट से, और उन्होंने फ़ोन की जांच का जवाब नहीं दिया।</string>
+    <string name="alert_trip_late">%1$s अभी तक नहीं लौटे</string>
+    <string name="alert_trip_late_text">उनके सफ़र का समय खत्म हो गया और उन्होंने नहीं बताया कि वे पहुंच गए।</string>
+    <string name="alert_trip_arrived">%1$s सुरक्षित पहुंच गए</string>
+    <string name="alert_trip_arrived_text">वे %1$s बजे पहुंचे।</string>
+    <string name="alert_trip_ok">%1$s ठीक हैं</string>
+    <string name="alert_trip_ok_text">उन्होंने %1$s बजे अपना सफ़र खत्म किया।</string>
+    <string name="alert_location_off">%1$s ने लोकेशन बंद कर दी</string>
+    <string name="alert_location_off_text">%1$s बजे। अपडेट में अब उनकी जगह नहीं दिखेगी।</string>
+    <string name="alert_still">%1$s का फ़ोन घंटों से नहीं हिला</string>
+    <string name="alert_still_text">न हिला, न इस्तेमाल हुआ, और उन्होंने फ़ोन की जांच का जवाब नहीं दिया। यह %1$s बजे नोट किया गया।</string>
+    <string name="alert_battery">%1$s की बैटरी कम है</string>
+    <string name="alert_battery_text">%2$s बजे %1$d%%। उनका फ़ोन जल्द बंद हो सकता है।</string>
+    <string name="alert_share_duress">%1$s ने अपना दबाव PIN इस्तेमाल किया</string>
+    <string name="alert_share_duress_text">उन्होंने दबाव में बदला कि वे आपके साथ क्या शेयर करते हैं। वे खतरे में हो सकते हैं।</string>
+    <string name="alert_just_now">अभी-अभी।</string>
+    <string name="new_message">नया मैसेज</string>
+    <string name="call_person">%1$s को कॉल करें</string>
+    <string name="alert_stopped_both">%1$s ने आपके साथ चेक-इन और SOS शेयर करना बंद कर दिया</string>
+    <string name="alert_stopped_checkins">%1$s ने आपके साथ चेक-इन शेयर करना बंद कर दिया</string>
+    <string name="alert_stopped_sos">%1$s ने आपके साथ SOS शेयर करना बंद कर दिया</string>
+    <string name="alert_stopped_checkins_text">अगर उनके चेक-इन रुकें, तो आपको नहीं बताया जाएगा।</string>
+    <string name="alert_stopped_sos_text">उनका SOS इस फ़ोन तक नहीं पहुंचेगा।</string>
+    <string name="alert_last_seen">आखिरी लोकेशन %1$s बजे की, देखने के लिए ऐप खोलें।</string>
+
+    <!-- History -->
+    <string name="history_tab_checkins">चेक-इन</string>
+    <string name="history_tab_alerts">अलर्ट</string>
+    <string name="history_tab_sos">SOS</string>
+    <string name="history_tab_pauses">रोक</string>
+    <string name="history_sent_checkin">%1$s को चेक-इन भेजा</string>
+    <string name="history_sent_sos">%1$s को SOS भेजा</string>
+    <string name="history_sent_safe">%1$s को “मैं सुरक्षित हूं” भेजा</string>
+    <string name="history_sent_practice">%1$s को अभ्यास अलर्ट भेजा</string>
+    <string name="history_sent_pause">%1$s को रोक का अपडेट भेजा</string>
+    <string name="history_sent_night">%1$s को रात की निगरानी का अलर्ट भेजा</string>
+    <string name="history_sent_journey">%1$s को सफ़र का अलर्ट भेजा</string>
+    <string name="history_sent_place">%1$s को जगह का अपडेट भेजा</string>
+    <string name="history_sent_location_off">%1$s को लोकेशन बंद होने का अलर्ट भेजा</string>
+    <string name="history_sent_battery">%1$s को कम बैटरी का अलर्ट भेजा</string>
+    <string name="history_sent_still">%1$s को फ़ोन न हिलने का अलर्ट भेजा</string>
+    <string name="history_sent_unpair">%1$s को जोड़ हटाने की सूचना भेजी</string>
+    <string name="history_sent_shares">%1$s को बताया कि आप क्या शेयर करते हैं</string>
+    <string name="history_sent_quick">%1$s को झटपट मैसेज भेजा</string>
+    <string name="history_sent_other">%1$s को मैसेज भेजा</string>
+    <string name="history_checkin">%1$s का चेक-इन</string>
+    <string name="history_checkin_battery">%1$s का चेक-इन · बैटरी %2$d%%</string>
+    <string name="history_duress">%1$s ने अपना दबाव PIN इस्तेमाल किया</string>
+    <string name="history_sos">%1$s ने SOS भेजा</string>
+    <string name="history_safe">%1$s ने बताया कि वे सुरक्षित हैं</string>
+    <string name="history_practice">%1$s का अभ्यास अलर्ट</string>
+    <string name="history_resumed">%1$s ने फिर शुरू किया</string>
+    <string name="history_paused_duress">%1$s ने दबाव में रोका</string>
+    <string name="history_paused_until">%1$s ने %2$s तक रोका</string>
+    <string name="history_night_moved">%1$s रात में दूर चले गए</string>
+    <string name="history_night_fine">%1$s ने बताया कि वे ठीक हैं</string>
+    <string name="history_trip_stopped">%1$s सफ़र में रुक गए</string>
+    <string name="history_trip_away">%1$s सफ़र में दूर जा रहे थे</string>
+    <string name="history_trip_late">%1$s को सफ़र में देर हुई</string>
+    <string name="history_trip_arrived">%1$s पहुंच गए</string>
+    <string name="history_trip_ok">%1$s ने बताया कि वे सफ़र में ठीक हैं</string>
+    <string name="history_place_arrived">%1$s, %2$s पहुंचे</string>
+    <string name="history_place_left">%1$s, %2$s से निकले</string>
+    <string name="history_location_off">%1$s ने लोकेशन बंद कर दी</string>
+    <string name="history_still">%1$s का फ़ोन घंटों से नहीं हिला</string>
+    <string name="history_battery">%1$s की बैटरी कम है</string>
+    <string name="history_battery_level">%1$s की बैटरी कम है (%2$d%%)</string>
+    <string name="history_unpaired">%1$s ने SafeCircle फिर से सेट किया और जोड़ हटा दिया</string>
+    <string name="history_shares">%1$s ने बदला कि वे आपके साथ क्या शेयर करते हैं</string>
+    <string name="history_missed">%1$s का कोई चेक-इन नहीं</string>
+    <string name="history_quick">%1$s: “%2$s”</string>
+    <string name="history_quick_unknown">%1$s का झटपट मैसेज</string>
+    <string name="history_other">%1$s का मैसेज</string>
+    <string name="history">हिस्ट्री</string>
+    <string name="history_your_route">आपका रास्ता</string>
+    <string name="history_route_empty">उस दिन कुछ सेव नहीं हुआ।</string>
+    <string name="today">आज</string>
+    <string name="yesterday">कल</string>
+    <string name="all">सभी</string>
+    <string name="history_empty">अभी कुछ नहीं</string>
+    <string name="history_empty_text">चेक-इन, अलर्ट और रोक यहां होते ही दिखते हैं। 30 दिन तक रखे जाते हैं, सिर्फ़ इसी फ़ोन पर।</string>
+
+    <!-- SOS screens (safety: native speaker check) -->
+    <string name="sos_safe">सुरक्षित</string>
+    <string name="sos_cancelled">SOS रद्द हुआ</string>
+    <string name="sos_nobody">अभी किसी को आपका SOS नहीं मिलता</string>
+    <string name="sos_nobody_text">SOS किसी तक जाना चाहिए। SafeCircle खोलें, फिर सेटिंग &gt; लोग: किसी को जोड़ें, या अपने किसी सर्कल के लिए SOS चालू करें।</string>
+    <string name="sos_started">%1$s बजे शुरू · अगला अपडेट %2$s तक</string>
+    <string name="sos_sending_now">अभी भेजा जा रहा है</string>
+    <string name="pin_enter">अपना PIN डालें</string>
+    <string name="pin_wait">बहुत ज़्यादा कोशिशें। %1$d सेकंड बाद फिर कोशिश करें।</string>
+    <string name="pin_wrong">वह PIN सही नहीं है।</string>
+    <string name="confirm">पक्का करें</string>
+    <string name="back">वापस</string>
+    <string name="sos_partner_none">%1$s का कोई SOS नहीं</string>
+    <string name="sos_partner_needs_help">%1$s को मदद चाहिए</string>
+    <string name="sos_partner_duress_screen">उनका फ़ोन सामान्य दिखता है, लेकिन वे खतरे में हो सकते हैं। अपडेट आते रहेंगे। कॉल करने से उनके साथ मौजूद व्यक्ति को पता चल सकता है।</string>
+    <string name="sos_partner_update">आखिरी अपडेट %1$s</string>
+    <string name="sos_partner_update_battery">आखिरी अपडेट %1$s · बैटरी %2$d%%</string>
+    <string name="sos_partner_location">लोकेशन %1$s की, लगभग %2$d मीटर तक सटीक</string>
+    <string name="sos_partner_no_location">अभी कोई लोकेशन नहीं। आते ही यहां दिखेगी।</string>
+    <string name="sos_partner_opened_note">%1$s के फ़ोन पर दिखेगा कि आपने इसे खोला।</string>
+    <string name="directions">रास्ता</string>
+    <string name="sos_sending_in">आपका SOS जाने में</string>
+    <string name="sos_what_happens">क्या होगा</string>
+    <string name="sos_send_now">अभी भेजें</string>
+    <string name="sos_active">SOS चालू है</string>
+    <string name="sos_reached_of">%2$d में से %1$d तक पहुंचा।</string>
+    <string name="sos_not_reached_why">नहीं पहुंचा का मतलब हो सकता है कि उनका फ़ोन बंद है या सिग्नल नहीं है।</string>
+    <plurals name="sos_updates">
+        <item quantity="one">अब तक %1$d अपडेट।</item>
+        <item quantity="other">अब तक %1$d अपडेट।</item>
+    </plurals>
+    <string name="sos_keeps_going">जब तक आप सुरक्षित नहीं बताते, आपकी लोकेशन जाती रहेगी।</string>
+    <string name="sos_im_safe">मैं सुरक्षित हूं</string>
+    <string name="hide">छिपाएं</string>
+    <string name="sos_call_never_itself">%1$s पर कॉल कभी अपने-आप नहीं होती।</string>
+    <plurals name="sos_seconds_left">
+        <item quantity="one">%1$d सेकंड बाकी</item>
+        <item quantity="other">%1$d सेकंड बाकी</item>
+    </plurals>
+
+    <!-- Emergency info card (safety: native speaker check) -->
+    <string name="med_title">मेडिकल जानकारी</string>
+    <string name="med_blood">ब्लड ग्रुप</string>
+    <string name="med_allergies">एलर्जी</string>
+    <string name="med_conditions">बीमारियां</string>
+    <string name="med_meds">दवाइयां</string>
+    <string name="med_notes">नोट</string>
+    <string name="med_line">%1$s: %2$s</string>
+    <string name="med_donor_yes">अंग दाता: हां</string>
+
+    <!-- Settings > My SOS, Alarms and alerts, Duress PIN -->
+    <string name="sos_countdown_setting">रद्द करने का समय</string>
+    <string name="seconds_short">%1$d से.</string>
+    <string name="sos_countdown_shorter">कम समय</string>
+    <string name="sos_countdown_longer">ज़्यादा समय</string>
+    <string name="shake_title">हिलाकर SOS शुरू करें</string>
+    <string name="tile_shake">हिलाकर SOS</string>
+    <string name="tile_work">काम मोड</string>
+    <string name="alarms_someones_sos">किसी और का SOS</string>
+    <string name="alarms_loud">म्यूट पर भी बजे</string>
+    <string name="alarms_loud_text">फ़ोन म्यूट या \"परेशान न करें\" पर हो, तब भी अलार्म बजता है।</string>
+    <string name="alarms_work_text">बिल्कुल आवाज़ नहीं: किसी का SOS सिर्फ़ ज़ोर से वाइब्रेट करता है। उन जगहों के लिए जहां फ़ोन नहीं बजना चाहिए।</string>
+    <string name="alarms_call_beep">कॉल के दौरान बीप</string>
+    <string name="alarms_call_beep_text">कॉल पर होने पर Android अलार्म बंद कर देता है, इसलिए SafeCircle ईयरपीस में बीप करता है और वाइब्रेट करता है।</string>
+    <string name="alarms_other">दूसरे अलर्ट</string>
+    <string name="alarms_missed">छूटे चेक-इन</string>
+    <string name="alarms_missed_text">अगर किसी के चेक-इन रुकें तो बताता है: दिन में 75 मिनट बाद, रात में 3 घंटे बाद। सिर्फ़ उनके लिए जो आपके साथ चेक-इन शेयर करते हैं।</string>
+    <string name="alarms_partner_loud">इन्हें भी म्यूट पर बजाएं</string>
+    <string name="alarms_partner_loud_text">छूटा चेक-इन, घर से दूर जाना, सफ़र, लोकेशन बंद और कम बैटरी। बंद: ये आपकी सामान्य सूचना आवाज़ इस्तेमाल करते हैं।</string>
+    <string name="duress_hint">आपका दबाव PIN ऐसा लगता है जैसे काम कर गया (यह स्क्रीन पर SOS रद्द करता है या SafeCircle रोकता है), लेकिन चुपचाप %1$s को बताता है कि आप खतरे में हैं। अगर कोई आपको SafeCircle रोकने पर मजबूर करे, तो इसे इस्तेमाल करें।</string>
+    <string name="duress_fast">दबाव में SOS रद्द करने के बाद तेज़ अपडेट</string>
+    <string name="duress_fast_text">बंद: चेक-इन की जगह हर घंटे गुप्त अपडेट जाते हैं, ताकि फ़ोन सामान्य दिखे। चालू: %1$s को ताज़ा लोकेशन मिलती है, लेकिन ज़्यादा मैसेज पर ध्यान जा सकता है।</string>
+    <string name="duress_set">अपना दबाव PIN सेट करें या बदलें</string>
+    <string name="duress_set_text">पहले अपना सामान्य PIN डालें, फिर दबाव PIN दो बार। यह आपके सामान्य PIN से अलग होना चाहिए।</string>
+    <string name="duress_your_pin">आपका PIN</string>
+    <string name="duress_new">नया दबाव PIN</string>
+    <string name="duress_repeat">दबाव PIN दोबारा</string>
+    <string name="duress_no_match">ये अभी मेल नहीं खाते।</string>
+    <string name="duress_same">दोनों PIN अलग होने चाहिए।</string>
+    <string name="duress_saved">दबाव PIN सेव हुआ</string>
+    <string name="duress_save">दबाव PIN सेव करें</string>
+    <string name="duress_locked">बहुत ज़्यादा गलत कोशिशें। थोड़ा रुकें, फिर कोशिश करें।</string>
+    <string name="duress_invalid">दबाव PIN 4 से 8 अंकों का और आपके सामान्य PIN से अलग होना चाहिए।</string>
+    <string name="duress_not_your_pin">वह आपका PIN नहीं है।</string>
+    <string name="alarm_volume_value">अलार्म की आवाज़: %1$d%%</string>
+    <string name="alarm_volume_text">सुनने के लिए स्लाइडर छोड़ें।</string>
+    <string name="alarm_volume">अलार्म की आवाज़</string>
+    <string name="tile_add">\"%1$s\" को क्विक सेटिंग में जोड़ें</string>
+    <string name="tile_added">जुड़ गया। ढूंढने के लिए स्क्रीन के ऊपर से नीचे खींचें।</string>
+    <string name="tile_already">यह पहले से है। ढूंढने के लिए स्क्रीन के ऊपर से नीचे खींचें।</string>
+    <string name="tile_failed">Android इसे नहीं जोड़ सका। स्क्रीन के ऊपर से दो बार नीचे खींचें, पेंसिल पर टैप करें, और \"%1$s\" को अंदर खींचें।</string>
+    <string name="tile_how">\"%1$s\" जोड़ने के लिए: स्क्रीन के ऊपर से दो बार नीचे खींचें, पेंसिल (बदलें) पर टैप करें, और इसे अंदर खींचें।</string>
+
+    <!-- Time words -->
+    <string name="now">अभी</string>
+    <string name="minutes_short">%1$d मिनट</string>
+    <string name="hours_short">%1$d घंटे</string>
+    <plurals name="days">
+        <item quantity="one">%1$d दिन</item>
+        <item quantity="other">%1$d दिन</item>
+    </plurals>
+    <string name="ago_now">अभी-अभी</string>
+    <string name="ago_min">%1$d मिनट पहले</string>
+    <string name="ago_hours">%1$d घंटे पहले</string>
+    <plurals name="ago_days">
+        <item quantity="one">%1$d दिन पहले</item>
+        <item quantity="other">%1$d दिन पहले</item>
+    </plurals>
+    <string name="quick_shown">“%1$s” %2$s</string>
+
+    <!-- Home: each person's line and pill (safety: native speaker check) -->
+    <string name="line_duress_see">दबाव PIN इस्तेमाल किया · देखने के लिए टैप करें</string>
+    <string name="line_sos">SOS भेजा · देखने के लिए टैप करें</string>
+    <string name="line_paused_duress">दबाव में रोका · लोकेशन के लिए टैप करें</string>
+    <string name="line_duress_location">दबाव PIN इस्तेमाल किया · लोकेशन के लिए टैप करें</string>
+    <string name="line_moved">%1$s बजे घर से दूर गए</string>
+    <string name="line_trip_stopped">सफ़र में रुक गए</string>
+    <string name="line_trip_away">सफ़र में दूर जा रहे हैं</string>
+    <string name="line_trip_late">सफ़र में देर</string>
+    <string name="line_with_reason">%1$s · %2$s</string>
+    <string name="line_location_off">लोकेशन बंद कर दी</string>
+    <string name="line_still">फ़ोन घंटों से नहीं हिला</string>
+    <string name="line_battery">बैटरी कम है</string>
+    <string name="line_set_up_again">फिर से सेट किया · हटाकर दोबारा जोड़ें</string>
+    <string name="line_unverified">उनके मैसेज जांचे नहीं जा सकते · फिर से जोड़ें</string>
+    <string name="line_paused_until">%1$s तक रुका है</string>
+    <string name="line_heard">खबर मिली %1$s</string>
+    <string name="line_sos_only">सिर्फ़ SOS शेयर करते हैं</string>
+    <string name="line_no_checkin">अभी कोई चेक-इन नहीं</string>
+    <string name="line_overdue">%1$s से कोई खबर नहीं</string>
+    <string name="line_checked_in">चेक-इन किया %1$s</string>
+    <string name="pill_sos">SOS</string>
+    <string name="pill_duress">दबाव</string>
+    <string name="pill_moved">हिले</string>
+    <string name="pill_stopped">रुके</string>
+    <string name="pill_off_track">रास्ते से हटे</string>
+    <string name="pill_late">देर</string>
+    <string name="pill_location_off">लोकेशन बंद</string>
+    <string name="pill_still">स्थिर</string>
+    <string name="pill_low_battery">कम बैटरी</string>
+    <string name="pill_pair_again">फिर जोड़ें</string>
+    <string name="pill_paused">रुका है</string>
+    <string name="pill_waiting">इंतज़ार</string>
+    <string name="pill_ok">ठीक</string>
+    <string name="where_area">इस इलाके में कहीं (लगभग 2 किमी)</string>
+    <string name="where_only_if_wrong">कुछ गड़बड़ होने पर ही जगह शेयर करते हैं</string>
+    <!-- overhaul-A: how exact a rough real spot is (never "area": only a spot sent as an area says that) -->
+    <string name="where_within_m">%1$d मीटर के दायरे में</string>
+    <string name="where_within_km">%1$s किमी के दायरे में</string>
+    <string name="where_rough">%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="you">आप</string>
+    <string name="pin_area">इलाका</string>
+    <string name="checking_in_with">%1$s के साथ चेक-इन हो रहा है।</string>
+    <string name="home_no_locations">अभी कोई लोकेशन नहीं</string>
+    <string name="settings">सेटिंग</string>
+    <string name="settings_attention">सेटिंग, किसी चीज़ पर ध्यान देना है</string>
+    <string name="home_problems_more">%1$s और %2$d अन्य</string>
+    <string name="home_paused_until">%1$s तक रुका है। SOS फिर भी काम करता है।</string>
+    <string name="home_no_checkin_sent">अभी कोई चेक-इन नहीं भेजा</string>
+    <string name="home_checkin_sent">चेक-इन भेजा %1$s</string>
+    <plurals name="home_waiting_signal">
+        <item quantity="one">, %1$d सिग्नल के इंतज़ार में</item>
+        <item quantity="other">, %1$d सिग्नल के इंतज़ार में</item>
+    </plurals>
+    <string name="home_night_until">%1$s तक रात की निगरानी</string>
+    <string name="home_sharing_route">%1$s के साथ रास्ता शेयर हो रहा है</string>
+    <string name="home_next_checkin">अगला %1$s बजे</string>
+    <string name="home_empty">अभी यहां कोई नहीं</string>
+    <string name="home_empty_text">किसी भरोसेमंद को जोड़ें। उन्हें पता रहेगा कि आप सुरक्षित हैं, और आपको उनका।</string>
+    <string name="add_person">किसी को जोड़ें</string>
+    <string name="live_recentre">%1$s और उनका रास्ता दिखाएं</string>
+    <string name="map_recentre">नक्शे पर सब कुछ दिखाएं</string>
+    <string name="home_centre">मुझे और अपने लोगों को दिखाएं</string>
+    <string name="home_menu">और विकल्प</string>
+    <string name="share_for_a_while">कुछ देर के लिए शेयर करें</string>
+    <string name="resume_checkins">चेक-इन फिर शुरू करें</string>
+    <string name="pause_checkins">चेक-इन रोकें</string>
+    <string name="start_journey">सफ़र शुरू करें</string>
+    <string name="show_less">कम दिखाएं</string>
+    <string name="show_everyone">सबको दिखाएं</string>
+    <string name="fix">ठीक करें</string>
+    <string name="photo_failed">वह तस्वीर इस्तेमाल नहीं हो सकी। कोई और आज़माएं।</string>
+    <string name="photo_add">तस्वीर जोड़ें</string>
+    <string name="photo_change">अपनी तस्वीर बदलें या हटाएं</string>
+    <string name="photo_choose_another">दूसरी तस्वीर चुनें</string>
+    <string name="photo_remove">तस्वीर हटाएं</string>
+    <string name="checked_in">चेक-इन हुआ</string>
+    <string name="check_in_now">अभी चेक-इन करें</string>
+    <string name="chip_more">%1$s, और %2$d अन्य</string>
+    <string name="battery_level">बैटरी %1$d%%</string>
+    <string name="sos_bar_on">आपका SOS चालू है। इसे खोलता है।</string>
+    <string name="sos_bar_off">SOS. एक उलटी गिनती शुरू करता है जिसे आप रद्द कर सकते हैं।</string>
+    <string name="sos_bar_open">अपना SOS खोलें</string>
+    <string name="fake_now">अभी नकली कॉल</string>
+    <string name="fake_in">%1$s में नकली कॉल</string>
+    <string name="fake_rings_in">आपका फ़ोन %1$s में बजेगा।</string>
+
+    <!-- Person page -->
+    <string name="share_checkins">चेक-इन</string>
+    <string name="share_sos">SOS</string>
+    <string name="share_alerts">अलर्ट</string>
+    <string name="share_route">रास्ता</string>
+    <string name="share_places">जगह पर पहुंचना</string>
+    <string name="pin_stop_sharing">%1$s के साथ शेयर बंद करने के लिए अपना PIN डालें</string>
+    <string name="pin_resume_sharing">%1$s के साथ फिर शेयर करने के लिए अपना PIN डालें</string>
+    <string name="person_open_sos">%1$s का SOS खोलें</string>
+    <string name="no_app_opens">इस फ़ोन पर कोई ऐप इसे नहीं खोल सकता।</string>
+    <string name="call">कॉल</string>
+    <string name="person_map_label">%1$s की आखिरी जगह का मैप</string>
+    <string name="person_no_location">%1$s की अभी कोई लोकेशन नहीं</string>
+    <string name="person_route_since">%1$s से उनका रास्ता</string>
+    <string name="person_live_needs_net">लाइव मैप के लिए इंटरनेट चालू होना चाहिए (सेटिंग &gt; इंटरनेट और लाइव मैप)।</string>
+    <string name="quick_limited">हर 10 सेकंड में एक मैसेज। थोड़ी देर में फिर कोशिश करें।</string>
+    <string name="quick_failed">नहीं गया। थोड़ी देर में फिर कोशिश करें।</string>
+    <string name="person_shares_with_you">%1$s आपके साथ शेयर करते हैं</string>
+    <string name="person_shares_old">चेक-इन, SOS और अलर्ट (उनका ऐप ज़्यादा नहीं बताता)</string>
+    <string name="nothing_yet">अभी कुछ नहीं</string>
+    <string name="person_temp_trip">उनके पहुंचने तक रास्ता और लाइव मैप</string>
+    <string name="person_temp_until">%1$s तक रास्ता और लाइव मैप</string>
+    <string name="person_prec_area">उनकी जगह लगभग 2 किमी का इलाका है, SOS या अलर्ट को छोड़कर।</string>
+    <string name="person_prec_wrong">वे सिर्फ़ कुछ गड़बड़ होने पर जगह शेयर करते हैं।</string>
+    <string name="person_circle">सर्कल: %1$s</string>
+    <string name="person_settings_line">सर्कल, मैसेज बैकअप बदलें, या %1$s को हटाएं</string>
+    <string name="quick_message">झटपट मैसेज</string>
+    <string name="quick_sent">%1$s · भेजा</string>
+    <string name="quick_unreachable">झटपट मैसेज के लिए इंटरनेट या मैसेज बैकअप चाहिए (नीचे %1$s की सेटिंग में)।</string>
+    <string name="quick_last">%1$s ने आपको “%2$s” भेजा %3$s</string>
+
+    <!-- Fake call -->
+    <string name="fake_default_name">मम्मी</string>
+    <string name="fake_call">नकली कॉल</string>
+    <string name="fake_incoming">आने वाली कॉल</string>
+    <string name="fake_mobile">मोबाइल</string>
+    <string name="fake_answer">जवाब दें</string>
+    <string name="fake_decline">अस्वीकार करें</string>
+    <string name="fake_send_message">मैसेज भेजें</string>
+    <string name="fake_record">रिकॉर्ड</string>
+    <string name="fake_video">वीडियो कॉल</string>
+    <string name="fake_bluetooth">ब्लूटूथ</string>
+    <string name="fake_speaker">स्पीकर</string>
+    <string name="fake_mute">म्यूट</string>
+    <string name="fake_keypad">कीपैड</string>
+    <string name="fake_end">कॉल खत्म करें</string>
+    <string name="fake_page_text">आपका फ़ोन लॉक स्क्रीन पर असली कॉल की तरह बजता है, ताकि आपके पास वहां से हटने का बहाना हो। यह सिर्फ़ इसी फ़ोन पर रहता है: किसी को कुछ नहीं भेजा जाता। ऐप खोले बिना शुरू करने के लिए क्विक सेटिंग में \"नकली कॉल\" टाइल जोड़ें।</string>
+    <string name="fake_who">कौन कॉल कर रहा है</string>
+    <string name="fake_in_delay">%1$s में</string>
+    <string name="fake_call_now">मुझे अभी कॉल करें</string>
+    <string name="fake_call_in">मुझे %1$s में कॉल करें</string>
+    <string name="fake_rings_at">%1$s बजे बजेगा।</string>
+    <string name="fake_cancel">कॉल रद्द करें</string>
+    <string name="fake_on_home">होम पर नकली कॉल बटन</string>
+    <string name="fake_on_home_text">होम पर \"रोकें\" के पास एक फ़ोन बटन। टैप करें तो फ़ोन अभी बजेगा; देरी चुनने के लिए दबाकर रखें।</string>
+
+    <!-- Emergency info page and 112 (safety: native speaker check) -->
+    <string name="med_page_text">यह %1$s को सिर्फ़ आपके SOS के दौरान, उनकी SOS स्क्रीन पर दिखता है। आपका ब्लड ग्रुप SOS मैसेज में भी जाता है, ताकि यह इंटरनेट के बिना पहुंचे; बाकी सिर्फ़ इंटरनेट से, सील करके जाता है ताकि कोई सर्वर इसे न पढ़ सके।</string>
+    <string name="med_not_set">सेट नहीं</string>
+    <string name="med_donor">अंग दाता</string>
+    <string name="med_donor_text">कार्ड में जुड़ जाता है।</string>
+    <string name="med_share">SOS के दौरान शेयर करें</string>
+    <string name="med_share_text">बंद: इस पेज से कभी कुछ नहीं भेजा जाता।</string>
+    <string name="call112_title">सीधे %1$s पर कॉल करें</string>
+    <string name="call112_text">बंद: आपकी SOS स्क्रीन पर \"%1$s पर कॉल करें\" से डायलर में %1$s भरा हुआ खुलता है, और आप कॉल दबाते हैं। चालू: एक टैप में कॉल, लॉक स्क्रीन से भी। बंद होने पर लॉक स्क्रीन से डायलर पहले अनलॉक करने को कहता है। यह कभी अपने-आप कॉल नहीं करता।</string>
+
+    <!-- Live view and Settings > Internet -->
+    <string name="live_relay_off">इंटरनेट रिले बंद है (सेटिंग &gt; इंटरनेट और लाइव मैप)।</string>
+    <string name="live_no_internet">इंटरनेट कनेक्शन नहीं है।</string>
+    <string name="live_waiting">%1$s के फ़ोन का इंतज़ार…</string>
+    <string name="live_stopped">%1$s ने शेयर करना बंद कर दिया।</string>
+    <string name="live_off">%1$s के फ़ोन पर लाइव मैप बंद है।</string>
+    <string name="live_paused">%1$s ने रोका हुआ है।</string>
+    <string name="live_now">लाइव · %1$d सेकंड पहले अपडेट · %2$d%%</string>
+    <string name="live_last">आखिरी लाइव अपडेट %1$s</string>
+    <string name="live_a_spot">मैप पर एक जगह</string>
+    <string name="live_a_journey">एक सफ़र</string>
+    <string name="live_trip_told">फ़ोन की जांच का जवाब नहीं दिया · पहुंचना था %1$s</string>
+    <string name="live_trip_asking">उनका फ़ोन पूछ रहा है कि वे ठीक हैं या नहीं</string>
+    <string name="live_trip_on_time">समय पर · पहुंचना है %1$s</string>
+    <string name="live_trip_late">देर हो रही है · पहुंचना था %1$s</string>
+    <string name="got_it_hide">समझ गया, इसे छिपाएं</string>
+    <string name="net_relay">इंटरनेट रिले इस्तेमाल करें</string>
+    <string name="net_relay_text">चेक-इन, अलर्ट और SOS इंटरनेट से भी जाते हैं, एंड-टू-एंड एन्क्रिप्टेड: सर्वर के पास सिर्फ़ उलझे हुए मैसेज होते हैं, जो पढ़ते ही मिट जाते हैं। मैसेज बैकअप बने रहते हैं।</string>
+    <string name="net_live">लाइव मैप और रास्ता शेयर करने दें</string>
+    <string name="net_live_text">जिन सर्कल में लाइव मैप या रास्ता शेयर चालू है (सेटिंग &gt; लोग), उनके लोग देख सकते हैं कि आप कहां हैं। रुके होने पर कभी नहीं।</string>
+    <string name="net_notice">कोई देख रहा हो तो बताएं</string>
+    <string name="net_notice_text">जब कोई आपका लाइव मैप खोले, तो \"रोकें\" बटन के साथ एक सूचना दिखाता है। शुरू में बंद, ताकि आपका फ़ोन पकड़े किसी और को यह न दिखे।</string>
+    <string name="off">बंद</string>
+    <string name="on">चालू</string>
+    <string name="net_connected">कनेक्टेड</string>
+    <string name="net_offline">ऑफ़लाइन</string>
+    <string name="net_person_none">%1$s: अभी इंटरनेट से कुछ नहीं मिला, इसलिए सब कुछ तुरंत मैसेज से भी जाता है।</string>
+
+    <!-- Pause and Are you OK? screens (safety: native speaker check) -->
+    <string name="pin_pause">रोकने के लिए अपना PIN डालें</string>
+    <string name="pause">रोकें</string>
+    <string name="pause_text">रुकने के दौरान न चेक-इन होंगे, न लोकेशन सेव होगी, न रात की निगरानी। %1$s को बताया जाता है कि आपने कब तक रोका है, और इस बीच छूटे चेक-इन के अलर्ट नहीं जाते। SOS हमेशा काम करता है।</string>
+    <plurals name="hours">
+        <item quantity="one">%1$d घंटा</item>
+        <item quantity="other">%1$d घंटे</item>
+    </plurals>
+    <string name="pause_until_morning">सुबह तक (%1$s)</string>
+    <string name="check_done_night">अच्छा। हमने %1$s को बता दिया कि आप ठीक हैं।</string>
+    <string name="check_done_still">अच्छा। धन्यवाद।</string>
+    <string name="check_done_trip">अच्छा। हमने %1$s को बता दिया कि आप ठीक हैं।</string>
+    <string name="check_night_screen">रात की निगरानी के दौरान आप घर से दूर चले गए हैं। अगर घेरा खत्म होने से पहले जवाब नहीं दिया, तो %1$s को SOS जाएगा।</string>
+    <string name="check_im_fine">मैं ठीक हूं</string>
+    <string name="check_still_screen">आपका फ़ोन %1$d घंटे से नहीं हिला है। अगर घेरा खत्म होने से पहले जवाब नहीं दिया, तो %2$s को बताया जाएगा।</string>
+    <string name="check_trip_screen">हमने %1$s को आपके सफ़र के बारे में बता दिया है। उन्हें बताएं कि आप ठीक हैं।</string>
+    <string name="check_not_yet">अभी नहीं</string>
+
+    <!-- Settings > Texts, Night watch, Inactivity, Automatic texts -->
+    <string name="texts_hide">SafeCircle के मैसेज छिपाएं</string>
+    <string name="texts_hide_text">चेक-इन और अलर्ट छिपे मैसेज के रूप में जाते हैं जो दोनों में से किसी फ़ोन के मैसेज ऐप में नहीं दिखते। अगर किसी के पहुंचने की पुष्टि न हो, तो वह सामान्य मैसेज के रूप में फिर जाता है।</string>
+    <string name="texts_quiet_failed">छिपे मैसेज %1$s तक नहीं पहुंचे, इसलिए सामान्य मैसेज भेजे जा रहे हैं। फिर कोशिश के लिए इसे बंद करके चालू करें।</string>
+    <string name="texts_today_text">कई प्रीपेड प्लान में दिन के लगभग 100 मैसेज होते हैं। %1$d के बाद सिर्फ़ SOS और अलर्ट मैसेज से जाते हैं; चेक-इन इंटरनेट का इंतज़ार करते हैं। जिसके लिए मैसेज बैकअप बंद है (सेटिंग &gt; लोग), उसके चेक-इन सिर्फ़ इंटरनेट से जाते हैं।</string>
+    <string name="night_watch">रात की निगरानी</string>
+    <string name="night_watch_text">अगर आप रात की शुरुआत वाली जगह से 150 मीटर से ज़्यादा दूर जाते हैं, तो आपसे पूछा जाता है कि आप ठीक हैं या नहीं, और %1$s को बताया जाता है।</string>
+    <string name="night_from">से</string>
+    <string name="night_until">तक</string>
+    <string name="still_title">फ़ोन न हिले तो मुझसे पूछें</string>
+    <string name="still_text">अगर दिन में यह फ़ोन %1$d घंटे तक न हिले और न अनलॉक हो, तो यह पूछता है कि आप ठीक हैं या नहीं। 5 मिनट में जवाब नहीं: %2$s को आपकी आखिरी लोकेशन के साथ बताया जाता है।</string>
+    <string name="still_after">कितने समय बाद</string>
+    <string name="still_hint">सिर्फ़ 07:00 से 22:00 के बीच; रात को रात की निगरानी देखती है। लगभग 150 मीटर चलने या फ़ोन अनलॉक करने पर गिनती फिर से शुरू होती है। रोक, सफ़र या SOS के दौरान यह रुकी रहती है। \"मैं ठीक हूं\" के लिए आपका PIN चाहिए।</string>
+    <string name="auto_hint">आपका फ़ोन खुद भेजता है, आपकी आखिरी लोकेशन के साथ।</string>
+    <string name="auto_battery">कम बैटरी</string>
+    <string name="auto_location">लोकेशन बंद होना</string>
+
+    <!-- Journeys (safety: native speaker check) -->
+    <string name="pick_hint">मैप को तब तक खिसकाएं जब तक बिंदु सही जगह पर न आ जाए।</string>
+    <string name="pick_use">यह जगह इस्तेमाल करें</string>
+    <string name="pick_on_map">मैप पर चुनें</string>
+    <string name="journeys">सफ़र</string>
+    <string name="journeys_lead">रास्ते में आपका फ़ोन आपका ध्यान रखता है, और किसी को नज़र नहीं रखनी पड़ती।</string>
+    <string name="journeys_go">सफ़र की योजना बनाएं</string>
+    <string name="journey_start_title">सफ़र शुरू करें</string>
+    <string name="journey_where">कहां जा रहे हैं?</string>
+    <string name="journey_on_map">मैप पर ✓</string>
+    <string name="journey_no_dest">कोई मंज़िल नहीं</string>
+    <string name="journey_save_places">यहां चुनने के लिए सेटिंग &gt; जगहें में घर या दफ़्तर जैसी जगहें सेव करें।</string>
+    <string name="journey_by">कब तक पहुंचेंगे</string>
+    <string name="journey_pick_time">समय चुनें</string>
+    <string name="journey_what_for">किस लिए?</string>
+    <string name="optional">वैकल्पिक</string>
+    <string name="start">शुरू करें</string>
+    <string name="journey_your_spot">आपकी जगह</string>
+    <string name="journey_to">%1$s तक</string>
+    <string name="journey">सफ़र</string>
+    <string name="journey_card_told">%1$s को बताया गया कि आपको मदद चाहिए हो सकती है। ठीक होने पर \"%2$s\" पर टैप करें।</string>
+    <string name="journey_card_reminded">क्या आप ठीक हैं? 5 मिनट में जवाब दें, वरना %1$s को बताया जाएगा।</string>
+    <string name="journey_left_m">%1$d मीटर बाकी</string>
+    <string name="journey_left_km">%1$s किमी बाकी</string>
+    <string name="journey_be_there_by">%1$s तक पहुंचना है</string>
+    <string name="journey_add_15">15 मिनट जोड़ें</string>
+
+    <!-- Places -->
+    <string name="places">जगहें</string>
+    <string name="places_lead">बिना किसी के पूछे, सही लोगों को पता चले कि आप घर पहुंच गए।</string>
+    <string name="add_place">जगह जोड़ें</string>
+    <string name="places_saved">सिर्फ़ इसी फ़ोन पर सेव। इन्हें सफ़र की मंज़िल के रूप में चुनें।</string>
+    <string name="places_nobody">आपके पहुंचने या निकलने पर लोगों को बताने के लिए, सेटिंग &gt; लोग में किसी सर्कल के लिए \"जगह पर पहुंचना\" चालू करें।</string>
+    <plurals name="places_told">
+        <item quantity="one">आपके पहुंचने या निकलने पर %1$s को चुपचाप बताया जाता है (सेटिंग &gt; लोग में बदलें)।</item>
+        <item quantity="other">आपके पहुंचने या निकलने पर %1$s को चुपचाप बताया जाता है (सेटिंग &gt; लोग में बदलें)।</item>
+    </plurals>
+    <string name="places_around">इसके आसपास %1$d मीटर</string>
+    <string name="places_empty">अभी कोई जगह नहीं</string>
+    <string name="places_empty_text">घर या दफ़्तर सेव करें। ये इसी फ़ोन पर रहती हैं, और सफ़र शुरू करते समय आप इन्हें चुन सकते हैं।</string>
+    <string name="places_overlap">यह किसी दूसरी जगह पर चढ़ रही है। इसे खिसकाएं या छोटा करें।</string>
+    <string name="places_new">नई जगह</string>
+    <string name="places_name">नाम (घर, दफ़्तर, स्कूल…)</string>
+    <string name="places_size">आकार: बिंदु के आसपास %1$d मीटर। बड़ा ज़्यादा स्थिर; छोटा जल्दी पकड़ता है।</string>
+    <string name="save">सेव करें</string>
+    <string name="places_delete">यह जगह मिटाएं</string>
+
+    <!-- First run (setup) -->
+    <string name="setup_step">%2$d में से चरण %1$d</string>
+    <string name="setup_name">हम आपको क्या कहें?</string>
+    <string name="setup_name_text">जिनसे आप जुड़ेंगे, उन्हें यह नाम दिखेगा।</string>
+    <string name="setup_your_name">आपका नाम</string>
+    <string name="setup_change_picture">तस्वीर बदलें</string>
+    <string name="setup_picture_text">वैकल्पिक। जब तक आप तस्वीर नहीं जोड़ते, लोगों को आपका पहला अक्षर दिखेगा।</string>
+    <string name="setup_pair">किसी भरोसेमंद से जुड़ें</string>
+    <string name="setup_pair_text">आपके साथी, माता-पिता या कोई दोस्त; बाद में सेटिंग में और लोग जोड़ सकते हैं। साथ हों तो: एक-दूसरे का कोड स्कैन करें। दूर हों तो: एक-दूसरे को अपना कोड भेजें, फिर अपनी फ़ोटो से उनका कोड चुनें। कोड में कुछ भी गुप्त नहीं है।</string>
+    <string name="setup_their_circle">उनका सर्कल</string>
+    <string name="setup_skip">अभी छोड़ें</string>
+    <string name="setup_perms">अनुमतियां</string>
+    <string name="setup_perms_text">हर एक की एक सीधी वजह है। आपकी लोकेशन इसी फ़ोन पर रहती है।</string>
+    <string name="perm_precise">सटीक लोकेशन</string>
+    <string name="perm_precise_text">ताकि आपके लोग देख सकें कि आप ठीक हैं, और रात की निगरानी जान सके कि आप घर से निकले या नहीं।</string>
+    <string name="perm_always">लोकेशन, हमेशा</string>
+    <string name="perm_always_text">ताकि ऐप बंद होने पर और फ़ोन रीस्टार्ट के बाद भी यह काम करे। Android एक सेटिंग पेज खोलेगा: \"हमेशा अनुमति दें\" चुनें।</string>
+    <string name="perm_always_warn">\"हमेशा अनुमति दें\" के बिना, फ़ोन रीस्टार्ट होने या Android के बंद करने पर SafeCircle तब तक रुका रहता है जब तक आप ऐप फिर से न खोलें।</string>
+    <string name="perm_notes">सूचनाएं</string>
+    <string name="perm_notes_text">SafeCircle चलते समय \"सिंक चालू है\" की शांत सूचना दिखाता है, और किसी चीज़ पर ध्यान देना हो तो बताता है।</string>
+    <string name="perm_sms">मैसेज</string>
+    <string name="perm_sms_text">चेक-इन मैसेज से जाते हैं, इसलिए इंटरनेट के बिना भी काम करते हैं। ये एन्क्रिप्टेड होते हैं। SafeCircle अपने मैसेज के अलावा हर मैसेज को अनदेखा करता है।</string>
+    <string name="perm_sms_restricted">अगर Android कहे कि यह \"प्रतिबंधित सेटिंग\" है: 1. नीचे \"ऐप सेटिंग खोलें\" पर टैप करें। 2. ⋮ (ऊपर दाईं ओर) पर टैप करें। 3. \"प्रतिबंधित सेटिंग की अनुमति दें\" पर टैप करें। फिर वापस आकर फिर से \"अनुमति दें\" पर टैप करें।</string>
+    <string name="setup_running">इसे चलता रखें</string>
+    <string name="setup_running_text">कुछ फ़ोन बैटरी बचाने के लिए बैकग्राउंड ऐप बंद कर देते हैं। ऐसा हुआ तो आपके लोगों को गलत अलार्म मिल सकता है।</string>
+    <string name="perm_battery">इसे बैकग्राउंड में चलने दें</string>
+    <string name="perm_battery_text">वरना फ़ोन के आराम करते समय बैटरी बचत SafeCircle को बंद कर सकती है। \"अनुमति दें\" पर टैप करें।</string>
+    <string name="perm_keep">अनुमतियां बनाए रखें</string>
+    <string name="perm_keep_text">जिन ऐप को आप कम खोलते हैं, Android उनकी अनुमतियां हटा देता है। खुलने वाले पेज पर \"इस्तेमाल न होने पर ऐप की अनुमतियां हटाएं\" (या \"ऐप गतिविधि रोकें\") बंद करें।</string>
+    <string name="perm_alarms">अलार्म और रिमाइंडर</string>
+    <string name="perm_alarms_text">ताकि फ़ोन के आराम करते समय भी हर घंटे के चेक-इन समय पर जाएं, और किसी को गलत अलार्म न मिले।</string>
+    <string name="setup_samsung">Samsung: कभी न सोने वाले ऐप</string>
+    <string name="setup_samsung_text">1. सेटिंग खोलें। 2. \"बैटरी\" पर टैप करें। 3. \"बैकग्राउंड उपयोग सीमाएं\" पर टैप करें। 4. \"कभी न सोने वाले ऐप\" पर टैप करें और SafeCircle जोड़ें। Android ऐप को यह कदम खुद करने नहीं देता।</string>
+    <string name="setup_night_text">वे घंटे चुनें जब आप आम तौर पर घर पर सोते हैं। अगर आप शुरुआत वाली जगह से दूर जाते हैं, तो फ़ोन पूछता है कि आप ठीक हैं या नहीं। जवाब नहीं दिया, तो आपके लोगों को आपका SOS मिलता है।</string>
+    <string name="setup_not_sure">अभी पक्का नहीं?</string>
+    <string name="setup_not_sure_text">\"बाद में सेट करें\" पर टैप करें। तब रात की निगरानी तब तक बंद रहेगी जब तक आप इसे सेटिंग &gt; रात की निगरानी में चालू नहीं करते।</string>
+    <string name="setup_pin">अपना PIN सेट करें</string>
+    <string name="setup_pin_text">सुरक्षित बताने, रोकने और कौन क्या देखे यह बदलने के लिए आपको इसकी ज़रूरत होगी।</string>
+    <string name="setup_pin_field">PIN (4 से 8 अंक)</string>
+    <string name="setup_pin_repeat">PIN दोबारा</string>
+    <string name="duress_pin">दबाव PIN</string>
+    <string name="optional_cap">वैकल्पिक</string>
+    <string name="setup_duress_text">उस समय के लिए दूसरा PIN जब कोई आपसे रद्द करवाए। यह बिल्कुल असली रद्द जैसा दिखता है, लेकिन आपके लोगों को फिर भी आपका SOS मिलता है।</string>
+    <string name="setup_later_it">बाद में सेट करें</string>
+    <string name="setup_set_now">अभी सेट करें</string>
+    <string name="setup_duress_later">या बाद में: सेटिंग्स की खोज में अपना PIN टाइप करें। यह पेज सिर्फ़ ऐसे ही दिखता है।</string>
+    <string name="setup_test">एक जांच भेजें</string>
+    <string name="setup_test_text">हम %1$s को एक अभ्यास अलर्ट भेजेंगे, साफ़-साफ़ जांच के रूप में, ताकि आप दोनों जान सकें कि SOS अलार्म काम करता है।</string>
+    <string name="them">उन्हें</string>
+    <string name="setup_test_sent">अभ्यास अलर्ट भेजा ✓</string>
+    <string name="setup_test_send">अभ्यास अलर्ट भेजें</string>
+    <string name="setup_later">बाद में सेट करें</string>
+    <string name="finish">पूरा करें</string>
+    <string name="turn_on">चालू करें</string>
+    <string name="next">आगे</string>
+    <string name="allowed">अनुमति मिली</string>
+    <string name="hour_earlier">%1$s एक घंटा पहले</string>
+    <string name="hour_later">%1$s एक घंटा बाद</string>
+
+    <!-- Pairing panel -->
+    <string name="pair_no_code_in_picture">उस तस्वीर में कोई कोड नहीं मिला। उनके कोड का साफ़ स्क्रीनशॉट आज़माएं।</string>
+    <string name="pair_camera_needed">SafeCircle को कैमरा सिर्फ़ उनका कोड स्कैन करने के लिए चाहिए।</string>
+    <string name="pair_your_number">आपका फ़ोन नंबर</string>
+    <string name="pair_your_number_text">उनका फ़ोन इस नंबर पर आपको मैसेज करता है।</string>
+    <string name="pair_your_code">आपका जोड़ने वाला कोड</string>
+    <string name="pair_enter_number">अपना कोड दिखाने के लिए अपना नंबर डालें।</string>
+    <string name="pair_send_code">मेरा कोड भेजें</string>
+    <string name="pair_scan">उनका कोड स्कैन करें</string>
+    <string name="pair_from_photos">फ़ोटो से उनका कोड चुनें</string>
+    <string name="pair_paired_with">%1$s से जुड़े (%2$s)</string>
+    <string name="pair_compare">आपका कोड: %1$s। %2$s के फ़ोन पर बिल्कुल यही कोड दिखना चाहिए। अगर आप दूर हैं, तो इसे फ़ोन कॉल पर एक-दूसरे को पढ़कर सुनाएं, मैसेज से नहीं। यह भी जांचें कि नंबर उन्हीं का है। कुछ भी अलग हो, तो दोनों फ़ोन पर \"फिर से शुरू करें\" पर टैप करें।</string>
+    <string name="pair_confirmed">कोड पक्के हुए</string>
+    <string name="pair_match">कोड मेल खाते हैं</string>
+    <string name="pair_start_over_button">फिर से शुरू करें</string>
+    <string name="pair_with_them">उनसे जुड़ें</string>
+    <string name="pair_how">साथ हों तो: एक-दूसरे का कोड स्कैन करें। दूर हों तो: एक-दूसरे को अपना कोड भेजें, फिर अपनी फ़ोटो से उनका कोड चुनें। कोड में कुछ भी गुप्त नहीं है।</string>
+    <string name="done">हो गया</string>
+
+    <!-- Settings > People and circles -->
+    <string name="share_w_checkins">चेक-इन</string>
+    <string name="share_w_alerts">अलर्ट</string>
+    <string name="share_w_live">लाइव मैप</string>
+    <string name="share_w_route">रास्ता</string>
+    <string name="share_w_places">जगह पर पहुंचना</string>
+    <string name="share_w_nothing">कुछ शेयर नहीं</string>
+    <string name="circle_gets">इन्हें मिलता है: %1$s</string>
+    <string name="circle_new">नया सर्कल</string>
+    <string name="name">नाम</string>
+    <string name="add">जोड़ें</string>
+    <string name="pin_add_someone">किसी को जोड़ने के लिए अपना PIN डालें</string>
+    <string name="people">सर्कल</string>
+    <string name="people_text">हर व्यक्ति आपसे अलग से, अपनी चाबियों के साथ जुड़ा है। उनका सर्कल तय करता है कि उन्हें आपसे क्या मिलता है।</string>
+    <string name="circle_change">%1$s को क्या मिले, बदलें</string>
+    <string name="nobody_yet">अभी कोई नहीं</string>
+    <string name="people_new_person">नया व्यक्ति</string>
+    <string name="people_not_finished">जोड़ना पूरा नहीं हुआ</string>
+    <string name="people_add">व्यक्ति जोड़ें</string>
+    <string name="people_max">%1$d लोग, अभी के लिए इतने ही।</string>
+    <string name="pin_change_gets">%1$s को क्या मिले, यह बदलने के लिए अपना PIN डालें</string>
+    <string name="circle_empty">इस सर्कल में अभी कोई नहीं।</string>
+    <plurals name="circle_members">
+        <item quantity="one">%1$s को वह मिलता है जो यहां चालू है। बदलने पर उन्हें बताया जाता है।</item>
+        <item quantity="other">%1$s को वह मिलता है जो यहां चालू है। बदलने पर उन्हें बताया जाता है।</item>
+    </plurals>
+    <string name="circle_checkins">चेक-इन और लोकेशन</string>
+    <string name="circle_checkins_text">बैटरी और आपकी आखिरी लोकेशन के साथ हर घंटे चेक-इन, और जब आप रोकें। चेक-इन रुकें तो उनका फ़ोन उन्हें बताता है।</string>
+    <string name="circle_sos_text">आपकी लोकेशन के साथ आपका SOS, \"मैं सुरक्षित हूं\", और अभ्यास अलर्ट।</string>
+    <string name="circle_alerts_text">रात की निगरानी, सफ़र, लोकेशन बंद होना और कम बैटरी।</string>
+    <string name="circle_live_text">जब तक वे मैप खोले रहें, वे लाइव देख सकते हैं कि आप कहां हैं, और आपके पिछले 30 मिनट एक लकीर के रूप में।</string>
+    <string name="circle_route">हमेशा रास्ता शेयर करें</string>
+    <string name="circle_route_text">मैप बंद होने पर भी, वे लगभग हर 30 सेकंड में देखते हैं कि आप कहां जाते हैं। बैटरी ज़्यादा लगती है। चालू रहने तक होम पर \"…के साथ रास्ता शेयर हो रहा है\" दिखता है।</string>
+    <string name="circle_places_text">जब आप अपनी सेव की हुई जगहों पर पहुंचें या वहां से निकलें (सेटिंग &gt; जगहें)। शांत सूचनाएं।</string>
+    <string name="circle_prec">चेक-इन में आपकी जगह कितनी सटीक हो</string>
+    <string name="prec_exact">सटीक</string>
+    <string name="prec_exact_text">आपकी जगह, जैसी आपका फ़ोन जानता है।</string>
+    <string name="prec_area">इलाका</string>
+    <string name="prec_area_text">लगभग 2 किमी। उन्हें मोटे तौर पर पता चलता है कि आप कहां हैं, गली नहीं।</string>
+    <string name="prec_wrong">सिर्फ़ जब कुछ गड़बड़ हो</string>
+    <string name="prec_wrong_text">चेक-इन बताते हैं कि आप ठीक हैं, बिना जगह के।</string>
+    <string name="prec_note">आपका SOS, अलर्ट, लाइव मैप और रास्ता हमेशा आपकी सटीक जगह दिखाते हैं, ताकि मदद आप तक पहुंच सके।</string>
+    <string name="prec_note_live">इस सर्कल में लाइव मैप या रास्ता चालू है, इसलिए वे फिर भी देख सकते हैं कि आप ठीक कहां हैं।</string>
+    <string name="circle_delete">यह सर्कल मिटाएं</string>
+    <string name="pin_remove">%1$s को हटाने के लिए अपना PIN डालें</string>
+    <string name="backup_title">चेक-इन के लिए मैसेज बैकअप</string>
+    <string name="backup_text">इंटरनेट बंद हो, तो %1$s को आपके चेक-इन मैसेज से भी जाते हैं। SOS और अलर्ट हमेशा जाते हैं। कई लोग हों तो बंद करने से मैसेज बचते हैं।</string>
+    <string name="remove_person">%1$s को हटाएं</string>
+    <string name="remove_hint">%1$s को बताए बिना कुछ देर के लिए शेयर रोकने के लिए, उनके पेज पर \"शेयर करना रोकें\" इस्तेमाल करें।</string>
+    <string name="remove_ask">%1$s को हटाएं?</string>
+    <string name="remove_1">%1$s के फ़ोन को एक आखिरी मैसेज मिलता है कि आपने उन्हें हटा दिया (अगर सिग्नल हो)।</string>
+    <string name="remove_2">%1$s को आपसे कुछ भी मिलना बंद हो जाता है, आपका SOS भी।</string>
+    <string name="remove_3">उनके चेक-इन, रास्ता और तस्वीर इस फ़ोन से मिट जाते हैं।</string>
+    <string name="remove_4">फिर से शेयर करने के लिए, फिर से जुड़ना होगा। बाकी सब जैसे हैं वैसे रहते हैं।</string>
+    <string name="remove">हटाएं</string>
+    <string name="people_which_circle">कौन सा सर्कल?</string>
+    <string name="people_which_circle_text">यह तय करता है कि उन्हें आपसे क्या मिलता है। आप इसे कभी भी बदल सकते हैं।</string>
+
+    <!-- Who sees what, share for a while, pause sharing -->
+    <string name="thing_live">आप अभी कहां हैं</string>
+    <string name="thing_route">आपका रास्ता</string>
+    <string name="thing_checkins">चेक-इन और आपकी जगह</string>
+    <string name="thing_places">जगहों पर पहुंचना और निकलना</string>
+    <string name="thing_sos">आपका SOS</string>
+    <string name="thing_picture">आपकी तस्वीर</string>
+    <string name="note_paused_until">%1$s तक रुका</string>
+    <string name="note_area">इलाका, ~2 किमी</string>
+    <string name="note_no_spot">जगह नहीं</string>
+    <string name="note_until_arrive">आपके पहुंचने तक</string>
+    <string name="note_until">%1$s तक</string>
+    <string name="who_sees_line">हर व्यक्ति क्या देख सकता है</string>
+    <plurals name="who_sees_route">
+        <item quantity="one">%1$s आपका रास्ता देख रहे हैं, %2$s</item>
+        <item quantity="other">%1$s आपका रास्ता देख रहे हैं, %2$s</item>
+    </plurals>
+    <string name="share_checkins_area">चेक-इन (सिर्फ़ इलाका)</string>
+    <string name="share_checkins_no_spot">चेक-इन (जगह नहीं)</string>
+    <string name="until_time">%1$s तक</string>
+    <string name="until_arrive">मेरे पहुंचने तक</string>
+    <string name="until_arrive_text">जब आपका सफ़र खत्म हो</string>
+    <string name="until_arrive_none">पहले सफ़र शुरू करें</string>
+    <string name="until_morning">सुबह तक</string>
+    <string name="quiet_pick">इनके साथ शेयर रोकें…</string>
+    <string name="quiet_pick_text">उन्हें एक सामान्य रोक दिखती है। चुनें किसके साथ:</string>
+    <string name="in_circle">%1$s में</string>
+    <string name="who_sees">शेयरिंग</string>
+    <string name="sees_your_route">%1$s आपका रास्ता देख रहे हैं</string>
+    <string name="for_a_while">कुछ देर के लिए, %1$s</string>
+    <string name="quiet_someone">किसी के साथ शेयर रोकें</string>
+    <string name="share_toast_trip">आपके पहुंचने तक %1$s के साथ शेयर हो रहा है।</string>
+    <string name="share_toast_until">%2$s तक %1$s के साथ शेयर हो रहा है।</string>
+    <string name="share_text">आपका रास्ता और लाइव मैप, ताकि वे आपके साथ चल सकें। यह अपने-आप रुक जाता है।</string>
+    <string name="share_everyone_already">सब लोग पहले से हमेशा आपका रास्ता और लाइव मैप देखते हैं (उनका सर्कल इन्हें शेयर करता है)।</string>
+    <string name="share_with">किसके साथ</string>
+    <string name="share_how_long">कितनी देर</string>
+    <string name="share_cant">%1$s: %2$s।</string>
+    <plurals name="share_what_trip">
+        <item quantity="one">आपके सफ़र के खत्म होने तक %1$s आपका रास्ता और लाइव मैप देखेंगे। खत्म होने पर उन्हें पता चलेगा। आप इसे \"कौन क्या देखता है\" या उनके पेज से पहले भी रोक सकते हैं।</item>
+        <item quantity="other">आपके सफ़र के खत्म होने तक %1$s आपका रास्ता और लाइव मैप देखेंगे। खत्म होने पर सबको पता चलेगा। आप इसे \"कौन क्या देखता है\" या उनके पेज से पहले भी रोक सकते हैं।</item>
+    </plurals>
+    <plurals name="share_what_until">
+        <item quantity="one">%2$s तक %1$s आपका रास्ता और लाइव मैप देखेंगे। खत्म होने पर उन्हें पता चलेगा। आप इसे \"कौन क्या देखता है\" या उनके पेज से पहले भी रोक सकते हैं।</item>
+        <item quantity="other">%2$s तक %1$s आपका रास्ता और लाइव मैप देखेंगे। खत्म होने पर सबको पता चलेगा। आप इसे \"कौन क्या देखता है\" या उनके पेज से पहले भी रोक सकते हैं।</item>
+    </plurals>
+    <string name="share_start">शेयर करना शुरू करें</string>
+    <string name="pin_quiet">%1$s के साथ शेयर रोकने के लिए अपना PIN डालें</string>
+    <string name="quiet_toast">%2$s तक %1$s के साथ रोका गया।</string>
+    <string name="quiet_title">%1$s के साथ शेयर रोकें</string>
+    <string name="quiet_1">%1$s को \"%2$s तक रुका\" दिखता है, किसी भी रोक की तरह। कहीं नहीं लिखा कि यह सिर्फ़ उनके लिए है।</string>
+    <string name="quiet_2">तब तक %1$s को कोई चेक-इन, रास्ता, लाइव मैप या अलर्ट नहीं मिलता। आपका SOS भी नहीं।</string>
+    <string name="quiet_2_sos">तब तक %1$s को कोई चेक-इन, रास्ता, लाइव मैप या अलर्ट नहीं मिलता।</string>
+    <string name="quiet_3">बाकी सबको अभी की तरह सब कुछ मिलता रहता है।</string>
+    <string name="quiet_3_nobody">किसी और को आपका SOS नहीं मिलता, इसलिए अभी यह किसी तक नहीं पहुंचेगा।</string>
+    <string name="quiet_sos">%1$s को फिर भी मेरा SOS भेजें</string>
+    <string name="quiet_sos_on">चालू: आपका SOS %1$s को भी जाता है</string>
+    <string name="quiet_sos_nobody">बंद: आपका SOS किसी तक नहीं जाएगा</string>
+    <string name="quiet_sos_off">बंद: आपका SOS %1$s को जाता है</string>
+    <string name="quiet_add_someone">किसी और भरोसेमंद को जोड़ें, या इसे चालू रखें।</string>
+    <string name="quiet_button">शेयर करना रोकें</string>
+    <string name="pin_next">आगे आप अपना PIN डालेंगे।</string>
+    <string name="resume_ask">%1$s के साथ फिर शेयर करें?</string>
+    <string name="resume_1">%1$s को दिखेगा कि आपकी रोक अभी खत्म हुई।</string>
+    <string name="resume_2">अब से %1$s को फिर से आपके चेक-इन, अलर्ट और उनके सर्कल की बाकी चीज़ें मिलेंगी।</string>
+    <string name="resume">फिर शुरू करें</string>
+    <string name="you_share_with">आप %1$s के साथ शेयर करते हैं</string>
+    <string name="sees_route_live">%1$s आपका रास्ता और लाइव मैप देखते हैं</string>
+    <string name="quiet_paused_for">%2$s तक %1$s के लिए रुका</string>
+
+    <!-- Settings -->
+    <string name="group_dev">सिर्फ़ डेव बिल्ड</string>
+    <string name="sec_places">घर और दफ़्तर</string>
+    <string name="sec_medical">SOS के दौरान आपके लोगों को क्या दिखता है</string>
+    <string name="sec_my_sos">SOS सेटिंग</string>
+    <string name="sec_my_sos_text">उलटी गिनती, हिलाकर शुरू करना, आपातकालीन नंबर</string>
+    <string name="sec_inactivity">फ़ोन न हिलने के अलर्ट</string>
+    <string name="sec_fake">किसी स्थिति से निकलने के लिए नकली कॉल</string>
+    <string name="sec_duress">इसे इस्तेमाल करने पर क्या होता है</string>
+    <string name="sec_alarms">अलार्म और अलर्ट</string>
+    <string name="sec_auto">बैटरी और लोकेशन अलर्ट</string>
+    <string name="sec_auto_text">जब बैटरी कम हो या लोकेशन बंद हो</string>
+    <string name="sec_texts">मैसेज</string>
+    <string name="sec_internet">कनेक्शन</string>
+    <string name="sec_health">ऐप की सेहत</string>
+    <string name="language">भाषा</string>
+    <string name="sec_appearance">रूप-रंग</string>
+    <string name="sec_data">प्राइवेसी और डेटा</string>
+    <string name="sec_testing">टेस्टिंग</string>
+    <string name="sec_testing_text">हर टेस्ट बटन, एक जगह</string>
+    <string name="sec_people_none">किसी को जोड़ें जिसके साथ शेयर करना है</string>
+    <plurals name="sec_health_line">
+        <item quantity="one">%1$d चीज़ पर ध्यान देना है</item>
+        <item quantity="other">%1$d चीज़ों पर ध्यान देना है</item>
+    </plurals>
+    <string name="sec_night_on">चालू · %1$s से %2$s</string>
+    <plurals name="sec_inactivity_on">
+        <item quantity="one">चालू · %1$d घंटे बाद</item>
+        <item quantity="other">चालू · %1$d घंटे बाद</item>
+    </plurals>
+    <string name="sec_alarms_work">काम मोड चालू (सिर्फ़ वाइब्रेट)</string>
+    <string name="sec_internet_off">रिले बंद</string>
+    <string name="sec_internet_not">कनेक्ट नहीं</string>
+    <string name="night_lead">आप सोते हैं, तब आपका फ़ोन आपका ध्यान रखता है।</string>
+    <string name="got_it">समझ गया</string>
+    <string name="night_turn_on">रात की निगरानी चालू करें</string>
+    <string name="data_delete">लोकेशन हिस्ट्री मिटाएं</string>
+    <string name="data_deleted">लोकेशन हिस्ट्री मिट गई।</string>
+    <string name="data_delete_ask">लोकेशन हिस्ट्री मिटाएं?</string>
+    <string name="data_delete_1">इस फ़ोन पर सेव हर जगह और रास्ता हमेशा के लिए मिट जाएगा, और दूसरों के भेजे रास्ते भी।</string>
+    <string name="data_delete_2">जो आपके लोगों के पास पहले से है वह उनके फ़ोन पर रहता है: आपका रास्ता एक हफ़्ते बाद मिटता है, आखिरी चेक-इन की जगह नया आने पर।</string>
+    <string name="data_delete_3">किसी को नहीं बताया जाता। लगभग 5 मिनट में आपके अगले चेक-इन में फिर से जगह होगी।</string>
+    <string name="delete">मिटाएं</string>
+    <string name="theme">थीम</string>
+    <string name="light_or_dark">हल्का या गहरा</string>
+    <string name="mode_system">सिस्टम</string>
+    <string name="mode_light">हल्का</string>
+    <string name="mode_dark">गहरा</string>
+    <string name="font">फ़ॉन्ट</string>
+    <string name="language_phone">फ़ोन जैसी</string>
+    <string name="language_old_android">इस Android वर्शन पर SafeCircle आपके फ़ोन की भाषा इस्तेमाल करता है। इसे Android की सेटिंग में बदलें: सिस्टम &gt; भाषाएं।</string>
+
+    <!-- Notification channels -->
+    <string name="channel_sync">सिंक</string>
+
+    <!-- Design language (M21) -->
+    <string name="where_at">%1$s पर · %2$s</string>
+    <string name="accent">गर्म रंग</string>
+    <string name="accent_lotus">काला / कमल</string>
+    <string name="accent_indigo">काला / इंडिगो</string>
+    <string name="hub_title">सुरक्षा</string>
+    <string name="hub_hint">आपकी सुरक्षा सेटिंग</string>
+    <string name="hub_always_on">हमेशा चालू</string>
+    <string name="night_switch">मेरी रातों पर नज़र रखें</string>
+
+
+
+    <!-- History M22a -->
+    <string name="history_tab_journeys">सफ़र</string>
+    <string name="history_tab_places">जगहें</string>
+    <string name="history_everyone">सभी</string>
+    <string name="history_show">दिखाएँ</string>
+    <string name="history_route_km">%1$s · %2$s km</string>
+    <string name="history_view_route">रास्ता देखें</string>
+    <string name="history_quiet">एक शांत दिन</string>
+    <plurals name="history_attention">
+        <item quantity="one">%d बात पर ध्यान देना था</item>
+        <item quantity="other">%d बातों पर ध्यान देना था</item>
+    </plurals>
+    <plurals name="history_checkins_folded">
+        <item quantity="one">%1$d चेक-इन · %2$s–%3$s</item>
+        <item quantity="other">%1$d चेक-इन · %2$s–%3$s</item>
+    </plurals>
+    <plurals name="history_hour">
+        <item quantity="one">%1$s, %2$d घटना</item>
+        <item quantity="other">%1$s, %2$d घटनाएँ</item>
+    </plurals>
+    <string name="history_day_empty">इस दिन कुछ दर्ज नहीं हुआ।</string>
+    <string name="history_day_hidden">इस दिन आपकी चुनी हुई किस्मों में कुछ नहीं।</string>
+    <string name="history_day_before">पिछला दिन</string>
+    <string name="history_day_after">अगला दिन</string>
+    <string name="history_event_types">किस तरह की घटनाएँ</string>
+    <string name="history_jump">किसी दिन पर जाएँ</string>
+    <string name="history_pick_day">उस दिन पर जाएँ</string>
+    <string name="history_every_checkin">हर चेक-इन दिखाएँ</string>
+    <string name="history_every_checkin_text">छूटे हुए चेक-इन हमेशा दिखते हैं।</string>
+    <string name="history_reset_filters">फ़िल्टर हटाएँ</string>
+    <plurals name="history_show_n">
+        <item quantity="one">%d घटना दिखाएँ</item>
+        <item quantity="other">%d घटनाएँ दिखाएँ</item>
+    </plurals>
+
+    <!-- History M22a route of a person -->
+    <string name="history_their_route">%1$s का रास्ता</string>
+
+    <!-- History M22a still -->
+    <string name="history_route_still">%1$s · एक ही जगह के पास रहे</string>
+
+    <!-- History M22a review -->
+    <string name="history_sos_at">%1$s पर SOS</string>
+    <string name="history_open">खुला</string>
+    <string name="history_closed">बंद</string>
+    <plurals name="history_filters_changed">
+        <item quantity="one">%d फ़िल्टर बदला</item>
+        <item quantity="other">%d फ़िल्टर बदले</item>
+    </plurals>
+    <!-- overhaul-B -->
+    <string name="sos_restart_text">SOS की उल्टी गिनती के दौरान आपका फ़ोन फिर से चालू हुआ। रोकने के लिए \"रद्द करें\" पर टैप करें।</string>
+    <string name="check_still_nobody">किसी को नहीं बताया गया</string>
+    <string name="check_still_nobody_text">आपका फ़ोन नहीं हिला और जांच का जवाब नहीं मिला, लेकिन आपके किसी भी सर्कल को यह अलर्ट नहीं जाता। सेटिंग &gt; लोग में चुनें कि किसे बताना है।</string>
+    <!-- m23a-W -->
+    <string name="audio_title">लाइव आवाज़ और वीडियो</string>
+    <string name="audio_fact_encrypted">शुरू से अंत तक एन्क्रिप्टेड</string>
+    <string name="audio_fact_not_recorded">रिकॉर्ड नहीं होता</string>
+    <string name="audio_fact_choice">आपकी मर्ज़ी</string>
+    <string name="audio_pin_off">%1$s का सुनना बंद करने के लिए अपना PIN डालें</string>
+    <string name="audio_mic_needed">माइक्रोफ़ोन की अनुमति दें, वरना SOS के दौरान %1$s आपको सुन नहीं पाएंगे।</string>
+    <string name="audio_mic_allow">माइक्रोफ़ोन की अनुमति दें</string>
+    <string name="audio_bg">दूसरा ऐप खुला हो तब भी शुरू करें</string>
+    <string name="audio_bg_text">Android माइक्रोफ़ोन सिर्फ़ SafeCircle की अपनी स्क्रीन से शुरू होने देता है। \"दूसरे ऐप के ऊपर दिखाएं\" की अनुमति दें, ताकि SOS वह स्क्रीन खुद खोल सके। इसके बिना आपको टैप करने के लिए एक सूचना मिलेगी।</string>
+    <string name="audio_bg_allow">अनुमति दें</string>
+    <string name="audio_row_on">SOS के दौरान आप दोनों के लिए चालू</string>
+    <string name="audio_row_waiting">%1$s के चालू करने का इंतज़ार</string>
+    <string name="audio_row_asked">%1$s ने इसे चालू किया। आपके लिए बंद</string>
+    <string name="audio_row_off">बंद। आपके SOS के दौरान %1$s सुन नहीं सकते</string>
+    <string name="audio_hear_you">आपके लोग आपको सुन सकते हैं</string>
+    <string name="audio_waiting_people">आपके लोगों का इंतज़ार</string>
+    <string name="audio_encrypted">एन्क्रिप्टेड</string>
+    <string name="audio_not_recording">रिकॉर्डिंग नहीं</string>
+    <string name="audio_note_text">आपके SOS के दौरान लाइव आवाज़। कुछ भी रिकॉर्ड नहीं होता।</string>
+    <string name="audio_tap_title">लाइव आवाज़ शुरू करने के लिए टैप करें</string>
+    <string name="audio_tap_text">ताकि आपके लोग आपको सुन सकें।</string>
+    <string name="audio_connecting">%1$s के फ़ोन से जुड़ रहे हैं…</string>
+    <string name="audio_failed">जुड़ नहीं पाए। उनकी लोकेशन फिर भी अपडेट होती रहेगी।</string>
+    <string name="audio_stopped">आपने %1$s को सुनना बंद किया।</string>
+    <string name="audio_retry">फिर से कोशिश करें</string>
+    <string name="audio_listen">लाइव सुनें</string>
+    <string name="audio_from">%1$s से लाइव आवाज़</string>
+    <string name="audio_speaker">स्पीकर</string>
+    <string name="audio_stop">सुनना बंद करें</string>
+    <string name="audio_stop_caption">इससे सिर्फ़ आपके लिए आवाज़ बंद होती है। उनका SOS खत्म नहीं होता।</string>
+    <string name="audio_listen_note">%1$s को सुन रहे हैं</string>
+    <string name="audio_listen_note_text">उनके SOS से लाइव आवाज़। कुछ भी रिकॉर्ड नहीं होता।</string>
+    <string name="audio_they_on">%1$s ने लाइव आवाज़ चालू की</string>
+    <string name="audio_they_on_text">आप दोनों की सहमति होने पर SOS के दौरान लाइव सुन सकते हैं।</string>
+    <string name="audio_they_off">%1$s ने लाइव आवाज़ बंद की</string>
+    <string name="audio_they_off_text">अब कोई लाइव नहीं सुन सकता। लोकेशन फिर भी जाती रहेगी।</string>
+    <string name="history_sent_audio">लाइव आवाज़ की सेटिंग %1$s को भेजी गई</string>
+    <string name="history_audio_mine_started">लाइव आवाज़ शुरू · आपका SOS, %1$s सुन रहे हैं</string>
+    <string name="history_audio_mine_ended">लाइव आवाज़ खत्म · आपका SOS, %1$s</string>
+    <string name="history_audio_started">लाइव आवाज़ शुरू · %1$s का SOS</string>
+    <string name="history_audio_ended">लाइव आवाज़ खत्म · %1$s का SOS</string>
+    <string name="history_audio_they_on">%1$s ने लाइव आवाज़ चालू की</string>
+    <string name="history_audio_they_off">%1$s ने लाइव आवाज़ बंद की</string>
+    <string name="history_audio_note">यह लॉग सिर्फ़ समय दर्ज करता है, आवाज़ नहीं।</string>
+    <plurals name="audio_listening">
+        <item quantity="one">लाइव आवाज़ · %d सुन रहे हैं</item>
+        <item quantity="other">लाइव आवाज़ · %d सुन रहे हैं</item>
+    </plurals>
+    <!-- m23a-S -->
+    <string name="power_off_title">%1$s का फ़ोन बंद हो रहा है</string>
+    <string name="power_off_text">%2$s बजे बैटरी %1$d%%। जहाँ फ़ोन था, वहाँ का रास्ता देखने के लिए टैप करें।</string>
+    <string name="power_off_text_nospot">%2$s बजे बैटरी %1$d%%।</string>
+    <string name="power_on_title">%1$s का फ़ोन फिर से चालू है</string>
+    <string name="power_on_text">बैटरी %1$d%%।</string>
+    <string name="power_on_forced">यह शायद बिना चेतावनी के बंद हुआ था। बैटरी %1$d%%।</string>
+    <string name="history_power_off">%1$s का फ़ोन बंद हुआ (%2$d%%)</string>
+    <string name="history_power_on">%1$s का फ़ोन फिर से चालू है</string>
+    <string name="history_power_forced">%1$s का फ़ोन फिर से चालू है, यह बिना चेतावनी के बंद हुआ था</string>
+    <string name="history_sent_power">%1$s को फ़ोन बंद/चालू होने का अलर्ट भेजा</string>
+    <string name="sec_protect">चोरी से सुरक्षा</string>
+    <string name="sec_protect_text">फ़ोन बंद किए जाने पर अलर्ट और कदम</string>
+    <string name="protect_off_title">फ़ोन बंद होने पर मेरे लोगों को बताएँ</string>
+    <string name="protect_off_text">समय मिला तो आपकी सटीक जगह और बैटरी भेजता है।</string>
+    <string name="protect_on_title">फ़ोन फिर से चालू होने पर उन्हें बताएँ</string>
+    <string name="protect_on_text">यह भी बताता है कि फ़ोन बिना चेतावनी के बंद हुआ था।</string>
+    <string name="protect_limit">पूरी कोशिश, पर पक्का नहीं: ज़बरदस्ती बंद किया गया या बैटरी खत्म हुआ फ़ोन दोबारा चालू होने तक कुछ नहीं भेज सकता।</string>
+    <string name="protect_samsung_title">Samsung: Lock network and security</string>
+    <string name="protect_samsung_text">फ़ोन लॉक होने पर उसे आपके PIN के बिना बंद नहीं किया जा सकता।</string>
+    <string name="protect_step_1">नीचे \"सेटिंग खोलें\" पर टैप करें।</string>
+    <string name="protect_step_2">\"Lock network and security\" ढूँढें (\"Lock screen\" &gt; \"Secure lock settings\" में, या खोज में लिखें)।</string>
+    <string name="protect_step_3">इसे चालू करें और अपना PIN डालें।</string>
+    <string name="protect_samsung_limit">फ़ोन अनलॉक होने पर यह मदद नहीं करता, और ज़बरदस्ती रीस्टार्ट फिर भी हो सकता है।</string>
+    <string name="protect_open">सेटिंग खोलें</string>
+    <!-- m23a-duress -->
+    <string name="audio_duress">%1$s ने दबाव PIN से लाइव आवाज़ बंद की</string>
+    <string name="audio_duress_text">यह अभी भी चालू है। वे खतरे में हो सकते हैं।</string>
+    <string name="history_audio_duress">%1$s ने दबाव PIN से लाइव आवाज़ बंद की। यह अभी भी चालू है।</string>
+    <string name="protect_pin">इसे बंद करने के लिए अपना PIN डालें</string>
+    <string name="protect_duress">%1$s ने दबाव PIN से फ़ोन बंद होने की सूचनाएँ बंद कीं</string>
+    <string name="protect_duress_text">ये अभी भी चालू हैं। वे खतरे में हो सकते हैं।</string>
+    <string name="history_power_duress">%1$s ने दबाव PIN से फ़ोन बंद होने की सूचनाएँ बंद कीं। ये अभी भी चालू हैं।</string>
+    <!-- m23b-V -->
+    <string name="video_switch_caption">सिर्फ़ तब जब लाइव आवाज़ चालू हो। कैमरा तभी खुलता है जब %1$s देखना चाहें।</string>
+    <string name="video_needs_audio">पहले लाइव आवाज़ चालू करें। वीडियो सिर्फ़ उसके साथ चलता है।</string>
+    <string name="video_cam_needed">कैमरे की अनुमति दें, वरना SOS के दौरान %1$s देख नहीं पाएंगे।</string>
+    <string name="video_cam_allow">कैमरे की अनुमति दें</string>
+    <string name="video_pin_off">%1$s का देखना बंद करने के लिए अपना PIN डालें</string>
+    <string name="video_see_you">आपके लोग आपको देख और सुन सकते हैं</string>
+    <string name="video_camera_on">कैमरा चालू · %1$s देख सकते हैं</string>
+    <string name="video_show">वीडियो दिखाएँ</string>
+    <string name="video_connecting">वीडियो जुड़ रहा है…</string>
+    <string name="video_live">लाइव</string>
+    <string name="video_switch_camera">कैमरा बदलें</string>
+    <string name="video_stop">वीडियो बंद करें</string>
+    <string name="video_fullscreen">पूरी स्क्रीन</string>
+    <string name="video_left">वीडियो %1$d मिनट में अपने आप बंद हो जाएगा</string>
+    <string name="video_expired">उनकी बैटरी बचाने के लिए वीडियो 10 मिनट बाद बंद हो गया।</string>
+    <string name="video_keep">देखते रहें</string>
+    <string name="video_paused_battery">वीडियो रुका: उनकी बैटरी कम है।</string>
+    <string name="video_paused_heat">वीडियो रुका: उनका फ़ोन बहुत गर्म है।</string>
+    <string name="video_unavailable">उनका कैमरा अभी उपलब्ध नहीं है। थोड़ी देर में फिर कोशिश करें।</string>
+    <string name="video_stop_caption">इससे सिर्फ़ आपके लिए आवाज़ और वीडियो बंद होते हैं। उनका SOS खत्म नहीं होता।</string>
+    <string name="video_they_on">%1$s ने SOS के दौरान लाइव आवाज़ और वीडियो की अनुमति दी है</string>
+    <string name="video_they_audio_only">%1$s ने सिर्फ़ लाइव आवाज़ की अनुमति दी है, वीडियो की नहीं</string>
+    <string name="video_duress">%1$s ने दबाव PIN से लाइव वीडियो बंद किया</string>
+    <string name="history_video_duress">%1$s ने दबाव PIN से लाइव वीडियो बंद किया। यह अभी भी चालू है।</string>
+    <string name="history_video_mine_started">वीडियो शुरू · आपका SOS, %1$s देख रहे हैं</string>
+    <string name="history_video_mine_ended">वीडियो खत्म · आपका SOS, %1$s</string>
+    <string name="history_video_started">वीडियो शुरू · %1$s का SOS</string>
+    <string name="history_video_ended">वीडियो खत्म · %1$s का SOS</string>
+    <!-- duress-R -->
+    <string name="duress_off_text">उन्होंने इससे अपने फ़ोन पर कुछ बंद किया। वह अभी भी चालू है। वे खतरे में हो सकते हैं।</string>
+    <!-- m23b-fix -->
+    <string name="duress_reveal">दबाव PIN ने जो छिपाया, वह दिखाएँ</string>
+    <string name="duress_reveal_text">आपका PIN चाहिए। जो स्विच, सर्कल और लोग सिर्फ़ बंद या हटाए हुए दिखते हैं, वे फिर से असली हालत में दिखेंगे।</string>
+    <string name="duress_revealed">सब कुछ वैसा ही दिखता है जैसा असल में है</string>
+
+    <!-- Settings search -->
+    <string name="settings_search">सेटिंग खोजें</string>
+    <string name="settings_search_none">कोई सेटिंग नहीं मिली</string>
+    <string name="settings_search_clear">खोज साफ़ करें</string>
+    <string name="search_kw_people">सर्कल, जोड़ें, पार्टनर, परिवार, हटाएं, circle, pair, add, partner, family, invite, remove, qr, your people</string>
+    <string name="search_kw_who">शेयर, प्राइवेसी, लोकेशन, दिखना, share, sharing, privacy, location, see, visible, who sees what, live view, live map</string>
+    <string name="search_kw_places">घर, दफ़्तर, स्कूल, पहुंचना, सफ़र, पता, home, work, school, arrive, arrival, journey, address</string>
+    <string name="search_kw_medical">मेडिकल, खून, एलर्जी, डॉक्टर, आपातकाल, medical, blood, allergy, doctor, emergency, emergency info, medical info</string>
+    <string name="search_kw_safety">SOS, सुरक्षा, safety, sos, protection, safe</string>
+    <string name="search_kw_sos">आपातकाल, मदद, उलटी गिनती, हिलाना, कॉल, emergency, panic, help, countdown, shake, 112, call, my sos, sos settings</string>
+    <string name="search_kw_night">रात, नींद, देर, चेक-इन, night, sleep, late, bedtime, check-in</string>
+    <string name="search_kw_inactivity">हलचल नहीं, घंटे, inactivity, still, idle, not moving, no movement, hours, inactivity alerts</string>
+    <string name="search_kw_fake">नकली, बहाना, fake, call, pretend, ring, escape, excuse</string>
+    <string name="search_kw_duress">दबाव, ज़बरदस्ती, ख़तरा, गुप्त, duress, pin, forced, threat, secret</string>
+    <string name="search_kw_protect">फ़ोन बंद, लॉक, चोरी, protect, shutdown, power off, switch off, lock, theft, protect your phone, theft protection</string>
+    <string name="search_kw_alarms">आवाज़, वॉल्यूम, घंटी, म्यूट, साइलेंट, सूचना, alarms, alerts, sound, volume, ring, mute, loud, silent, work mode, notification, alarms and alerts, missed check-in</string>
+    <string name="search_kw_auto">बैटरी, लोकेशन बंद, अपने-आप, automatic, texts, battery, low battery, location off, sms, automatic texts, location alerts</string>
+    <string name="search_kw_internet">इंटरनेट, ऑनलाइन, वाई-फ़ाई, लाइव, internet, live view, online, wifi, wi-fi, relay, live map, server, connection, sms, texts, messages, quiet texts</string>
+    <string name="search_kw_health">समस्या, अनुमति, बैटरी, जांच, health, problems, permissions, battery saving, check, fix, app health</string>
+    <string name="search_kw_language">भाषा, हिंदी, अंग्रेज़ी, language, hindi, english</string>
+    <string name="search_kw_appearance">थीम, डार्क, लाइट, रंग, फ़ॉन्ट, appearance, theme, dark, light, colour, color, font, accent, look</string>
+    <string name="search_kw_data">मिटाएं, रीसेट, हिस्ट्री, साफ़, data, delete, reset, history, clear, erase, privacy, discreet, hide, icon, disguise</string>
+    <string name="search_kw_testing">testing, dev, debug, test</string>
+
+    <!-- Settings: titles' small text and headings (2026-12 reorganisation; safety: native speaker check) -->
+    <string name="sub_safety">आपका SOS, जांच और फ़ोन की सुरक्षा</string>
+    <string name="sub_people">सर्कल और निमंत्रण</string>
+    <string name="sub_who">आपको कौन देखता है</string>
+    <string name="sub_alarms">आवाज़ और वॉल्यूम</string>
+    <string name="sub_internet">इंटरनेट, मैसेज और रोज़ की सीमा</string>
+    <string name="sub_health">जिसे ठीक करना है</string>
+    <string name="sub_language">ऐप की भाषा चुनें</string>
+    <string name="sub_appearance">थीम, रंग और फ़ॉन्ट</string>
+    <string name="sub_data">छिपा मोड, हिस्ट्री और रीसेट</string>
+    <string name="sub_night">रात को आप घर से निकलें तो आपके लोगों को बताता है</string>
+    <string name="sub_inactivity">जब फ़ोन काफ़ी देर तक न हिले</string>
+    <string name="hub_emergency">आपातकाल में</string>
+    <string name="hub_checks">अपने-आप होने वाली जांच</string>
+    <string name="hub_phone">फ़ोन की सुरक्षा</string>
+    <string name="group_system">सिस्टम</string>
+    <string name="group_prefs">पसंद</string>
+
+    <!-- Settings front page (safety: native speaker check) -->
+    <string name="sos_pill_ready">SOS तैयार</string>
+    <string name="sos_pill_people">SOS को लोग चाहिए</string>
+    <string name="sos_pill_sms">SOS को मैसेज की अनुमति चाहिए</string>
+    <string name="sos_pill_location">SOS को लोकेशन चाहिए</string>
+    <string name="safety_line_both">मेरा SOS और रात की निगरानी तैयार हैं।</string>
+    <string name="safety_line_sos">मेरा SOS तैयार है।</string>
+    <string name="safety_line_blocked">SOS अभी नहीं भेजा जा सकता।</string>
+    <string name="pill_night_on">रात की निगरानी चालू</string>
+    <string name="pill_night_off">रात की निगरानी बंद</string>
+    <string name="pill_still_on">फ़ोन न हिलने का अलर्ट चालू</string>
+    <string name="pill_still_off">फ़ोन न हिलने का अलर्ट बंद</string>
+
+    <!-- Sharing page (safety: native speaker check) -->
+    <string name="sharing_lead">चुनें कि आपके बारे में कौन क्या देख सकता है।</string>
+    <string name="sharing_people">इनके साथ शेयर हो रहा है</string>
+    <string name="sharing_nothing">कुछ भी शेयर नहीं हो रहा</string>
+    <string name="sharing_live">लाइव व्यू</string>
+    <string name="sharing_circles">सर्कल संभालें</string>
+    <string name="sharing_circles_sub">लोग जोड़ें, उन्हें दूसरे सर्कल में ले जाएं या सर्कल बदलें</string>
+
+    <!-- Safety hub tiles -->
+    <string name="hub_tile_sos">अपने लोगों को सूचना दें</string>
+    <string name="hub_tile_medical">SOS में उन्हें क्या दिखता है</string>
+    <string name="hub_tile_fake">एक नकली कॉल</string>
+    <string name="hub_tile_night">रात में हिलने पर पूछता है</string>
+    <string name="hub_tile_still">फ़ोन न हिलने पर</string>
+    <string name="hub_tile_auto">बैटरी कम, लोकेशन बंद</string>
+    <string name="hub_tile_protect">फ़ोन बंद होने पर</string>
+
+    <!-- Safety pages design pass (English only for now) -->
+    <string name="how_it_works">How it works</string>
+    <string name="sos_intro">Choose how SOS starts and how your phone responds.</string>
+    <string name="sos_sec_countdown">Countdown</string>
+    <string name="sos_countdown_line">Time you get to cancel an SOS.</string>
+    <string name="sos_sec_start">Starting an SOS</string>
+    <string name="sos_shake_line">Shake your phone to begin the countdown.</string>
+    <string name="sos_qs_title">Add to Quick Settings</string>
+    <string name="sos_qs_line">Add \"%1$s\" to your Quick Settings for easy access.</string>
+    <string name="sos_sec_calling">Calling emergency services</string>
+    <string name="sos_call_line">Choose whether SOS can call %1$s with one tap.</string>
+    <string name="med_intro">Choose what your trusted people can see during an SOS.</string>
+    <string name="med_share_line">Share your medical info with your trusted people when you send an SOS.</string>
+    <string name="med_sec_details">Your medical details</string>
+    <string name="med_hint_allergies">e.g. Peanuts, pollen</string>
+    <string name="med_hint_conditions">e.g. Asthma, diabetes</string>
+    <string name="med_hint_meds">e.g. Inhaler, metformin</string>
+    <string name="med_hint_notes">e.g. Anything important to know</string>
+    <string name="fake_intro">A convincing call, right when you need one.</string>
+    <string name="fake_who_line">The name that shows on the call.</string>
+    <string name="fake_when_title">When should it ring?</string>
+    <string name="fake_when_line">Choose when to receive the call.</string>
+    <string name="fake_home_line">Show a quick Fake Call button on the Home screen.</string>
+    <string name="night_intro">Check in on you at night, in case something seems off.</string>
+    <string name="night_line">Ask if you\'re OK, and let your trusted people know if something seems off.</string>
+    <string name="night_window_title">Night window</string>
+    <string name="night_window_line">The time when Night Watch is active.</string>
+    <string name="still_intro">Check in if your phone stays still for a while in the daytime.</string>
+    <string name="still_line">If your phone hasn\'t moved or been unlocked for a while, it checks if you\'re OK.</string>
+    <string name="still_after_line">How long before it checks on you.</string>
+    <string name="still_shorter">Check after one hour less</string>
+    <string name="still_longer">Check after one hour more</string>
+    <string name="auto_intro">Your people are notified if your phone needs attention.</string>
+    <string name="auto_battery_line">Alert at %1$d%% battery.</string>
+    <string name="auto_location_line">Alert when location is disabled.</string>
+    <string name="protect_intro">Stay informed if your phone loses power or is switched off.</string>
+    <string name="protect_extra_title">Extra protection</string>
+    <string name="protect_show_steps">Show steps</string>
+    <string name="protect_hide_steps">Hide steps</string>
+    <string name="circle_gets_nothing">Nothing is shared yet</string>
+
+    <!-- Circles page blocks -->
+    <string name="circle_sec_checkins">Check-ins</string>
+    <string name="circle_sec_emergency">Emergencies</string>
+    <string name="circle_sec_where">Where you are</string>
+    <string name="circle_sec_where_line">Live view and route always show your exact spot.</string>
+
+    <!-- Circles design -->
+    <string name="circle_people">People</string>
+    <string name="circle_none">No one yet</string>
+    <plurals name="circle_count">
+        <item quantity="one">%d person</item>
+        <item quantity="other">%d people</item>
+    </plurals>
+
+    <!-- Person page design -->
+    <string name="person_you_share">You share with %1$s</string>
+    <string name="person_edit_share">Edit what you share with them</string>
+
+    <!-- Pause page design -->
+    <string name="pause_what_happens">What happens</string>
+
+    <!-- Share page empty state -->
+    <string name="share_already_title">Already sharing</string>
+
+    <!-- Place search -->
+    <string name="places_search">Search for a place</string>
+    <string name="places_search_none">Nothing found. Check the spelling and your internet.</string>
+    <string name="places_name_title">Name this place</string>
+
+    <!-- Place search -->
+    <string name="places_finding">Finding where you are…</string>
+
+    <!-- Settings pages v2: Connection -->
+    <string name="conn_internet">Internet</string>
+    <string name="conn_relay_line">Check-ins, alerts and SOS can also use the internet.</string>
+    <string name="conn_hide_line">Keeps check-ins and alerts out of your Messages app.</string>
+    <string name="conn_texts_today">Texts today</string>
+    <string name="conn_last">Last message from %1$s %2$s</string>
+
+    <!-- Settings pages v2: App Health -->
+    <string name="health_checked">Checked just now</string>
+    <string name="health_needs_fixing">Needs fixing</string>
+    <string name="health_working">Working normally</string>
+    <string name="health_check_again">Check again</string>
+    <string name="health_fix">Fix</string>
+    <string name="health_row_location">Location</string>
+    <string name="health_row_battery">Battery settings</string>
+    <string name="health_row_texts">Text sending</string>
+    <string name="health_row_clock">Phone clock</string>
+
+    <!-- Settings pages v2: Language, Appearance, Privacy -->
+    <string name="language_intro">Changes SafeCircle\'s language on this phone. Everyone sees the app in their own language.</string>
+    <string name="language_current">Currently %1$s</string>
+    <string name="language_applies">Changes take effect immediately.</string>
+    <string name="appearance_accent_line">For icons and small highlights, not safety statuses.</string>
+    <string name="appearance_note2">Green means OK, amber means attention, and red means SOS in every theme.</string>
+    <string name="priv_discreet">Discreet mode</string>
+    <string name="priv_discreet_line">Shows Jotter with a notepad icon on this phone.</string>
+    <string name="priv_data">Your data</string>
+    <string name="priv_history">Location history</string>
+    <string name="priv_history_line">Kept on this phone for 30 days. Other people\'s routes for a week.</string>
+    <string name="priv_remove">Delete and reset</string>
+    <string name="priv_delete_line">Removes saved locations from this phone.</string>
+    <string name="priv_reset_line">Starts SafeCircle setup over.</string>
+
+    <!-- Settings pages v2: plural -->
+    <plurals name="health_fix_count">
+        <item quantity="one">%1$d thing needs fixing</item>
+        <item quantity="other">%1$d things need fixing</item>
+    </plurals>
+
+    <!-- Accent: black and white -->
+    <string name="accent_mono">काला / सफ़ेद</string>
+
+    <!-- Person screen v2 -->
+    <string name="person_sharing">Sharing</string>
+
+    <!-- Live audio and video page v2 -->
+    <string name="av_intro">During an SOS, you can let %1$s listen or see through your camera.</string>
+    <string name="av_audio_line">Only during your SOS.</string>
+    <string name="av_pill_on">%1$s: On</string>
+    <string name="av_pill_off">%1$s: Off</string>
+    <string name="av_both">Works only when both are on</string>
+    <string name="av_note">Only available during an SOS. Neither audio nor video is recorded. Either of you can turn this off at any time.</string>
+
+    <!-- Live audio and video page v2b -->
+    <string name="av_listen">Let %1$s listen</string>
+    <string name="av_see">Let %1$s see through my camera</string>
+
+    <!-- Pause page (design pass) -->
+    <string name="pause_intro">Take a break from check-ins and location saving.</string>
+    <string name="pause_told_title">%1$s will be told</string>
+    <string name="pause_told_line">They\'ll know you\'ve paused and when check-ins are due to resume.</string>
+    <string name="pause_sos_always">SOS always works.</string>
+    <plurals name="pause_for_hours">
+        <item quantity="one">Pause for %d hour</item>
+        <item quantity="other">Pause for %d hours</item>
+    </plurals>
+    <string name="pause_until_time">Pause until %1$s</string>
+
+    <!-- Journey page (design pass) -->
+    <string name="journey_intro">Get a little extra safety while you\'re on the move.</string>
+
+    <!-- How it works (pages) -->
+    <string name="people_how">Everyone you add pairs with you one to one by scanning a QR code, so only people you meet in person can join. A circle (Family, Friends and so on) decides what its people get from you: check-ins, alerts, SOS, your route and live view. Move someone to another circle to change what they get.</string>
+    <string name="circle_how">A circle is a group of people who all get the same things from you. Change what the circle shares and it changes for everyone in it at once. To change what one person gets, move them to another circle.</string>
+
+    <!-- Work mode timer -->
+    <string name="work_ask">काम मोड कितनी देर के लिए?</string>
+    <string name="work_forever">जब तक मैं बंद न करूं</string>
+    <string name="work_on_until">%1$s तक चालू, SOS पर सिर्फ़ ज़ोर का वाइब्रेशन। बदलने के लिए टैप करें।</string>
+    <string name="work_on_forever">जब तक आप बंद न करें तब तक चालू, SOS पर सिर्फ़ ज़ोर का वाइब्रेशन। बदलने के लिए टैप करें।</string>
+    <string name="sync_work_until">काम मोड %1$s तक</string>
+    <string name="sec_alarms_work_until">काम मोड %1$s तक (सिर्फ़ वाइब्रेट)</string>
+
+    <!-- Route day -->
+    <plurals name="route_trips">
+        <item quantity="one">%1$d सफ़र</item>
+        <item quantity="other">%1$d सफ़र</item>
+    </plurals>
+    <plurals name="route_stops">
+        <item quantity="one">%1$d ठहराव</item>
+        <item quantity="other">%1$d ठहराव</item>
+    </plurals>
+    <string name="route_one_place">एक ही जगह रहे</string>
+    <string name="route_stop_number">ठहराव %1$d</string>
+    <string name="route_yours">%1$s (आपकी जगह)</string>
+    <string name="route_km">%1$s km</string>
+    <string name="route_hours_minutes">%1$d घंटे %2$d मिनट</string>
+    <string name="route_stopped_for">यहां %1$s रुके</string>
+    <string name="route_stopped_times">यहां %1$d बार रुके, कुल %2$s</string>
+    <string name="route_here_since">%1$s से यहां</string>
+    <string name="route_gap">कोई लोकेशन सेव नहीं हुई</string>
+    <string name="route_recorded">रिकॉर्ड किया रास्ता</string>
+    <string name="history_earlier">‹ पहले</string>
+    <string name="history_later">बाद में ›</string>
+    <string name="route_show_day">पूरा दिन दिखाएं</string>
+    <plurals name="route_jumps">
+        <item quantity="one">%1$d बार पल भर की छलांग</item>
+        <item quantity="other">%1$d बार पल भर की छलांग</item>
+    </plurals>
+    <string name="route_jumps_text">%1$d मीटर तक दूर। अक्सर फ़ोन का गलत अंदाज़ा।</string>
+    <string name="route_loose">%1$s पर फ़ोन ने पल भर यह जगह दिखाई, शायद गलती से</string>
+    <string name="route_last_seen">आख़िरी जगह, %1$s पर</string>
+    <string name="route_then">%1$s पर यहीं आसपास</string>
+    <string name="history_on_map">नक्शे पर जगह दिखाता है</string>
+    <string name="live_you">यह फ़ोन, अभी</string>
+
+    <!-- Work mode sheet -->
+    <string name="work_sheet_line">कोई SOS भेजे तो आपका फ़ोन ज़ोर से वाइब्रेट करेगा, बजेगा नहीं।</string>
+    <string name="work_now_until">अभी चालू है, %1$s तक</string>
+    <string name="work_now">अभी चालू है, जब तक आप बंद न करें</string>
+    <!-- Under its number, which is always 1, 4 or 8 (never 0). -->
+    <plurals name="work_hours" tools:ignore="ImpliedQuantity">
+        <item quantity="one">घंटा</item>
+        <item quantity="other">घंटे</item>
+    </plurals>
+    <string name="work_end">अभी बंद करें</string>
+    <string name="work_end_line">SOS फिर से ज़ोर से बजेगा</string>
+
+    <!-- Work mode end -->
+    <string name="work_end_ring">काम मोड खत्म होने पर बजे</string>
+    <string name="work_end_ring_line">अगर तब तक किसी का SOS खोला नहीं गया, तो वह ज़ोर से बजेगा, म्यूट पर भी। बंद: वाइब्रेट करता रहेगा।</string>
+</resources>
