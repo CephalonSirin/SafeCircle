@@ -3,7 +3,7 @@
 An Android safety app for people you trust: check-ins, SOS and alerts between paired phones, end-to-end encrypted.
 "SafeCircle" is a placeholder name. Native Kotlin and Jetpack Compose.
 
-**Status:** development build 0.34.2-dev, not released. Shared privately for code review.
+**Status:** experimental development build 0.34.2-dev; not released and not production-ready. This repository is public for open-source review and contributions. SafeCircle is a work in progress; features and security properties may change.
 
 ## What it does
 
@@ -25,14 +25,15 @@ An Android safety app for people you trust: check-ins, SOS and alerts between pa
 Details: [Architecture and security model](docs/ARCHITECTURE.md) · [Known issues](docs/KNOWN-ISSUES.md).
 Review reports on anything that could stop an alert arriving, or leak data, are very welcome.
 
+> [!WARNING]
+> **Do not rely on SafeCircle for real emergencies.** This is an experimental, unreleased safety app. Alert delivery can fail, and the current implementation has unresolved security issues documented in [Known issues](docs/KNOWN-ISSUES.md). Do not use it as a substitute for emergency services or a proven safety plan. Review the [architecture and security model](docs/ARCHITECTURE.md) before testing.
+
 ## Install
 
 [Download the APK](apk/SafeCircle-0.34.2-dev.apk) (Android 8+, arm64, debug-signed).
 
-This is a **review copy that works by SMS only**: check-ins, SOS and alerts. Live map, shared routes, live audio and
-video, pictures and the emergency info card need the internet relay, which is left out here because its server
-settings are private for now. The app itself includes it, and so will the public release. To try it, use your own
-Firebase project (below).
+This is a **debug-signed development build that works by SMS only**: check-ins, SOS and alerts. It is provided for testing and code review, not production use. Live map, shared routes, live audio and
+video, pictures and the emergency info card need the internet relay. The repository does not include a configured Firebase project; use your own Firebase project (below) for testing. Do not put service credentials, TURN secrets, signing keys, or personal data into commits. The example configuration contains placeholders only.
 
 ## Build
 
